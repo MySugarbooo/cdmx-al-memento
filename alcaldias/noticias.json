@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30 10:32 UTC",
+  "updated": "2026-11-30 23:40 UTC",
   "boroughs": [
     {
       "name": "La Magdalena Contreras",
@@ -1858,8 +1858,104 @@
     },
     {
       "name": "Azcapotzalco",
-      "count": 215,
+      "count": 218,
       "articles": [
+        {
+          "title": "Sismo Empeora Separación de Edificios en Azcapotzalco, CDMX",
+          "description": "De acuerdo con N+, el titular publicado es: «Sismo Empeora Separación de Edificios en Azcapotzalco, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYjBzZk5BY09sdGVMYjJUcWtmRUFHX25fVXFfWTJqeHNWUE9zTTB5U1RUSXBPTGRJSVpOU1JlMlpEN09RZzRab2hFelhDMlJYbGRGNl9uTTgtRGt2aUJXalNjU0FYc1pRWHZMcV9MX2VkeEN1T2J2b2ktLVQ0SlhkZUd6TUtnZkdoWFJXZ0ZidHVJbE9xVURRY0tsRTVTZjhaYmctZUlwLVB6eWlDLTctbGxYZkV4cnZqYlZLeVVwWlo0QWtNUFM3bjNPc3d0SFhW?oc=5",
+          "source": "N+",
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T22:50:41Z",
+          "category": "CDMX",
+          "borough": "Azcapotzalco",
+          "location": "Azcapotzalco (mencionada en el titular)",
+          "local_url": "/noticias/?id=255f8324aa9b51d747a4&mes=2026-11",
+          "brief": {
+            "lead": "De acuerdo con N+, el titular publicado es: «Sismo Empeora Separación de Edificios en Azcapotzalco, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "alcaldia_azcapotzalco",
+            "kind": "representativa",
+            "url": "/assets/alcaldias/azcapotzalco.jpg",
+            "category": "CDMX",
+            "borough": "Azcapotzalco",
+            "topic": "Parroquia de Santa Catarina, Azcapotzalco",
+            "author": "Ivan alcantara",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:PARROQUIA_DE_SANTA_CATARINA_%28AZCAPOTZALCO%29.jpg"
+          }
+        },
+        {
+          "title": "Un hombre se enfrenta con policías y les dispara en Azcapotzalco; lo capturan tras persecución",
+          "description": "De acuerdo con MILENIO, el titular publicado es: «Un hombre se enfrenta con policías y les dispara en Azcapotzalco; lo capturan tras persecución». La información publicada por MILENIO aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdHVacDJrMVR2YU9LQTVoUFVUbGpmdjI2bHBGV2xhSUYydW5wRndscDFjWUJUWGM3NkVhM25mR0VKeE5JVDllNmFUVHdtUWJaN2RtU1JLek5jSVFqZEdPR1BJaWhZRWRnZnFyOHRPU0U5cXJHV0Zfc1hSWGpiTnRtX0MzUEpDZ9IBhgFBVV95cUxPdktMUEFSVUhSWkdjb2pFSl9BVkFUMlMydjJmelVRS3pfQlU1LXdsOXNLUHQ2U2tzbm5zV2M4dllFU2Zna1FDclZ4RXpOcUR5RlFSNE01NEcwNG42UWltTTlRVkN6VGhsZWJERm9Pa0c1aVhOWmx6V2ExWExpUWN6SHRsd01tQQ?oc=5",
+          "source": "MILENIO",
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T19:38:00Z",
+          "category": "Seguridad",
+          "borough": "Azcapotzalco",
+          "location": "Azcapotzalco (mencionada en el titular)",
+          "local_url": "/noticias/?id=a03e0bd565395b33f107&mes=2026-11",
+          "brief": {
+            "lead": "De acuerdo con MILENIO, el titular publicado es: «Un hombre se enfrenta con policías y les dispara en Azcapotzalco; lo capturan tras persecución». La información publicada por MILENIO aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "archivo_seguridad_002",
+            "kind": "representativa",
+            "url": "/assets/fotos/archivo_seguridad_002.jpg",
+            "category": "Seguridad",
+            "borough": "",
+            "topic": "Patrulla vecinal",
+            "keywords": [
+              "Seguridad"
+            ],
+            "author": "Daniel Yonka",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Patrulla_vecinal.jpg"
+          }
+        },
+        {
+          "title": "Balacera en Azcapotzalco: Hombre se Atrinchera Tras Disputa en Recaudería de CDMX",
+          "description": "De acuerdo con N+, el titular publicado es: «Balacera en Azcapotzalco: Hombre se Atrinchera Tras Disputa en Recaudería de CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWnh1S2ptNDhMbE0tM0J1djZjNTZxUkJvU3dzTi03Ri1sNHZKWDNPelVyV3FnYUYtLUljbW9yLXJYaUNDdnQ4YlhCT0pPcFRrR1hSMGR1Vk9XQ2htOU1NRTV6QXZteml1WGFLdFBBemFOSTRoWVh1OFp2TDg2eVFQNnNNYk9KbEE1Sk1wZ1RaVTJxM1FRVFpwcU5BR3dmZnBkd0R2RmxpdkNSNVpRQjJvZGEydWhrWGdYcUtrWmJJLWMteXAyWFBYNjF2Y010TW55UWdiMF9WQVhTaC1aeVRBdm9zb21ENnlNMlRINA?oc=5",
+          "source": "N+",
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T19:26:32Z",
+          "category": "Seguridad",
+          "borough": "Azcapotzalco",
+          "location": "Azcapotzalco (mencionada en el titular)",
+          "local_url": "/noticias/?id=6a19623c04978f5651bd&mes=2026-11",
+          "brief": {
+            "lead": "De acuerdo con N+, el titular publicado es: «Balacera en Azcapotzalco: Hombre se Atrinchera Tras Disputa en Recaudería de CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "archivo_seguridad_005",
+            "kind": "representativa",
+            "url": "/assets/fotos/archivo_seguridad_005.jpg",
+            "category": "Seguridad",
+            "borough": "",
+            "topic": "Jeep policia cdmx",
+            "keywords": [
+              "Seguridad"
+            ],
+            "author": "Gobierno de la Ciudad de México",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Jeep_policia_cdmx.jpg"
+          }
+        },
         {
           "title": "CCH Azcapotzalco prolonga suspensión de clases presenciales tras brote de varicela",
           "description": "De acuerdo con CDMX PRESS, el titular publicado es: «CCH Azcapotzalco prolonga suspensión de clases presenciales tras brote de varicela». La información publicada por CDMX PRESS aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -1901,24 +1997,6 @@
           "borough": "Azcapotzalco",
           "location": "Azcapotzalco (mencionada en el titular)",
           "local_url": "/noticias/?id=9a7d9bc748cd2d48d609&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con Enfoque Noticias, el titular publicado es: «CCH Azcapotzalco extiende suspensión de clases presenciales por varicela». La información publicada por Enfoque Noticias aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "alcaldia_azcapotzalco",
-            "kind": "representativa",
-            "url": "/assets/alcaldias/azcapotzalco.jpg",
-            "category": "CDMX",
-            "borough": "Azcapotzalco",
-            "topic": "Parroquia de Santa Catarina, Azcapotzalco",
-            "author": "Ivan alcantara",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-            "source": "https://commons.wikimedia.org/wiki/File:PARROQUIA_DE_SANTA_CATARINA_%28AZCAPOTZALCO%29.jpg"
-          },
           "alternate_versions": [
             {
               "title": "CCH Azcapotzalco extiende suspensión de clases presenciales por varicela",
@@ -1953,7 +2031,25 @@
                 "source": "https://commons.wikimedia.org/wiki/File:Carnaval_de_Azcapotzalco,_Ciudad_de_M%C3%A9xico_-_Marzo_2020_IV.jpg"
               }
             }
-          ]
+          ],
+          "brief": {
+            "lead": "De acuerdo con Enfoque Noticias, el titular publicado es: «CCH Azcapotzalco extiende suspensión de clases presenciales por varicela». La información publicada por Enfoque Noticias aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "alcaldia_azcapotzalco",
+            "kind": "representativa",
+            "url": "/assets/alcaldias/azcapotzalco.jpg",
+            "category": "CDMX",
+            "borough": "Azcapotzalco",
+            "topic": "Parroquia de Santa Catarina, Azcapotzalco",
+            "author": "Ivan alcantara",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:PARROQUIA_DE_SANTA_CATARINA_%28AZCAPOTZALCO%29.jpg"
+          }
         },
         {
           "title": "Varicela alarga la suspensión de clases en el CCH Azcapotzalco, esta es la nueva fecha de regreso",
@@ -2065,27 +2161,6 @@
           "borough": "Azcapotzalco",
           "location": "Azcapotzalco (mencionada en el titular)",
           "local_url": "/noticias/?id=38e19883473491c671af&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con 24-horas, el titular publicado es: «Ian Cárdenas busca diputación local por Azcapotzalco en 2027; recibe respaldo de Morena». La información publicada por 24-horas aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "commons_109432967",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/MX_TV_CASA_DE_LA_CULTURA_AZCAPOTZALCO_-_4.jpg/960px-MX_TV_CASA_DE_LA_CULTURA_AZCAPOTZALCO_-_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "category": "Alcaldías",
-            "borough": "",
-            "topic": "MX TV CASA DE LA CULTURA AZCAPOTZALCO - 4",
-            "keywords": [
-              "Azcapotzalco Ciudad de México"
-            ],
-            "author": "Secretaría de Cultura CDMX",
-            "license": "CC BY 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-            "source": "https://commons.wikimedia.org/wiki/File:MX_TV_CASA_DE_LA_CULTURA_AZCAPOTZALCO_-_4.jpg"
-          },
           "alternate_versions": [
             {
               "title": "Ian Cárdenas busca diputación local por Azcapotzalco en 2027; recibe respaldo de Morena",
@@ -2117,7 +2192,28 @@
                 "source": "https://commons.wikimedia.org/wiki/File:PARROQUIA_DE_SANTA_CATARINA_%28AZCAPOTZALCO%29.jpg"
               }
             }
-          ]
+          ],
+          "brief": {
+            "lead": "De acuerdo con 24-horas, el titular publicado es: «Ian Cárdenas busca diputación local por Azcapotzalco en 2027; recibe respaldo de Morena». La información publicada por 24-horas aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_109432967",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/MX_TV_CASA_DE_LA_CULTURA_AZCAPOTZALCO_-_4.jpg/960px-MX_TV_CASA_DE_LA_CULTURA_AZCAPOTZALCO_-_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "Alcaldías",
+            "borough": "",
+            "topic": "MX TV CASA DE LA CULTURA AZCAPOTZALCO - 4",
+            "keywords": [
+              "Azcapotzalco Ciudad de México"
+            ],
+            "author": "Secretaría de Cultura CDMX",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:MX_TV_CASA_DE_LA_CULTURA_AZCAPOTZALCO_-_4.jpg"
+          }
         },
         {
           "title": "Rescatan a diez perros durante cateo en Azcapotzalco; investigan presunto maltrato animal en un refugio",
@@ -2622,96 +2718,6 @@
             "license": "CC BY-SA 4.0",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
             "source": "https://commons.wikimedia.org/wiki/File:Ciclov%C3%ADa_en_proceso_en_la_Alcald%C3%ADa_Azcapotzalco.jpg"
-          }
-        },
-        {
-          "title": "CCH Azcapotzalco suspende clases presenciales por brote de varicela",
-          "description": "De acuerdo con Proceso, el titular publicado es: «CCH Azcapotzalco suspende clases presenciales por brote de varicela». La información publicada por Proceso aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMk9OZkdQVmRvcDdWOWM3TW1qdWNkVkVBOHJYTFRhUEFPTWgtZU1ZdU80QktzODV2dExIbHVZU1A4M0p1emxCamVTRWR3S3NNY2dDd05PbUR6dnRkOXVRc19wRG1MY3QtLUFPNlVZWnlsSER0Q2hfWHRicmhnX2YwSTNHdGJRZ204bW8zeTExN25OdzVLd2NmMENfdkNZS1g2TFNNaXVuZFZEanJRSmZVdm95NWQ1WFlkV2pnSlRTQUdKdE5HY1JiVEp3Yw?oc=5",
-          "source": "Proceso",
-          "date": "2026-11-25",
-          "published_at": "2026-11-26T01:38:06Z",
-          "category": "CDMX",
-          "borough": "Azcapotzalco",
-          "location": "Azcapotzalco (mencionada en el titular)",
-          "local_url": "/noticias/?id=c845284e7b1775102389&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con Proceso, el titular publicado es: «CCH Azcapotzalco suspende clases presenciales por brote de varicela». La información publicada por Proceso aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "alcaldia_azcapotzalco",
-            "kind": "representativa",
-            "url": "/assets/alcaldias/azcapotzalco.jpg",
-            "category": "CDMX",
-            "borough": "Azcapotzalco",
-            "topic": "Parroquia de Santa Catarina, Azcapotzalco",
-            "author": "Ivan alcantara",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-            "source": "https://commons.wikimedia.org/wiki/File:PARROQUIA_DE_SANTA_CATARINA_%28AZCAPOTZALCO%29.jpg"
-          }
-        },
-        {
-          "title": "Brote de varicela obliga al CCH Azcapotzalco a suspender clases presenciales",
-          "description": "De acuerdo con Ahora Tabasco Noticias, el titular publicado es: «Brote de varicela obliga al CCH Azcapotzalco a suspender clases presenciales». La información publicada por Ahora Tabasco Noticias aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWHhma0Q4RzJqdnpHTkp5Mnl5dnVrSDdCWWxGUzFadmJNbG8tREVfNlgxV2NaeTZucXNyd0M4ZExVSlN0enM2d2RIeWZzNzZmSEtLLTliXzRBN25XbFdqcXdrS0pEa0RvZmJhT1V3SzRlSG1nT08zVDdQektXTlhkVXFITHp5RlZ6dFYzMVp2Y2pFUXRFamNpaUlKRjBXYTZvS3ZQcg?oc=5",
-          "source": "Ahora Tabasco Noticias",
-          "date": "2026-11-25",
-          "published_at": "2026-11-25T21:32:37Z",
-          "category": "CDMX",
-          "borough": "Azcapotzalco",
-          "location": "Azcapotzalco (mencionada en el titular)",
-          "local_url": "/noticias/?id=fdc42eb7ade4bef16b3f&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con Ahora Tabasco Noticias, el titular publicado es: «Brote de varicela obliga al CCH Azcapotzalco a suspender clases presenciales». La información publicada por Ahora Tabasco Noticias aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "alcaldia_azcapotzalco",
-            "kind": "representativa",
-            "url": "/assets/alcaldias/azcapotzalco.jpg",
-            "category": "CDMX",
-            "borough": "Azcapotzalco",
-            "topic": "Parroquia de Santa Catarina, Azcapotzalco",
-            "author": "Ivan alcantara",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-            "source": "https://commons.wikimedia.org/wiki/File:PARROQUIA_DE_SANTA_CATARINA_%28AZCAPOTZALCO%29.jpg"
-          }
-        },
-        {
-          "title": "Brote de varicela obliga a suspender clases presenciales en CCH Azcapotzalco",
-          "description": "De acuerdo con 24-horas, el titular publicado es: «Brote de varicela obliga a suspender clases presenciales en CCH Azcapotzalco». La información publicada por 24-horas aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUkJ1LS0zZGNZSEdmLS1OZkxkR0I1aUNPUGxLSms1UVI2UzFZQnF4aW9SbEdyd01aTWVaM0FBSmgwanZjRG5wdW16dkZnQzJXbGZGSVJXajhvZjJhWDl4UXRZOWpMVTNLbG91eW01NzgwU3N0TENtdl82OHdCOWgycWptSHdpcF9NSzNlc3U5czc5elRsck1NNzF4STEtNWxDdkExSg?oc=5",
-          "source": "24-horas",
-          "date": "2026-11-25",
-          "published_at": "2026-11-25T13:32:14Z",
-          "category": "CDMX",
-          "borough": "Azcapotzalco",
-          "location": "Azcapotzalco (mencionada en el titular)",
-          "local_url": "/noticias/?id=9a1c40ab2db54a93df3d&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con 24-horas, el titular publicado es: «Brote de varicela obliga a suspender clases presenciales en CCH Azcapotzalco». La información publicada por 24-horas aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "alcaldia_azcapotzalco",
-            "kind": "representativa",
-            "url": "/assets/alcaldias/azcapotzalco.jpg",
-            "category": "CDMX",
-            "borough": "Azcapotzalco",
-            "topic": "Parroquia de Santa Catarina, Azcapotzalco",
-            "author": "Ivan alcantara",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-            "source": "https://commons.wikimedia.org/wiki/File:PARROQUIA_DE_SANTA_CATARINA_%28AZCAPOTZALCO%29.jpg"
           }
         }
       ]
@@ -3579,8 +3585,41 @@
     },
     {
       "name": "Coyoacán",
-      "count": 248,
+      "count": 249,
       "articles": [
+        {
+          "title": "Cierre Parcial en Avenida México Coyoacán por Llegada de Zapatistas a CDMX",
+          "description": "De acuerdo con N+, el titular publicado es: «Cierre Parcial en Avenida México Coyoacán por Llegada de Zapatistas a CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNWpCOHVhSlJDTzRaZUhEZ0R2cWFmSjE0YUZTSTcybXMwbk9kMngzRjZTX2tsTUwwR3BkU3NGQVFtaGJRS0pSeU9RUEhkOVNZQXpQdXphYVBqRlY4V1RxcDhCeGVwdUI3TW5tNmx2czJfUFBER3JDY1hRVmF2c3d6dlJyUndqOHNRTFRjR3pUeWNPYklNQ0JVVzcwUXVJYXdFbm80QVNOTE9mSWdOTkMzQ2NfcnJSa2g1R1FfMHNqT0hTVmpHenBsNlo1QjBIZ3hwczVmV1NEOA?oc=5",
+          "source": "N+",
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T22:57:20Z",
+          "category": "CDMX",
+          "borough": "Coyoacán",
+          "location": "Coyoacán (mencionada en el titular)",
+          "local_url": "/noticias/?id=1cc60a4ca3d39ec74797&mes=2026-11",
+          "brief": {
+            "lead": "De acuerdo con N+, el titular publicado es: «Cierre Parcial en Avenida México Coyoacán por Llegada de Zapatistas a CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_88843613",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Casa_Gonz%C3%A1lez_de_Cos%C3%ADo%2C_Coyoac%C3%A1n%2C_Ciudad_de_M%C3%A9xico.jpg/960px-Casa_Gonz%C3%A1lez_de_Cos%C3%ADo%2C_Coyoac%C3%A1n%2C_Ciudad_de_M%C3%A9xico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "CDMX",
+            "borough": "",
+            "topic": "Casa González de Cosío, Coyoacán, Ciudad de México",
+            "keywords": [
+              "CDMX"
+            ],
+            "author": "ProtoplasmaKid",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Casa_Gonz%C3%A1lez_de_Cos%C3%ADo,_Coyoac%C3%A1n,_Ciudad_de_M%C3%A9xico.jpg"
+          }
+        },
         {
           "title": "Inicia en Coyoacán restauración de uno de los últimos puentes virreinales de la CDMX",
           "description": "De acuerdo con 24-horas, el titular publicado es: «Inicia en Coyoacán restauración de uno de los últimos puentes virreinales de la CDMX». La información publicada por 24-horas aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -4309,51 +4348,43 @@
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
             "source": "https://commons.wikimedia.org/wiki/File:Jeep_policia_cdmx.jpg"
           }
-        },
-        {
-          "title": "Rodada Nocturna Coyote 2026 en CDMX: horarios y ruta que conectará a Coyoacán con el Zócalo",
-          "description": "De acuerdo con Grupo Animal, el titular publicado es: «Rodada Nocturna Coyote 2026 en CDMX: horarios y ruta que conectará a Coyoacán con el Zócalo». La información publicada por Grupo Animal aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS0pEalhZZjVtM3pHcHl4R2xnTW1EbmQ0U2Eyb250QWlCS3dQOGhCT0hQQUNRRk8tX2RIdXBBTHFQS2pGbWFvcnVQSGtNSHplQVBDb0luOVB6Z2QyMnFibVdjZzU4SEU0ZlpVSTNlbnRsdFh6blh4cjJDd3pkOVotRlRnSzFBa1Y0RXl5UExqMHJaZTZUTDRxLXJ4NW8zbjZIdVhtTVF2T0NaeDd6RVd2VVpES1NQUG1DUS14Zm5R?oc=5",
-          "source": "Grupo Animal",
-          "date": "2026-11-20",
-          "published_at": "2026-11-21T04:39:20Z",
-          "category": "CDMX",
-          "borough": "Coyoacán",
-          "location": "Coyoacán (mencionada en el titular)",
-          "local_url": "/noticias/?id=716ccc2ec89a4b220615&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con Grupo Animal, el titular publicado es: «Rodada Nocturna Coyote 2026 en CDMX: horarios y ruta que conectará a Coyoacán con el Zócalo». La información publicada por Grupo Animal aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "contexto_tienda_abarrotes_coyoacan_2018",
-            "kind": "representativa",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Tienda_de_abarrotes_en_el_mercado_de_Coyoac%C3%A1n.jpg",
-            "category": "CDMX",
-            "borough": "",
-            "topic": "Tienda de abarrotes en el mercado de Coyoacán, CDMX (2018); imagen representativa, no es una sucursal de Tiendas Neto.",
-            "keywords": [
-              "tienda de abarrotes",
-              "comercio minorista",
-              "tiendas",
-              "Coyoacán",
-              "mercado de Coyoacán",
-              "Ciudad de México"
-            ],
-            "author": "Valeria Delgado",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "source": "https://commons.wikimedia.org/wiki/File:Tienda_de_abarrotes_en_el_mercado_de_Coyoac%C3%A1n.jpg"
-          }
         }
       ]
     },
     {
       "name": "Cuajimalpa de Morelos",
-      "count": 61,
+      "count": 62,
       "articles": [
+        {
+          "title": "“Estamos muy contentos de que el trabajo refleje una preferencia”: Carlos Orvañanos celebra liderazgo en Cuajimalpa rumbo a 2027",
+          "description": "De acuerdo con El Heraldo de México, el titular publicado es: «“Estamos muy contentos de que el trabajo refleje una preferencia”: Carlos Orvañanos celebra liderazgo en Cuajimalpa rumbo a 2027». La información publicada por El Heraldo de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOS1I3eVZqMmJXQmxnekwtR2tDRFUwOGVpQTA2X2pjbU9WWEtmV2hlM0VaSFV2WHgxcTJGVnhhTlNJMHhHNDMxdUN3NkR5TkZIVzFOSlhsS0hSaXpCWTFNU2N3UzVlb293TkhqR19HUUo4b1FqS1ljNG81MzhaWl9fRkJlY0syS2p1Q3NFY3J5NGNWT0luWkMwTTJjd1p4Q2pZX05yaXk0VmNvcU1aWWVOXzNncmxOeG9OQ0ZZZ0Z3M0VmRnVFdW9xdkpGSjFtVVdiTjhDTWluMjN5dWhlUWt3eXB5STZSazlFNXJ5NklNRlpwMWZVTmo3TVNaQmx5SG5Sc2hycDJQWUxabS0xOXliZmZfQ2ZCOENt?oc=5",
+          "source": "El Heraldo de México",
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T16:43:38Z",
+          "category": "CDMX",
+          "borough": "Cuajimalpa de Morelos",
+          "location": "Cuajimalpa de Morelos (mencionada en el titular)",
+          "local_url": "/noticias/?id=64b16b1ee901e390b6aa&mes=2026-11",
+          "brief": {
+            "lead": "De acuerdo con El Heraldo de México, el titular publicado es: «“Estamos muy contentos de que el trabajo refleje una preferencia”: Carlos Orvañanos celebra liderazgo en Cuajimalpa rumbo a 2027». La información publicada por El Heraldo de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "alcaldia_cuajimalpa",
+            "kind": "representativa",
+            "url": "/assets/alcaldias/cuajimalpa.jpg",
+            "category": "CDMX",
+            "borough": "Cuajimalpa de Morelos",
+            "topic": "Centro del antiguo pueblo de Cuajimalpa",
+            "author": "AlejandroLinaresGarcia",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:CuajimalpaCentro01.JPG"
+          }
+        },
         {
           "title": "Cuajimalpa de Morelos: al poniente de la CDMX, competencia cerrada en preferencias",
           "description": "De acuerdo con El Heraldo de México, el titular publicado es: «Cuajimalpa de Morelos: al poniente de la CDMX, competencia cerrada en preferencias». La información publicada por El Heraldo de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -5384,81 +5415,83 @@
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
             "source": "https://commons.wikimedia.org/wiki/File:CuajimalpaCentro01.JPG"
           }
-        },
-        {
-          "title": "Orvañanos priorizará seguridad, obras y programas sociales en su tercer año al frente de Cuajimalpa",
-          "description": "De acuerdo con Cúspide México, el titular publicado es: «Orvañanos priorizará seguridad, obras y programas sociales en su tercer año al frente de Cuajimalpa». La información publicada por Cúspide México aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaGFSN05iaXY4WTMtM20tMFJTNnN5WDBnNUg5ZTJZbVl6NGIzRXlWVmJ2Y0Jhbnk1cktyZW5uZDQ4dHlxVlhPUGRoZnBLNjNLWWJRcS14R2RoQnZ6TkNPak8xd0NiZ3ZURVlyY3pqTWdaZzNZNGFVdVItckJzamw3UG5XZ1pzdHo0NHVIc18xVS1PYjZJTmtRVHJMUEFKY3hRdjdrZ0hObDcwT0IyMDE5ZkFpbmZNQzlaaWp4bnBQOTdhZlFhMFpEaWhvaVRsV0k1alE?oc=5",
-          "source": "Cúspide México",
-          "date": "2026-11-11",
-          "published_at": "2026-11-12T05:53:48Z",
-          "category": "Seguridad",
-          "borough": "Cuajimalpa de Morelos",
-          "location": "Cuajimalpa de Morelos (mencionada en el titular)",
-          "local_url": "/noticias/?id=c2df34befd6879c38a80&mes=2026-11",
-          "alternate_versions": [
-            {
-              "title": "Orvañanos priorizará seguridad, obras y programas sociales en su tercer año al frente de Cuajimalpa",
-              "description": "De acuerdo con Cúspide México, el titular publicado es: «Orvañanos priorizará seguridad, obras y programas sociales en su tercer año al frente de Cuajimalpa». La información publicada por Cúspide México aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaGFSN05iaXY4WTMtM20tMFJTNnN5WDBnNUg5ZTJZbVl6NGIzRXlWVmJ2Y0Jhbnk1cktyZW5uZDQ4dHlxVlhPUGRoZnBLNjNLWWJRcS14R2RoQnZ6TkNPak8xd0NiZ3ZURVlyY3pqTWdaZzNZNGFVdVItckJzamw3UG5XZ1pzdHo0NHVIc18xVS1PYjZJTmtRVHJMUEFKY3hRdjdrZ0hObDcwT0IyMDE5ZkFpbmZNQzlaaWp4bnBQOTdhZlFhMFpEaWhvaVRsV0k1alE?oc=5",
-              "source": "Cúspide México",
-              "date": "2026-11-11",
-              "published_at": "2026-11-12T05:21:15Z",
-              "category": "Seguridad",
-              "borough": "Cuajimalpa de Morelos",
-              "location": "Cuajimalpa de Morelos (mencionada en el titular)",
-              "local_url": "/noticias/?id=c2df34befd6879c38a80&mes=2026-11",
-              "brief": {
-                "lead": "De acuerdo con Cúspide México, el titular publicado es: «Orvañanos priorizará seguridad, obras y programas sociales en su tercer año al frente de Cuajimalpa». La información publicada por Cúspide México aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-                "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
-                "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-              },
-              "photo": {
-                "id": "commons_157006039",
-                "kind": "representativa",
-                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Nuevas_patrullas_para_Cuajimalpa_03.jpg/960px-Nuevas_patrullas_para_Cuajimalpa_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-                "category": "Seguridad",
-                "borough": "",
-                "topic": "Nuevas patrullas para Cuajimalpa 03",
-                "keywords": [
-                  "Secretaría de Seguridad Ciudadana CDMX patrulla"
-                ],
-                "author": "Gobierno de la Ciudad de México",
-                "license": "CC BY 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Nuevas_patrullas_para_Cuajimalpa_03.jpg"
-              }
-            }
-          ],
-          "brief": {
-            "lead": "De acuerdo con Cúspide México, el titular publicado es: «Orvañanos priorizará seguridad, obras y programas sociales en su tercer año al frente de Cuajimalpa». La información publicada por Cúspide México aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
-            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "commons_157006039",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Nuevas_patrullas_para_Cuajimalpa_03.jpg/960px-Nuevas_patrullas_para_Cuajimalpa_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "category": "Seguridad",
-            "borough": "",
-            "topic": "Nuevas patrullas para Cuajimalpa 03",
-            "keywords": [
-              "Secretaría de Seguridad Ciudadana CDMX patrulla"
-            ],
-            "author": "Gobierno de la Ciudad de México",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Nuevas_patrullas_para_Cuajimalpa_03.jpg"
-          }
         }
       ]
     },
     {
       "name": "Cuauhtémoc",
-      "count": 145,
+      "count": 147,
       "articles": [
+        {
+          "title": "Incendio en inmueble en la alcaldía Cuauhtémoc moviliza a policías y bomberos",
+          "description": "De acuerdo con El Universal, el titular publicado es: «Incendio en inmueble en la alcaldía Cuauhtémoc moviliza a policías y bomberos». La información publicada por El Universal aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUXVSVHhIWGVfNlpHZkdiMU5mU1hLa1drNFV6SHB5ZTFNQzRUTjJ2WVJIaUhlQy1KU0FsQUVVUmZwbkl3QXh6YnphNWtCc2Z3WV9Cbm5QTWJSSTFWb2wtRVJweUVJdWdYVWlSVkNyT3EySXM3ODVtRm02ZnctdHAyWWJ1ZGFXWHlZMW9fS1V5YlRwVjFvdmVRdEpFRF9yVGtoWU5nQ0d3VGVWTVAzR29yMUdOeW8xSl9ITWh6enB0cnpTVkJoTnBVNmhzVVFSTUxELXhZa3JRM2JEYUhsWmhKbXhTVdIB9wFBVV95cUxPdHhHTzRiLXpjejZOSGg2Tk14M3VSc01tLWh3LVRIdS1IRFBGTVE2RVFvcVZ6dEN2aGluTVM0UUwyZmhaWnp0bU1yUV9wMWxlLTZCRm54ZUVzWmxHQ0pqcnRLTXZhMURJTjJaWHNLbDFiMFZnd0cwaWMxNV8xMk15UzFIdzh6VEFyS3NERGh2eHYzVUVxLWt0c3MyUlJULWlVd2xLNVZ1c0Y5ckRmbmR2ejdQOFEtVGJ3X2dvT3E5UDZDVmFHeWFJRXJuaTBrMkhnb2cxNTVwS3BuVGpIN0tBRnZXWHBndlhvNmZyTVhaVnZ5MGZMbTJB?oc=5",
+          "source": "El Universal",
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T23:21:07Z",
+          "category": "Seguridad",
+          "borough": "Cuauhtémoc",
+          "location": "Cuauhtémoc (mencionada en el titular)",
+          "local_url": "/noticias/?id=0b2ee061785fd2312ef0&mes=2026-11",
+          "brief": {
+            "lead": "De acuerdo con El Universal, el titular publicado es: «Incendio en inmueble en la alcaldía Cuauhtémoc moviliza a policías y bomberos». La información publicada por El Universal aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_75139325",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_2982_%2829724103697%29.jpg/960px-Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_2982_%2829724103697%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "Seguridad",
+            "borough": "",
+            "topic": "Equipo de trabajo de los Bomberos CDMX IMG 2982 (29724103697)",
+            "keywords": [
+              "Bomberos Ciudad de México"
+            ],
+            "author": "Gobierno CDMX",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_2982_(29724103697).jpg"
+          }
+        },
+        {
+          "title": "Mujer de 70 años es encontrada sin vida en azotea de edificio en la alcaldía Cuauhtémoc, CDMX",
+          "description": "De acuerdo con TV Azteca, el titular publicado es: «Mujer de 70 años es encontrada sin vida en azotea de edificio en la alcaldía Cuauhtémoc, CDMX». La información publicada por TV Azteca aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQzdJc05zUkVWeDBpR2NjSnNRczh3T1RuRkt5dXRhMXE4aEtEaUowcWZiSTllNWVYRVIwUjBFRi0tbDFlRTNxQ2pMQlV2Sl9lcEJMYUVCOEVERTdoclVZMjhDVngzcnItNi1DaC1XUGg1VHB4cE9nbmR1amFwMmFvSFhMaGVLQW9QbWw2Y19JdFJPVlJnRWtkaUJ0R1dwOFg2OEp3dXZCZU1TV0hUZm80NHRnYVVTU0d6TGFWN09iUUJDR0tSblN3MXdYM3ZoNGlERnlmLU53?oc=5",
+          "source": "TV Azteca",
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T22:55:37Z",
+          "category": "CDMX",
+          "borough": "Cuauhtémoc",
+          "location": "Cuauhtémoc (mencionada en el titular)",
+          "local_url": "/noticias/?id=d9ab55168d38d586382b&mes=2026-11",
+          "brief": {
+            "lead": "De acuerdo con TV Azteca, el titular publicado es: «Mujer de 70 años es encontrada sin vida en azotea de edificio en la alcaldía Cuauhtémoc, CDMX». La información publicada por TV Azteca aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "contexto_farmacia_santa_maria_ribera_2022",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Farmacia_en_Santa_Mar%C3%ADa_de_la_Ribera.jpg/960px-Farmacia_en_Santa_Mar%C3%ADa_de_la_Ribera.jpg",
+            "category": "CDMX",
+            "borough": "",
+            "topic": "Farmacia de barrio en Santa María de la Ribera, Cuauhtémoc, CDMX (29 dic 2022); imagen representativa, no es de Farmacias del Ahorro ni Benavides.",
+            "keywords": [
+              "farmacia",
+              "farmacia de barrio",
+              "Santa María de la Ribera",
+              "Cuauhtémoc",
+              "Ciudad de México"
+            ],
+            "author": "ProtoplasmaKid",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Farmacia_en_Santa_Mar%C3%ADa_de_la_Ribera.jpg"
+          }
+        },
         {
           "title": "Alcaldía Cuauhtémoc propone presupuesto de 4 mil 642 millones de pesos para 2027",
           "description": "De acuerdo con 24-horas, el titular publicado es: «Alcaldía Cuauhtémoc propone presupuesto de 4 mil 642 millones de pesos para 2027». La información publicada por 24-horas aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -6327,190 +6360,6 @@
             "license": "CC BY-SA 4.0",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
             "source": "https://commons.wikimedia.org/wiki/File:Busto_de_Cuauht%C3%A9moc_en_el_z%C3%B3calo_de_la_CDMX_01.jpg"
-          }
-        },
-        {
-          "title": "Gorillaz x Sopitas: ¡Lánzate al mural que hicimos en la Ciudad de México!",
-          "description": "Sopitas publicó el 16 de noviembre de 2026 una invitación para visitar un mural dedicado a Gorillaz en la Ciudad de México. El medio atribuye el diseño a la artista gráfica mexicana Itzel Nájera y explica que retoma referencias del corto animado The Mountain, The Moon Cave and The Sad God y elementos del Día de Muertos, como papel picado, cempasúchil y un xoloitzcuintle.",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91b1dTemRZX2l1M0Fld0Nkcy0wRjV0UzRjTlN0LWh4S1FCSUpKMDE0VUhBYWU4cFVoTm5pTjJxdFRNSnlQR0N5ZDFlckFZaWtxVTBwOU9nYTltU0xFNmtTTF9NWQ?oc=5",
-          "source": "Sopitas.com",
-          "date": "2026-11-16",
-          "published_at": "2026-11-17T03:07:17Z",
-          "category": "Cultura",
-          "borough": "Cuauhtémoc",
-          "location": "Esquina de avenida Álvaro Obregón y calle Orizaba, colonia Roma Norte, alcaldía Cuauhtémoc, Ciudad de México",
-          "local_url": "/noticias/?id=b58e9479585bfc666628&mes=2026-11",
-          "alternate_versions": [
-            {
-              "title": "Gorillaz x Sopitas: ¡Lánzate al mural que hicimos en la Ciudad de México!",
-              "description": "Sopitas publicó el 16 de noviembre de 2026 una invitación para visitar un mural dedicado a Gorillaz en la Ciudad de México. El medio atribuye el diseño a la artista gráfica mexicana Itzel Nájera y explica que retoma referencias del corto animado The Mountain, The Moon Cave and The Sad God y elementos del Día de Muertos, como papel picado, cempasúchil y un xoloitzcuintle.",
-              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91b1dTemRZX2l1M0Fld0Nkcy0wRjV0UzRjTlN0LWh4S1FCSUpKMDE0VUhBYWU4cFVoTm5pTjJxdFRNSnlQR0N5ZDFlckFZaWtxVTBwOU9nYTltU0xFNmtTTF9NWQ?oc=5",
-              "source": "Sopitas.com",
-              "date": "2026-11-16",
-              "published_at": "2026-11-17T03:07:17Z",
-              "category": "Cultura",
-              "borough": "Cuauhtémoc",
-              "location": "Esquina de avenida Álvaro Obregón y calle Orizaba, colonia Roma Norte, alcaldía Cuauhtémoc, Ciudad de México",
-              "local_url": "/noticias/?id=b58e9479585bfc666628&mes=2026-11",
-              "source_url": "https://www.sopitas.com/musica/mural-gorillaz-mexico/",
-              "brief": {
-                "lead": "Sopitas publicó el 16 de noviembre de 2026 una invitación para visitar un mural dedicado a Gorillaz en la Ciudad de México. El medio atribuye el diseño a la artista gráfica mexicana Itzel Nájera y explica que retoma referencias del corto animado The Mountain, The Moon Cave and The Sad God y elementos del Día de Muertos, como papel picado, cempasúchil y un xoloitzcuintle.",
-                "context": "Sopitas ubica la obra en la esquina de avenida Álvaro Obregón y calle Orizaba, colonia Roma Norte. La intervención acompaña el regreso de Gorillaz a México y la promoción de una dinámica para fans.",
-                "pending": "El artículo invita a tomarse fotografías y anuncia que el mural servirá para una dinámica vinculada a boletos del Corona Capital 2026. Las condiciones y vigencia deben confirmarse en los canales oficiales de Sopitas; no se afirma que la obra sea una colaboración oficial con la banda.",
-                "method": "Síntesis editorial basada en la publicación original de Sopitas.com del 16 de noviembre de 2026: https://www.sopitas.com/musica/mural-gorillaz-mexico/. La ubicación y la autoría del diseño se atribuyen al medio. La fotografía asignada es un mural urbano de archivo en el Centro de CDMX, no el mural de Gorillaz; las imágenes del reportaje original están acreditadas a Fernando Zavala."
-              },
-              "photo": {
-                "id": "commons_80038563",
-                "kind": "representativa",
-                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Mariachis_-_Xochimilco%2C_Ciudad_de_M%C3%A9xico_II.jpg/960px-Mariachis_-_Xochimilco%2C_Ciudad_de_M%C3%A9xico_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-                "category": "CDMX",
-                "borough": "",
-                "topic": "Mariachis - Xochimilco, Ciudad de México II",
-                "keywords": [
-                  "CDMX"
-                ],
-                "author": "Juan Carlos Fonseca Mata",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Mariachis_-_Xochimilco,_Ciudad_de_M%C3%A9xico_II.jpg"
-              }
-            }
-          ],
-          "brief": {
-            "lead": "Sopitas publicó el 16 de noviembre de 2026 una invitación para visitar un mural dedicado a Gorillaz en la Ciudad de México. El medio atribuye el diseño a la artista gráfica mexicana Itzel Nájera y explica que retoma referencias del corto animado The Mountain, The Moon Cave and The Sad God y elementos del Día de Muertos, como papel picado, cempasúchil y un xoloitzcuintle.",
-            "context": "Sopitas ubica la obra en la esquina de avenida Álvaro Obregón y calle Orizaba, colonia Roma Norte. La intervención acompaña el regreso de Gorillaz a México y la promoción de una dinámica para fans.",
-            "pending": "El artículo invita a tomarse fotografías y anuncia que el mural servirá para una dinámica vinculada a boletos del Corona Capital 2026. Las condiciones y vigencia deben confirmarse en los canales oficiales de Sopitas; no se afirma que la obra sea una colaboración oficial con la banda.",
-            "method": "Síntesis editorial basada en la publicación original de Sopitas.com del 16 de noviembre de 2026: https://www.sopitas.com/musica/mural-gorillaz-mexico/. La ubicación y la autoría del diseño se atribuyen al medio. La fotografía asignada es un mural urbano de archivo en el Centro de CDMX, no el mural de Gorillaz; las imágenes del reportaje original están acreditadas a Fernando Zavala."
-          },
-          "photo": {
-            "id": "contexto_mural_urbano_cdmx_2014",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Mural_en_el_centro_de_la_Ciudad_de_M%C3%A9xico.jpg/960px-Mural_en_el_centro_de_la_Ciudad_de_M%C3%A9xico.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
-            "category": "Cultura",
-            "borough": "",
-            "topic": "Mural de arte urbano en el Centro de la Ciudad de México (2014); imagen representativa, no muestra el mural de Gorillaz de Sopitas.",
-            "keywords": [
-              "mural",
-              "murales",
-              "arte urbano",
-              "graffiti",
-              "street art",
-              "CDMX",
-              "Ciudad de México",
-              "Cultura"
-            ],
-            "author": "LuisRodrigo94",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "source": "https://commons.wikimedia.org/wiki/File:Mural_en_el_centro_de_la_Ciudad_de_M%C3%A9xico.jpg"
-          },
-          "source_url": "https://www.sopitas.com/musica/mural-gorillaz-mexico/"
-        },
-        {
-          "title": "Desfile del 20 de noviembre en CDMX: Ruta, horarios y alternativas viales por cortes a la circulación",
-          "description": "TV Azteca informa que el desfile cívico-militar del 20 de noviembre de 2026 comenzará a las 10:00 horas en el Zócalo y avanzará aproximadamente dos kilómetros hasta el Monumento a la Revolución. La ruta publicada incluye 5 de Mayo, Eje Central Lázaro Cárdenas, avenida Juárez, Paseo de la Reforma y avenida de la República.",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPU3prOG9EMUZySnNHRnZRUkxrcjAzSFBFX19RY0M1Q3h3WmtnanJxUGd4NnVrVWd6bE1ZakFlYjZpZUhtSThLVXRETHpjR1NWT2NJU3dvbTdvRTVZSnBXU2pObzhEMjMyT0M3Yi1VUWtyZnI4UVhPWjdGd0VfZ0NaSGVEOEtMYTZxajZJQWRxM0VTOFN0T3JDYWhHbHEwUm1aVUJ4U2FRVHltY2F2MWFMa0x5WHZ3N0YxcUd5R2tWc1FrMzZkVEJnMGhvSzR0U2VJeWVtd0VFMA?oc=5",
-          "source": "TV Azteca",
-          "date": "2026-11-16",
-          "published_at": "2026-11-16T17:18:15Z",
-          "category": "Movilidad",
-          "borough": "Cuauhtémoc",
-          "location": "Recorrido del Zócalo al Monumento a la Revolución, alcaldía Cuauhtémoc, Ciudad de México",
-          "local_url": "/noticias/?id=9c0c8bd61be38d361c6a&mes=2026-11",
-          "source_url": "https://www.tvazteca.com/aztecanoticias/desfile-del-20-de-noviembre-en-cdmx-ruta-horarios-y-alternativas-viales-por-cortes-a-la-circulacion/?outputType=amp",
-          "alternate_versions": [
-            {
-              "title": "Desfile del 20 de noviembre en CDMX: Ruta, horarios y alternativas viales por cortes a la circulación",
-              "description": "De acuerdo con TV Azteca, el titular publicado es: «Desfile del 20 de noviembre en CDMX: Ruta, horarios y alternativas viales por cortes a la circulación». La información publicada por TV Azteca aborda un asunto que este portal clasifica como Movilidad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPU3prOG9EMUZySnNHRnZRUkxrcjAzSFBFX19RY0M1Q3h3WmtnanJxUGd4NnVrVWd6bE1ZakFlYjZpZUhtSThLVXRETHpjR1NWT2NJU3dvbTdvRTVZSnBXU2pObzhEMjMyT0M3Yi1VUWtyZnI4UVhPWjdGd0VfZ0NaSGVEOEtMYTZxajZJQWRxM0VTOFN0T3JDYWhHbHEwUm1aVUJ4U2FRVHltY2F2MWFMa0x5WHZ3N0YxcUd5R2tWc1FrMzZkVEJnMGhvSzR0U2VJeWVtd0VFMA?oc=5",
-              "source": "TV Azteca",
-              "date": "2026-11-16",
-              "published_at": "2026-11-16T17:18:15Z",
-              "category": "Movilidad",
-              "borough": "",
-              "location": "Ciudad de México (sin alcaldía identificada)",
-              "local_url": "/noticias/?id=9c0c8bd61be38d361c6a&mes=2026-11",
-              "brief": {
-                "lead": "De acuerdo con TV Azteca, el titular publicado es: «Desfile del 20 de noviembre en CDMX: Ruta, horarios y alternativas viales por cortes a la circulación». La información publicada por TV Azteca aborda un asunto que este portal clasifica como Movilidad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-                "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
-                "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-              },
-              "photo": {
-                "id": "reciente_a5a3bc52fa77c066",
-                "kind": "representativa",
-                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Desfile_de_Catrinas_in_Mexico_City_2026_%2852%29.jpg/1280px-Desfile_de_Catrinas_in_Mexico_City_2026_%2852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-                "category": "CDMX",
-                "borough": "",
-                "topic": "Desfile de Catrinas in Mexico City 2026 (52)",
-                "keywords": [
-                  "CDMX"
-                ],
-                "author": "Gedankenstuecke",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Desfile_de_Catrinas_in_Mexico_City_2026_(52).jpg"
-              }
-            },
-            {
-              "title": "Desfile del 20 de noviembre en CDMX: Ruta, horarios y alternativas viales por cortes a la circulación",
-              "description": "TV Azteca informa que el desfile cívico-militar del 20 de noviembre de 2026 comenzará a las 10:00 horas en el Zócalo y avanzará aproximadamente dos kilómetros hasta el Monumento a la Revolución. La ruta publicada incluye 5 de Mayo, Eje Central Lázaro Cárdenas, avenida Juárez, Paseo de la Reforma y avenida de la República.",
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPU3prOG9EMUZySnNHRnZRUkxrcjAzSFBFX19RY0M1Q3h3WmtnanJxUGd4NnVrVWd6bE1ZakFlYjZpZUhtSThLVXRETHpjR1NWT2NJU3dvbTdvRTVZSnBXU2pObzhEMjMyT0M3Yi1VUWtyZnI4UVhPWjdGd0VfZ0NaSGVEOEtMYTZxajZJQWRxM0VTOFN0T3JDYWhHbHEwUm1aVUJ4U2FRVHltY2F2MWFMa0x5WHZ3N0YxcUd5R2tWc1FrMzZkVEJnMGhvSzR0U2VJeWVtd0VFMA?oc=5",
-              "source": "TV Azteca",
-              "date": "2026-11-16",
-              "published_at": "2026-11-16T17:18:15Z",
-              "category": "Movilidad",
-              "borough": "Cuauhtémoc",
-              "location": "Recorrido del Zócalo al Monumento a la Revolución, alcaldía Cuauhtémoc, Ciudad de México",
-              "local_url": "/noticias/?id=9c0c8bd61be38d361c6a&mes=2026-11",
-              "source_url": "https://www.tvazteca.com/aztecanoticias/desfile-del-20-de-noviembre-en-cdmx-ruta-horarios-y-alternativas-viales-por-cortes-a-la-circulacion/?outputType=amp",
-              "brief": {
-                "lead": "TV Azteca informa que el desfile cívico-militar del 20 de noviembre de 2026 comenzará a las 10:00 horas en el Zócalo y avanzará aproximadamente dos kilómetros hasta el Monumento a la Revolución. La ruta publicada incluye 5 de Mayo, Eje Central Lázaro Cárdenas, avenida Juárez, Paseo de la Reforma y avenida de la República.",
-                "context": "El medio atribuye a la información oficial 10 contingentes con más de 2,900 elementos del Ejército, la Fuerza Aérea y la Guardia Nacional. La SSC recomienda como alternativas Eje 1 Norte y Circuito Interior al norte; Eje 1 Oriente, José María Izazaga y avenida Chapultepec al sur; Ejes 3 y 2 Oriente al oriente; e Insurgentes y Circuito Interior al poniente.",
-                "pending": "La publicación del 16 de noviembre describe un evento futuro, no un desfile ya realizado. Los cierres, horarios y alternativas pueden cambiar; consulta los avisos vigentes de la SSC y del Centro de Orientación Vial antes de trasladarte el 20 de noviembre.",
-                "method": "Síntesis editorial propia basada en la publicación de TV Azteca, 16 de noviembre de 2026: https://www.tvazteca.com/aztecanoticias/desfile-del-20-de-noviembre-en-cdmx-ruta-horarios-y-alternativas-viales-por-cortes-a-la-circulacion/?outputType=amp. La ruta y los datos se atribuyen al medio y a la información oficial que cita; no constituyen una verificación independiente."
-              },
-              "photo": {
-                "id": "reciente_d3bf2851210c8f52",
-                "kind": "representativa",
-                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Desfile_de_Catrinas_in_Mexico_City_2026_%2853%29.jpg/1280px-Desfile_de_Catrinas_in_Mexico_City_2026_%2853%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-                "category": "CDMX",
-                "borough": "",
-                "topic": "Desfile de Catrinas in Mexico City 2026 (53)",
-                "keywords": [
-                  "CDMX"
-                ],
-                "author": "Gedankenstuecke",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Desfile_de_Catrinas_in_Mexico_City_2026_(53).jpg"
-              }
-            }
-          ],
-          "brief": {
-            "lead": "TV Azteca informa que el desfile cívico-militar del 20 de noviembre de 2026 comenzará a las 10:00 horas en el Zócalo y avanzará aproximadamente dos kilómetros hasta el Monumento a la Revolución. La ruta publicada incluye 5 de Mayo, Eje Central Lázaro Cárdenas, avenida Juárez, Paseo de la Reforma y avenida de la República.",
-            "context": "El medio atribuye a la información oficial 10 contingentes con más de 2,900 elementos del Ejército, la Fuerza Aérea y la Guardia Nacional. La SSC recomienda como alternativas Eje 1 Norte y Circuito Interior al norte; Eje 1 Oriente, José María Izazaga y avenida Chapultepec al sur; Ejes 3 y 2 Oriente al oriente; e Insurgentes y Circuito Interior al poniente.",
-            "pending": "La publicación del 16 de noviembre describe un evento futuro, no un desfile ya realizado. Los cierres, horarios y alternativas pueden cambiar; consulta los avisos vigentes de la SSC y del Centro de Orientación Vial antes de trasladarte el 20 de noviembre.",
-            "method": "Síntesis editorial propia basada en la publicación de TV Azteca, 16 de noviembre de 2026: https://www.tvazteca.com/aztecanoticias/desfile-del-20-de-noviembre-en-cdmx-ruta-horarios-y-alternativas-viales-por-cortes-a-la-circulacion/?outputType=amp. La ruta y los datos se atribuyen al medio y a la información oficial que cita; no constituyen una verificación independiente."
-          },
-          "photo": {
-            "id": "contexto_monumento_revolucion_desfile_2026",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Monumento_a_la_Revoluci%C3%B3n_CDMX.jpg/960px-Monumento_a_la_Revoluci%C3%B3n_CDMX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "category": "CDMX",
-            "borough": "",
-            "topic": "Monumento a la Revolución, CDMX (archivo 2018; imagen representativa del destino, no del desfile de 2026)",
-            "keywords": [
-              "Monumento a la Revolución",
-              "desfile de la Revolución Mexicana",
-              "ruta del desfile",
-              "20 de noviembre",
-              "Ciudad de México"
-            ],
-            "author": "CésarRood",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "source": "https://commons.wikimedia.org/wiki/File:Monumento_a_la_Revoluci%C3%B3n_CDMX.jpg"
           }
         }
       ]
@@ -7532,8 +7381,46 @@
     },
     {
       "name": "Iztacalco",
-      "count": 176,
+      "count": 177,
       "articles": [
+        {
+          "title": "Chocan Dos Combis y un Vehículo Particular en Agrícola Pantitlán, Iztacalco",
+          "description": "De acuerdo con N+, el titular publicado es: «Chocan Dos Combis y un Vehículo Particular en Agrícola Pantitlán, Iztacalco». De acuerdo con N+, se informa de un hecho vial relacionado con personas o vehículos involucrados en Iztacalco. El encabezado no permite determinar por sí solo si hubo personas lesionadas o fallecidas. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVXMxZmdYaUstUkt4ODNwYUp1X2pURXR6cndzYW5WZzVnd1VYQzlXd3lCY25GeDNiNWpObFdaN2hOS2FJTHR1OFowM2hTMzcxQ3dIOHNQeUQxM0tGaFdsd2F1VThTaFFncU9xWEk3dll2NU9rMEtxN0pEN0ozakxzdTdrb1llWFJyQXZKZ01GdEE4VEY0VjF1dGtXMUtLTFFHWnZqTm1TWk1VRXhCOEpqb2xReS1pandxeDRKMjhLcXRsdF9YODh2ZGE1d05UdEtERjJpTFR0V2d1ZDJZbXlkTWNRR2lEZw?oc=5",
+          "source": "N+",
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T20:49:56Z",
+          "category": "Movilidad",
+          "borough": "Iztacalco",
+          "location": "Iztacalco (mencionada en el titular)",
+          "local_url": "/noticias/?id=2e9034bec5fe79962289&mes=2026-11",
+          "brief": {
+            "lead": "De acuerdo con N+, el titular publicado es: «Chocan Dos Combis y un Vehículo Particular en Agrícola Pantitlán, Iztacalco». De acuerdo con N+, se informa de un hecho vial relacionado con personas o vehículos involucrados en Iztacalco. El encabezado no permite determinar por sí solo si hubo personas lesionadas o fallecidas. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
+            "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
+            "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "contexto_autopista_mexico_queretaro_2008",
+            "kind": "representativa",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Carretera5701.jpg?utm_campaign=index&utm_content=thumbnail_unscaled&utm_source=commons.wikimedia.org",
+            "category": "Movilidad",
+            "borough": "",
+            "topic": "Autopista México–Querétaro en San Juan del Río (2008); archivo, no del km 55 ni del accidente del 14/11/2026.",
+            "keywords": [
+              "autopista México-Querétaro",
+              "carretera 57",
+              "tránsito carretero",
+              "vialidad",
+              "San Juan del Río",
+              "Querétaro"
+            ],
+            "author": "Sir hooky71",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Carretera5701.jpg"
+          }
+        },
         {
           "title": "¡La Jornada Dental Gratuita llega a más de mil vecinos de Iztacalco pese al frío y la lluvia!",
           "description": "De acuerdo con Unomásuno, el titular publicado es: «¡La Jornada Dental Gratuita llega a más de mil vecinos de Iztacalco pese al frío y la lluvia!». El pronóstico recogido por Unomásuno se refiere a lluvias en Iztacalco. Se trata de una previsión, no de una constatación de lluvia en cada calle. Las condiciones pueden variar según la hora y la colonia.",
@@ -8298,43 +8185,31 @@
             "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
             "source": "https://commons.wikimedia.org/wiki/File:007290-001_ESCUELA_DE_PINTUA_EN_IZTACALCO_FEBRERO_19_1946_(31757715646).jpg"
           }
-        },
-        {
-          "title": "Adultos mayores denuncian que sus familiares intentan expulsarlos de su casa en Iztacalco - La Prensa",
-          "description": "De acuerdo con El Sol de México, el titular publicado es: «Adultos mayores denuncian que sus familiares intentan expulsarlos de su casa en Iztacalco - La Prensa». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONHU2aVYxaWJ1VU16dm1CY3Y0TnRESUZULUVpeW92SEdTRWZFNUl6WUJkelVWMVJyZ0VrX1FxTzFEd3dhQkhqbzdfY3VHVUV2MEVBWGg2UmtJLWlRNnRHU05oeWhaQ0p0Unl3OTFYRG1ORHVVeWt6TkZrRkMyWkxjYm5qMWpKeHpLTW9wUXR2V3pyYnNEV1JXMkpQQUZzT1p6M3ZCM1FDYTZleDhxcXVTUFJIbzZjNDhvNmp0R3hDRF9oN0pSUkwwOTU0MnNnc2VCaDhV?oc=5",
-          "source": "El Sol de México",
-          "date": "2026-11-21",
-          "published_at": "2026-11-21T18:33:45Z",
-          "category": "CDMX",
-          "borough": "Iztacalco",
-          "location": "Iztacalco (mencionada en el titular)",
-          "local_url": "/noticias/?id=74698e594d06e2a0bd6a&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con El Sol de México, el titular publicado es: «Adultos mayores denuncian que sus familiares intentan expulsarlos de su casa en Iztacalco - La Prensa». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "alcaldia_iztacalco",
-            "kind": "representativa",
-            "url": "/assets/alcaldias/iztacalco.jpg",
-            "category": "CDMX",
-            "borough": "Iztacalco",
-            "topic": "Iglesia de San Matías en el antiguo pueblo de Iztacalco",
-            "author": "AlejandroLinaresGarcia",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-            "source": "https://commons.wikimedia.org/wiki/File:SanMatiasChurchIztacalco02.jpg"
-          }
         }
       ]
     },
     {
       "name": "Iztapalapa",
-      "count": 312,
+      "count": 313,
       "articles": [
+        {
+          "title": "Vinculan a proceso a “El Coria” por narcomenudeo tras cateo en Iztapalapa",
+          "description": "De acuerdo con Sociedad Noticias, el titular publicado es: «Vinculan a proceso a “El Coria” por narcomenudeo tras cateo en Iztapalapa». La información publicada por Sociedad Noticias aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONlNsTWJSR01UNlJYbUlVTVk0b0xQaVZEWWFNZ2E5ejF4NVJqY1FOdnRRaEtUa1NFTUdZZVc4SGRaSFgtSl9sQ2hwQjhvTzRHUXFwU2dZVnJPT2JtQURwMFU0UHhWU0hMMmk3djlka3hvSEJtWEFnWjJpd1pXT2RHemUzOElHeDZGLUc1RmRzcmVvQ3VTU21IYzVmNzMtRENuRDItQVg4U0tXaFBLMEVpTkhlSQ?oc=5",
+          "source": "Sociedad Noticias",
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T17:30:00Z",
+          "category": "CDMX",
+          "borough": "Iztapalapa",
+          "location": "Iztapalapa (mencionada en el titular)",
+          "local_url": "/noticias/?id=f120906c94f1c637f424&mes=2026-11",
+          "brief": {
+            "lead": "De acuerdo con Sociedad Noticias, el titular publicado es: «Vinculan a proceso a “El Coria” por narcomenudeo tras cateo en Iztapalapa». La información publicada por Sociedad Noticias aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          }
+        },
         {
           "title": "Auto choca contra unidad de transporte público en Iztapalapa; conductora fallece",
           "description": "De acuerdo con El Universal, el titular publicado es: «Auto choca contra unidad de transporte público en Iztapalapa; conductora fallece». La información publicada por El Universal aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -8435,32 +8310,6 @@
           "borough": "Iztapalapa",
           "location": "Iztapalapa (mencionada en el titular)",
           "local_url": "/noticias/?id=c83a80728fbaa1bf9826&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con N+, el titular publicado es: «Choque en Eje 5 Sur y Circuito Interior en Iztapalapa Deja un Muerto». De acuerdo con N+, se informa de un hecho vial relacionado con personas o vehículos involucrados en Iztapalapa. El propio titular señala un fallecimiento, sin que esta ficha agregue cifras ni identidades. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
-            "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
-            "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "contexto_autopista_sol_mexico_acapulco",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg/960px-Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg",
-            "category": "Movilidad",
-            "borough": "",
-            "topic": "Paisaje de la Autopista del Sol en Guerrero (archivo 2008); no muestra el tráfico ni los puntos afectados.",
-            "keywords": [
-              "Autopista del Sol",
-              "México-Acapulco",
-              "carretera",
-              "Guerrero",
-              "Río Mezcala",
-              "tráfico"
-            ],
-            "author": "jc_castaneda",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "source": "https://commons.wikimedia.org/wiki/File:Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg"
-          },
           "alternate_versions": [
             {
               "title": "Choque en Eje 5 Sur y Circuito Interior en Iztapalapa Deja un Muerto",
@@ -8500,7 +8349,33 @@
                 "source": "https://commons.wikimedia.org/wiki/File:Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg"
               }
             }
-          ]
+          ],
+          "brief": {
+            "lead": "De acuerdo con N+, el titular publicado es: «Choque en Eje 5 Sur y Circuito Interior en Iztapalapa Deja un Muerto». De acuerdo con N+, se informa de un hecho vial relacionado con personas o vehículos involucrados en Iztapalapa. El propio titular señala un fallecimiento, sin que esta ficha agregue cifras ni identidades. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
+            "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
+            "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "contexto_autopista_sol_mexico_acapulco",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg/960px-Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg",
+            "category": "Movilidad",
+            "borough": "",
+            "topic": "Paisaje de la Autopista del Sol en Guerrero (archivo 2008); no muestra el tráfico ni los puntos afectados.",
+            "keywords": [
+              "Autopista del Sol",
+              "México-Acapulco",
+              "carretera",
+              "Guerrero",
+              "Río Mezcala",
+              "tráfico"
+            ],
+            "author": "jc_castaneda",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg"
+          }
         },
         {
           "title": "Caso de Sara Santiago e Isaac: ¿Qué sabemos de la desaparición de dos adolescentes en Iztapalapa?",
@@ -9184,74 +9059,6 @@
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
             "source": "https://commons.wikimedia.org/wiki/File:Metro_Iztapalapa_02.jpg"
           }
-        },
-        {
-          "title": "Caso Sara: Niña Desaparece en Iztapalapa; Familiares Bloquean Periférico 18 Horas",
-          "description": "De acuerdo con N+, el titular publicado es: «Caso Sara: Niña Desaparece en Iztapalapa; Familiares Bloquean Periférico 18 Horas». La información publicada por N+ aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeWZkRGhkRG1Pd05ZSUJfNmU4LWZJRUNWRmxhS2gwQUR5Q0R2aHQ5dzU4VUZaT0dkZVpma0xJVnI0SEZuNnN3ZWtMT3NsNkN1YlRoNzAxVUt0T25yNktzaFdXRjR4UzJwajQ1ZEszMkFhQm1qYnR2WTJhaXBNRUZFZ0h1WEhPa2FKMWhpWk03WlkwMFJSR2Y5WXlXTVQxSU01TS0zLVZseE5QR0NKZlRsWkc5eFMwSThNSE55bEJyQVIzVDY1eC1sdWpjQW91SEFpM3NnOUIxXzV5RWZXS2dMTw?oc=5",
-          "source": "N+",
-          "date": "2026-11-25",
-          "published_at": "2026-11-26T03:23:00Z",
-          "category": "CDMX",
-          "borough": "Iztapalapa",
-          "location": "Iztapalapa (mencionada en el titular)",
-          "local_url": "/noticias/?id=ec77fc68444850ab196e&mes=2026-11",
-          "alternate_versions": [
-            {
-              "title": "Caso Sara: Niña Sale de Casa y Desaparece en Iztapalapa; Familiares Bloquean Periférico",
-              "description": "De acuerdo con N+, el titular publicado es: «Caso Sara: Niña Sale de Casa y Desaparece en Iztapalapa; Familiares Bloquean Periférico». La información publicada por N+ aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeWZkRGhkRG1Pd05ZSUJfNmU4LWZJRUNWRmxhS2gwQUR5Q0R2aHQ5dzU4VUZaT0dkZVpma0xJVnI0SEZuNnN3ZWtMT3NsNkN1YlRoNzAxVUt0T25yNktzaFdXRjR4UzJwajQ1ZEszMkFhQm1qYnR2WTJhaXBNRUZFZ0h1WEhPa2FKMWhpWk03WlkwMFJSR2Y5WXlXTVQxSU01TS0zLVZseE5QR0NKZlRsWkc5eFMwSThNSE55bEJyQVIzVDY1eC1sdWpjQW91SEFpM3NnOUIxXzV5RWZXS2dMTw?oc=5",
-              "source": "N+",
-              "date": "2026-11-25",
-              "published_at": "2026-11-26T03:23:00Z",
-              "category": "CDMX",
-              "borough": "Iztapalapa",
-              "location": "Iztapalapa (mencionada en el titular)",
-              "local_url": "/noticias/?id=ec77fc68444850ab196e&mes=2026-11",
-              "brief": {
-                "lead": "De acuerdo con N+, el titular publicado es: «Caso Sara: Niña Sale de Casa y Desaparece en Iztapalapa; Familiares Bloquean Periférico». La información publicada por N+ aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-                "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-                "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-              },
-              "photo": {
-                "id": "commons_16240277",
-                "kind": "representativa",
-                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Cacerolazo_contra_la_violencia_-_Ciudad_de_M%C3%A9xico_-_1.jpg/960px-Cacerolazo_contra_la_violencia_-_Ciudad_de_M%C3%A9xico_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-                "category": "CDMX",
-                "borough": "",
-                "topic": "Cacerolazo contra la violencia en CDMX (archivo); foto representativa, no corresponde a las movilizaciones del 14/11/2026.",
-                "keywords": [
-                  "Ángel de la Independencia Ciudad de México"
-                ],
-                "author": "ProtoplasmaKid",
-                "license": "CC BY-SA 3.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Cacerolazo_contra_la_violencia_-_Ciudad_de_M%C3%A9xico_-_1.jpg"
-              }
-            }
-          ],
-          "brief": {
-            "lead": "De acuerdo con N+, el titular publicado es: «Caso Sara: Niña Desaparece en Iztapalapa; Familiares Bloquean Periférico 18 Horas». La información publicada por N+ aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "commons_51894951",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Bicicletas_en_camell%C3%B3n_en_Avenida_%C3%81lvaro_Obreg%C3%B3n%2C_Ciudad_de_M%C3%A9xico.jpg/960px-Bicicletas_en_camell%C3%B3n_en_Avenida_%C3%81lvaro_Obreg%C3%B3n%2C_Ciudad_de_M%C3%A9xico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "category": "Alcaldías",
-            "borough": "",
-            "topic": "Bicicletas en camellón en Avenida Álvaro Obregón, Ciudad de México",
-            "keywords": [
-              "Álvaro Obregón Ciudad de México"
-            ],
-            "author": "Raul21940",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Bicicletas_en_camell%C3%B3n_en_Avenida_%C3%81lvaro_Obreg%C3%B3n,_Ciudad_de_M%C3%A9xico.jpg"
-          }
         }
       ]
     },
@@ -9329,7 +9136,48 @@
             "license": "CC BY 2.0",
             "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
             "source": "https://commons.wikimedia.org/wiki/File:MX_TV_TEATRO_ANGELA_PERALTA_(46329692434).jpg"
-          }
+          },
+          "alternate_versions": [
+            {
+              "title": "Prevén concluir obras de drenaje en Miguel Hidalgo en febrero de 2027; Tabe pide agilizar trabajos",
+              "description": "De acuerdo con El Universal, el titular publicado es: «Prevén concluir obras de drenaje en Miguel Hidalgo en febrero de 2027; Tabe pide agilizar trabajos». La información publicada por El Universal aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+              "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZUJoSlNaX2pSQzYxQndxWTFHUTY0ZGxmajZpNzl3V3RKOVVheWRqMkpjTGFoUlpJdF9YLWJNMW1CX1BCS3dOWGpFemRPS0RhMG1JNVlwMnpPWmc5S1phTHBqbmxyN2J1NTcxOWRoUmx4d0Q3bHUwYVlTNDN1TWdNLXRneUdDTmtuUGp6NDJpalY4Zm9VY01tV3NnMk5GenptYXk2dTVTR1ZOcTByUFdzNmtNSHpjVnVObXNmSFlBeXl2ejNtVmoyOHJUVmhtclVKRXg0R09aM2l5U1lJZnVzNTVQSmdqeVdLMVHSAeoBQVVfeXFMUGVCaEpTWl9qUkM2MUJ3cVkxR1E2NGRsZmo2aTc5d1d0SjlVYXlkajJKY0xhaFJaSXRfWC1iTTFtQl9QQkt3TlhqRXpkT0tEYTBtSTVZcDJ6T1pnOUtaYUxwam5scjdidTU3MTlkaFJseHdEN2x1MGFZUzQzdU1nTS10Z3lHQ05rblBqejQyaWpWOGZvVWNNbVdzZzJORnp6bWF5NnU1U0dWTnEwclBXczZrTUh6Y1Z1Tm1zZkhZQXl5dnozbVZqMjhyVFZobXJVSkV4NEdPWjNpeVNZSWZ1czU1UEpnanlXSzFR?oc=5",
+              "source": "El Universal",
+              "date": "2026-11-29",
+              "published_at": "2026-11-29T23:12:59Z",
+              "category": "CDMX",
+              "borough": "Miguel Hidalgo",
+              "location": "Miguel Hidalgo (mencionada en el titular)",
+              "local_url": "/noticias/?id=77c097614716c53bef1e&mes=2026-11",
+              "brief": {
+                "lead": "De acuerdo con El Universal, el titular publicado es: «Prevén concluir obras de drenaje en Miguel Hidalgo en febrero de 2027; Tabe pide agilizar trabajos». La información publicada por El Universal aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+                "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+                "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+              },
+              "photo": {
+                "id": "contexto_teatro_angela_peralta",
+                "kind": "representativa",
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/MX_TV_TEATRO_ANGELA_PERALTA_%2846329692434%29.jpg/1280px-MX_TV_TEATRO_ANGELA_PERALTA_%2846329692434%29.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+                "category": "CDMX",
+                "borough": "",
+                "topic": "Teatro Ángela Peralta, Polanco, alcaldía Miguel Hidalgo, Ciudad de México (fotografía de 2019; no corresponde al informe de 2026)",
+                "keywords": [
+                  "Teatro Ángela Peralta",
+                  "Polanco",
+                  "Miguel Hidalgo",
+                  "alcaldía Miguel Hidalgo",
+                  "Mauricio Tabe",
+                  "Quinto Informe de Gobierno",
+                  "informe de gobierno"
+                ],
+                "author": "Secretaría de Cultura Ciudad de México",
+                "license": "CC BY 2.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:MX_TV_TEATRO_ANGELA_PERALTA_(46329692434).jpg"
+              }
+            }
+          ]
         },
         {
           "title": "Vecinos denuncian que “motelitos de lujo” reabrieron en Miguel Hidalgo pese a clausuras",
@@ -10912,8 +10760,26 @@
     },
     {
       "name": "Tláhuac",
-      "count": 214,
+      "count": 215,
       "articles": [
+        {
+          "title": "Así se Ve desde el Aire la Zona Afectada por una Fuga de Agua en Tláhuac, CDMX",
+          "description": "De acuerdo con N+, el titular publicado es: «Así se Ve desde el Aire la Zona Afectada por una Fuga de Agua en Tláhuac, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVjVXTm5nQWpFZVdlT05iTGtvbUVyMkFDQ1NQUzMzWl9fdzJfcjFiMEtEWXVOckctSjZCLXZLSzdNX1Ixa25tSXViRVdQV1FTOU42cHZoRy1qMDFoeldVZ2ZpUFM0TXlzT0hRYUNmNjNheVY4ZkNqenRWTFN5bGhJV1VKUzh3Z0ZoVGpyMkx6WWJ6Y0pBcVFvNVM5a0VSV21SLWNZczFhQXRhNW1aN2x1bFlISkV1SHlCQzV3dmNwaG1KOE1tb3JPY01LVmszbjF4dVpmaUhmLWpSUF8wYzN0RU8zR0d6b0w3LWc?oc=5",
+          "source": "N+",
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T17:35:27Z",
+          "category": "CDMX",
+          "borough": "Tláhuac",
+          "location": "Tláhuac (mencionada en el titular)",
+          "local_url": "/noticias/?id=ceb6599bd57b0e9009d4&mes=2026-11",
+          "brief": {
+            "lead": "De acuerdo con N+, el titular publicado es: «Así se Ve desde el Aire la Zona Afectada por una Fuga de Agua en Tláhuac, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          }
+        },
         {
           "title": "Megafuga de agua afecta viviendas en Tláhuac y anticipan reducción del suministro en la zona oriente",
           "description": "De acuerdo con CDMX PRESS, el titular publicado es: «Megafuga de agua afecta viviendas en Tláhuac y anticipan reducción del suministro en la zona oriente». La información publicada por CDMX PRESS aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -10961,32 +10827,6 @@
           "borough": "Tláhuac",
           "location": "Tláhuac (mencionada en el titular)",
           "local_url": "/noticias/?id=3e9b8e234ba9abe6e781&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con Maya Comunicación, el titular publicado es: «Megafuga en Tláhuac inunda 30 casas y corta agua hasta diciembre». La información publicada por Maya Comunicación aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "contexto_tlahuac_plaza_denuncias",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Tl%C3%A1huac-Plaza_central.JPG/960px-Tl%C3%A1huac-Plaza_central.JPG?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
-            "category": "Alcaldías",
-            "borough": "",
-            "topic": "Explanada y parroquia de San Pedro Tláhuac (archivo 2011; imagen de contexto, no documenta denuncias de 2024)",
-            "keywords": [
-              "Tláhuac",
-              "San Pedro Tláhuac",
-              "Explanada delegacional",
-              "Parroquia de San Pedro Apóstol",
-              "Ciudad de México",
-              "denuncias por colonia"
-            ],
-            "author": "Yavidaxiu",
-            "license": "CC BY 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-            "source": "https://commons.wikimedia.org/wiki/File:Tl%C3%A1huac-Plaza_central.JPG"
-          },
           "alternate_versions": [
             {
               "title": "Megafuga en Tláhuac inunda 30 casas y corta agua hasta diciembre",
@@ -11026,7 +10866,33 @@
                 "source": "https://commons.wikimedia.org/wiki/File:Tl%C3%A1huac-Plaza_central.JPG"
               }
             }
-          ]
+          ],
+          "brief": {
+            "lead": "De acuerdo con Maya Comunicación, el titular publicado es: «Megafuga en Tláhuac inunda 30 casas y corta agua hasta diciembre». La información publicada por Maya Comunicación aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "contexto_tlahuac_plaza_denuncias",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Tl%C3%A1huac-Plaza_central.JPG/960px-Tl%C3%A1huac-Plaza_central.JPG?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "category": "Alcaldías",
+            "borough": "",
+            "topic": "Explanada y parroquia de San Pedro Tláhuac (archivo 2011; imagen de contexto, no documenta denuncias de 2024)",
+            "keywords": [
+              "Tláhuac",
+              "San Pedro Tláhuac",
+              "Explanada delegacional",
+              "Parroquia de San Pedro Apóstol",
+              "Ciudad de México",
+              "denuncias por colonia"
+            ],
+            "author": "Yavidaxiu",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Tl%C3%A1huac-Plaza_central.JPG"
+          }
         },
         {
           "title": "Megafuga de Agua Inunda Más de 30 Viviendas y Afecta el Suministro en Tláhuac, CDMX",
@@ -11676,24 +11542,6 @@
           "borough": "Tláhuac",
           "location": "Tláhuac (mencionada en el titular)",
           "local_url": "/noticias/?id=54c4c1813d100e5ceaba&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con El Universal, el titular publicado es: «Comerciantes bloquean Avenida Tláhuac para exigir liberación de un compañero». La información publicada por El Universal aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          }
-        },
-        {
-          "title": "Comerciantes bloquean Avenida Tláhuac para exigir liberación de un compañero",
-          "description": "De acuerdo con El Universal, el titular publicado es: «Comerciantes bloquean Avenida Tláhuac para exigir liberación de un compañero». La información publicada por El Universal aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQU2pVbGVNbkQtOEMwMkVjY041RlNyYTRXUHMxWTFsSVlNZDI5OTBCSHJ3cEdHT0dsRXdPWllVVkluakpUczkwUGJtZFNWS24xSUlQT0s2NFVfQlNfU0dNSjQ0SjU4S3hqQVRvS3hyc0pWbGpRZEJZWVdwa05lYjdRYWQ4MHFxUnF1dXpxRG9XRWlpaFZBRGhSSXJKR1JMcXo2eldnazBtMGdqMG5abVlLLW12YTJCbnVSSWV6eUZXYU04N1N3VUx2Rzl1bHdMTkpRTnBCd2J3bDBHUzRUUXVSdUgxNE5xcHY3b0pjV0JEblFpZHd2ZHkwVEF0QktGUGfSAZMCQVVfeXFMT19wc0NQdXJEeGJ0S3BRVWVQVlRRUUJjM1FMVFYyQmNPamN1czBOVHFPek1QNWlRdl9RbU1CX1dId1pNdXpURnBVdEFfWTRDMTExQ2dybUhwUklod1pCZDFWNHpUOEFiZl85N2Q5bEp2d1JseEZUQjJ6QWtVd09USVZwc2VKQlpIVmphTUFkekkwNzU1Rkl3eWFPNUlRLTFlbUdJUmVDY1NucmQ1dTMtR0pzYS00ay1id3RKOHZESVNsWWtUY2JyZm5lSzl6MXMza0RmaUlPZW1kWHFKQk9rVGtJY1g0QmxnNUVFZUtpd0VkNmt6X1c1eTlndFlGVW5GbmtsVzZkSkxEbWhQa19XT0lTZTg?oc=5",
-          "source": "El Universal",
-          "date": "2026-11-24",
-          "published_at": "2026-11-24T06:34:06Z",
-          "category": "CDMX",
-          "borough": "Tláhuac",
-          "location": "Tláhuac (mencionada en el titular)",
-          "local_url": "/noticias/?id=af34e3456cda28147b3d&mes=2026-11",
           "brief": {
             "lead": "De acuerdo con El Universal, el titular publicado es: «Comerciantes bloquean Avenida Tláhuac para exigir liberación de un compañero». La información publicada por El Universal aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
             "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
@@ -12628,8 +12476,41 @@
     },
     {
       "name": "Venustiano Carranza",
-      "count": 85,
+      "count": 86,
       "articles": [
+        {
+          "title": "Detienen a dos extranjeros con más de 40 bolsitas con mariguana en Venustiano Carranza, CdMx",
+          "description": "De acuerdo con MILENIO, el titular publicado es: «Detienen a dos extranjeros con más de 40 bolsitas con mariguana en Venustiano Carranza, CdMx». Una nota de MILENIO comunica un caso relacionado con una detención o una presunta conducta delictiva en Venustiano Carranza. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLXYzNnJQc0tNZW01M1dZdGk0cXNaNFVQaUpBVC05UjVsdXBIS0VIc0hFVFR2ZEhiVXgyUmx0VHFmZTBPR2lCTVloM3IxdWY5NXQ3ZnFRay1UTnVBWWEzRGdqZ0xsd0dHbUtHc0NnaWx1R3ZmV1E4Q0hDeEcwdHVDZlJVUkZVNm10XzI3anlaOGpXLTZWTVlQTVk4Mncwd9IBngFBVV95cUxOLXYzNnJQc0tNZW01M1dZdGk0cXNaNFVQaUpBVC05UjVsdXBIS0VIc0hFVFR2ZEhiVXgyUmx0VHFmZTBPR2lCTVloM3IxdWY5NXQ3ZnFRay1UTnVBWWEzRGdqZ0xsd0dHbUtHc0NnaWx1R3ZmV1E4Q0hDeEcwdHVDZlJVUkZVNm10XzI3anlaOGpXLTZWTVlQTVk4Mncwdw?oc=5",
+          "source": "MILENIO",
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T20:36:00Z",
+          "category": "Seguridad",
+          "borough": "Venustiano Carranza",
+          "location": "Venustiano Carranza (mencionada en el titular)",
+          "local_url": "/noticias/?id=04c8ef01a6dcc6fdcc66&mes=2026-11",
+          "brief": {
+            "lead": "De acuerdo con MILENIO, el titular publicado es: «Detienen a dos extranjeros con más de 40 bolsitas con mariguana en Venustiano Carranza, CdMx». Una nota de MILENIO comunica un caso relacionado con una detención o una presunta conducta delictiva en Venustiano Carranza. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "seguridad",
+            "kind": "representativa",
+            "url": "/assets/fotos/seguridad.jpg",
+            "category": "Seguridad",
+            "borough": "",
+            "topic": "Patrulla de Ciudad de México",
+            "keywords": [
+              "Seguridad"
+            ],
+            "author": "RainerRowe",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.es",
+            "source": "https://commons.wikimedia.org/wiki/File:Patrulla_cdmx.jpg"
+          }
+        },
         {
           "title": "Hombre muere por disparo en la cabeza y otro resulta lesionado en Venustiano Carranza; hay dos detenidos",
           "description": "De acuerdo con MILENIO, el titular publicado es: «Hombre muere por disparo en la cabeza y otro resulta lesionado en Venustiano Carranza; hay dos detenidos». La información publicada por MILENIO aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -13412,44 +13293,6 @@
             "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
             "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
           }
-        },
-        {
-          "title": "Otra explosión en CDMX; estalla horno de panadería en Venustiano Carranza y deja 7 lesionados",
-          "description": "De acuerdo con Nación321, el titular publicado es: «Otra explosión en CDMX; estalla horno de panadería en Venustiano Carranza y deja 7 lesionados». La información publicada por Nación321 aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTmxlLV9pQTRXTVZmanJnZXYyVXBYN0ZZbUN2R3lScGhISVBmYWhQSmJ3TGpRMHZUOWF1Wnd2cTk5RndEUDFTVU5RMmdzUWhfeC1oaFF1MFIzbmlaM09GV2pPTkhnVDlZY0p2RElhUUdNbjNfamdvN1V1QmtaaDJucTRnNGktRFJvbGJtNTNubkhvNXlwYWpYcjJzMEliaGROelBueFBjMDFiOTdadHlrM1FfZHg4ZWx1WjdnclA0dWdRaGNMMWlmelp5WjZNLTJVLVBr?oc=5",
-          "source": "Nación321",
-          "date": "2026-11-16",
-          "published_at": "2026-11-16T19:52:28Z",
-          "category": "CDMX",
-          "borough": "Venustiano Carranza",
-          "location": "Venustiano Carranza (mencionada en el titular)",
-          "local_url": "/noticias/?id=94b3bf7cf6efa0cb2971&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con Nación321, el titular publicado es: «Otra explosión en CDMX; estalla horno de panadería en Venustiano Carranza y deja 7 lesionados». La información publicada por Nación321 aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "contexto_jardin_balbuena_denuncias",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Vista_a%C3%A9rea_del_Vel%C3%B3dromo_Ol%C3%ADmpico_Agust%C3%ADn_Melgar_y_sus_alrededores_07.jpg/960px-Vista_a%C3%A9rea_del_Vel%C3%B3dromo_Ol%C3%ADmpico_Agust%C3%ADn_Melgar_y_sus_alrededores_07.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
-            "category": "Alcaldías",
-            "borough": "",
-            "topic": "Vista aérea de la colonia Jardín Balbuena y alrededores, alcaldía Venustiano Carranza (archivo 2025; imagen contextual, no documenta las denuncias de ",
-            "keywords": [
-              "Jardín Balbuena",
-              "Venustiano Carranza",
-              "Velódromo Olímpico Agustín Melgar",
-              "Parque Galindo",
-              "Ciudad de México",
-              "denuncias por colonia"
-            ],
-            "author": "ProtoplasmaKid",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "source": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_del_Vel%C3%B3dromo_Ol%C3%ADmpico_Agust%C3%ADn_Melgar_y_sus_alrededores_07.jpg"
-          }
         }
       ]
     },
@@ -13468,24 +13311,6 @@
           "borough": "Xochimilco",
           "location": "Xochimilco (mencionada en el titular)",
           "local_url": "/noticias/?id=f6cfe3ac82050b97a671&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con El Sol de México, el titular publicado es: «Xochimilco busca regularizar 40 asentamientos irregulares con apoyo de la UNAM - La Prensa». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "alcaldia_xochimilco",
-            "kind": "representativa",
-            "url": "/assets/alcaldias/xochimilco.jpg",
-            "category": "CDMX",
-            "borough": "Xochimilco",
-            "topic": "Trajineras y canales de Xochimilco",
-            "author": "Xbauerx",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Trajineras_de_Xochimilco.jpg"
-          },
           "alternate_versions": [
             {
               "title": "Xochimilco busca regularizar 40 asentamientos irregulares con apoyo de la UNAM",
@@ -13517,7 +13342,25 @@
                 "source": "https://commons.wikimedia.org/wiki/File:Trajineras_de_Xochimilco.jpg"
               }
             }
-          ]
+          ],
+          "brief": {
+            "lead": "De acuerdo con El Sol de México, el titular publicado es: «Xochimilco busca regularizar 40 asentamientos irregulares con apoyo de la UNAM - La Prensa». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "alcaldia_xochimilco",
+            "kind": "representativa",
+            "url": "/assets/alcaldias/xochimilco.jpg",
+            "category": "CDMX",
+            "borough": "Xochimilco",
+            "topic": "Trajineras y canales de Xochimilco",
+            "author": "Xbauerx",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Trajineras_de_Xochimilco.jpg"
+          }
         },
         {
           "title": "Cosechan productores de Xochimilco más de 2 millones de nochebuenas",
