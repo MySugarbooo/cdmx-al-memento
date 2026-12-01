@@ -14,7 +14,7 @@
    );
   }catch{return false}
  };
- const validArticle=a=>a&&typeof a.title==='string'&&trustedURL(a.url,a.editorial_verified);
+ const hasCreditedPhoto=a=>{\n  const p=a?.photo;\n  if(!p||typeof p.url!=='string'||typeof p.author!=='string'||typeof p.license!=='string'||typeof p.licenseUrl!=='string'||typeof p.source!=='string')return false;\n  return /^https:\\/\\/(?:thumb|upload)\\.wikimedia\\.org\\/wikipedia\\/commons\\//.test(p.url)||/^\\/assets\\/fotos\\/[a-zA-Z0-9_-]+\\.jpe?g$/.test(p.url);\n };\n const validArticle=a=>a&&typeof a.title==='string'&&trustedURL(a.url,a.editorial_verified)&&hasCreditedPhoto(a);
  const cleanBorough=name=>BOROUGHS.includes(name)?name:'';
  const stored=(key)=>{try{return localStorage.getItem(key)}catch{return null}};
  const save=(key,value)=>{try{localStorage.setItem(key,value);return true}catch{return false}};
