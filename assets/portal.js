@@ -17,7 +17,7 @@
  const hasCreditedPhoto=a=>{
   const p=a?.photo;
   if(!p||typeof p.url!=='string'||typeof p.author!=='string'||typeof p.license!=='string'||typeof p.licenseUrl!=='string'||typeof p.source!=='string')return false;
-  return /^https:\/\/(?:thumb|upload)\.wikimedia\.org\/wikipedia\/commons\//.test(p.url)||^\/assets\/fotos\/[a-zA-Z0-9_-]+\.jpe?g$/.test(p.url);
+  return /^https:\/\/(?:thumb|upload)\.wikimedia\.org\/wikipedia\/commons\//.test(p.url)||/^\/assets\/fotos\/[a-zA-Z0-9_-]+\.jpe?g$/.test(p.url);
  };
  const validArticle=a=>a&&typeof a.title==='string'&&trustedURL(a.url,a.editorial_verified)&&hasCreditedPhoto(a);
  const cleanBorough=name=>BOROUGHS.includes(name)?name:'';
