@@ -37,7 +37,7 @@
  const hasCreditedPhoto=article=>{
   const photo=article?.photo;
   if(!photo||typeof photo.url!=='string'||typeof photo.author!=='string'||typeof photo.license!=='string'||typeof photo.licenseUrl!=='string'||typeof photo.source!=='string')return false;
-  return /^https:\/\/(?:thumb|upload)\\.wikimedia\\.org\\/wikipedia\\/commons\\//.test(photo.url)||/^\\/assets\\/fotos\\/[a-zA-Z0-9_-]+\\.jpe?g$/.test(photo.url);
+  return /^https:\/\/(?:thumb|upload)\.wikimedia\.org\/wikipedia\/commons\//.test(photo.url)||/^\/assets\/fotos\/[a-zA-Z0-9_-]+\.jpe?g$/.test(photo.url);
  };
  const dateFormat=new Intl.DateTimeFormat('es-MX',{
   timeZone:'America/Mexico_City',day:'2-digit',month:'long',year:'numeric'
