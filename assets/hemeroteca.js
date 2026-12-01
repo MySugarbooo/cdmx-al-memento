@@ -251,7 +251,7 @@
    }
    const data=entries.get(active)||{count:0,articles:[]};
    const rows=sortItems((Array.isArray(data.articles)?data.articles:[])
-        .filter(a=>validExternal(a.url)));
+        .filter(a=>validExternal(a.url)&&hasCreditedPhoto(a)));
    for(const article of rows)container.append(articleCard(article));
    if(!rows.length)empty(container,'Todavía no hay noticias archivadas que mencionen '+active+'. Puedes explorar otros meses.');
    const count=Math.max(0,Number(data.count)||0);
