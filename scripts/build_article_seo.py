@@ -957,6 +957,10 @@ def recent_article_links(articles, limit=12):
         ident = article_id(item)
         if not ident or not item.get("title") or ident in seen_ids:
             continue
+        # No indexar enlaces de noticias sin fotografía acreditada.
+        photo = item.get("photo")
+        if not (isinstance(photo, dict) and photo.get("url") and photo.get("author") and photo.get("license") and photo.get("licenseUrl") and photo.get("source")):
+            continue
         seen_ids.add(ident)
         links.append((ident, item["title"]))
         if len(links) >= limit:
