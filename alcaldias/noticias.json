@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 17:11 UTC",
+  "updated": "2026-12-05 00:00 UTC",
   "boroughs": [
     {
       "name": "La Magdalena Contreras",
@@ -824,8 +824,41 @@
     },
     {
       "name": "Álvaro Obregón",
-      "count": 97,
+      "count": 98,
       "articles": [
+        {
+          "title": "Arde camioneta en Álvaro Obregón; propietario denuncia que el incendio fue provocado",
+          "description": "De acuerdo con El Sol de México, el titular publicado es: «Arde camioneta en Álvaro Obregón; propietario denuncia que el incendio fue provocado». La información publicada por El Sol de México aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYU1iVGxQbDlYRlhZQnVBTm9ZbmZfdkduS0NYd0h3Ykk5YzJ0aFZXQUdHTzdqLVd2TTVBZE5GTVk2TkZEOTNxQmVnaVVvR0xnRkxlTFlrc0tQdHh6NG1IbGlZaXVnTWQ3NXdwVDFUczdPNTZkSnZQV2RyQjB4bkc3RUJ5bFRuM2YwQ2xjOVRNODY2a3FKVG9TdHRxN211Nk9FTGJuT0tuU3Z5VGdRNWkzT1NFMUVsOTRVc3dzMnlic0JkUWxSamFycHZmYw?oc=5",
+          "source": "El Sol de México",
+          "date": "2026-12-04",
+          "published_at": "2026-12-04T21:00:00Z",
+          "category": "Seguridad",
+          "borough": "Álvaro Obregón",
+          "location": "Álvaro Obregón (mencionada en el titular)",
+          "local_url": "/noticias/?id=aca304ced0c45af40e29&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con El Sol de México, el titular publicado es: «Arde camioneta en Álvaro Obregón; propietario denuncia que el incendio fue provocado». La información publicada por El Sol de México aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_75139351",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_3077_%2829724116397%29.jpg/960px-Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_3077_%2829724116397%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "Seguridad",
+            "borough": "",
+            "topic": "Equipo de trabajo de los Bomberos CDMX IMG 3077 (29724116397)",
+            "keywords": [
+              "Bomberos Ciudad de México"
+            ],
+            "author": "Gobierno CDMX",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_3077_(29724116397).jpg"
+          }
+        },
         {
           "title": "Familia halla urna con cenizas afuera de su casa en alcaldía Álvaro Obregón; así descubrieron quién la dejó |",
           "description": "De acuerdo con Milenio, el titular publicado es: «Familia halla urna con cenizas afuera de su casa en alcaldía Álvaro Obregón; así descubrieron quién la dejó |». La información publicada por Milenio aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -1668,31 +1701,145 @@
             "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
             "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
           }
-        },
-        {
-          "title": "Fuga de agua en Álvaro Obregón: vecinos reportan miles de litros desperdiciados",
-          "description": "De acuerdo con El Heraldo de México, el titular publicado es: «Fuga de agua en Álvaro Obregón: vecinos reportan miles de litros desperdiciados». La información publicada por El Heraldo de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcXZsaW1YN1g1WDRhRjZOV1hEVzdvQUktMlJzZTNCT3FMLXJSTnZMU1F6NndZeGpIRnlPSm1lRUZ4dl9zSWQ2dlhNVlFWLWMxa1l0TGdFSm0xelJsbllOV19VVWk0WW9ZNlAyRFVvT18yRENMUTY1Q2pkNFNoZHRzTG53UHlLNF9xU0V2YXROek5tU1lkZmE5NXluSDJ2TnpFeFhJb3BxZ09PRW4xWnhobDlidjcySDExR3Ixeml4N3N2bHUxNmV1eFpKWWRZYW01TWR3SmdrcjRDQQ?oc=5",
-          "source": "El Heraldo de México",
-          "date": "2026-11-16",
-          "published_at": "2026-11-16T13:53:36Z",
-          "category": "CDMX",
-          "borough": "Álvaro Obregón",
-          "location": "Álvaro Obregón (mencionada en el titular)",
-          "local_url": "/noticias/?id=774704ff0ab784933e3e&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con El Heraldo de México, el titular publicado es: «Fuga de agua en Álvaro Obregón: vecinos reportan miles de litros desperdiciados». La información publicada por El Heraldo de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          }
         }
       ]
     },
     {
       "name": "Azcapotzalco",
-      "count": 227,
+      "count": 228,
       "articles": [
+        {
+          "title": "Azcapotzalco entrega dictamen de seguridad estructural al CENDI Nueva Santa María",
+          "description": "De acuerdo con El Sol de México, el titular publicado es: «Azcapotzalco entrega dictamen de seguridad estructural al CENDI Nueva Santa María». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQU2ZRR3lCS3gzMTR4a2I4TEZGZHdocjN3QXRFRGh1NjhoUEdMVnpScEVSZEhUN29rZHpiSnJOendnWU5VSnZzSXhZejZ1TldiVmgwVG80XzU3dFhWdkJBZXFZRjIwbE5IU3RQWkNadEFCU29rRnBkQVRDTzg0dnRuVXpRQUx2clQ0eXZHWURhb21Lb3JSMHp4ZWZUeXFQX0NEOFZTZUFLMTRHQ0k3cS02dWpxZTR5NkQ1ZnhHaXhBejV3TkEwejVyYXRMa0ZrOTUyNklBMlI0TEJKLTQ?oc=5",
+          "source": "El Sol de México",
+          "date": "2026-12-04",
+          "published_at": "2026-12-04T20:37:01Z",
+          "category": "CDMX",
+          "borough": "Azcapotzalco",
+          "location": "Azcapotzalco (mencionada en el titular)",
+          "local_url": "/noticias/?id=2395c62ac6172633f7f3&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con El Sol de México, el titular publicado es: «Azcapotzalco entrega dictamen de seguridad estructural al CENDI Nueva Santa María». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "contexto_cendi_pilares_vc_2019",
+            "kind": "representativa",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/CENDI_PILARES_04.jpg",
+            "category": "Educación",
+            "borough": "",
+            "topic": "Antiguo CENDI de la Cámara de Diputados, Venustiano Carranza (2019); se anunció convertirlo en PILARES, no es uno de los nuevos centros.",
+            "keywords": [
+              "CENDI",
+              "centro de desarrollo infantil",
+              "primera infancia",
+              "educación inicial",
+              "guardería",
+              "estancia infantil",
+              "Venustiano Carranza",
+              "PILARES"
+            ],
+            "author": "Gobierno de la Ciudad de México",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:CENDI_PILARES_04.jpg"
+          }
+        },
+        {
+          "title": "Subejercicio en Azcapotzalco: frena 849 mdp en 2026 y pide 300 mdp más para 2027",
+          "description": "De acuerdo con Reporte Indigo, el titular publicado es: «Subejercicio en Azcapotzalco: frena 849 mdp en 2026 y pide 300 mdp más para 2027». La información publicada por Reporte Indigo aborda un asunto que este portal clasifica como Gobierno. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSFJ5X2ZRX0JibFMtOWViWl9GSUhOR0toY0RFNkdJOEhvWDh2MjJ1Rjh3NGxHOTdWbzV2aFRaWWhCdEVLY1NwUGV0cS02a1JOdXNXSWFXN3pKaDFnQTdfSHhYbVE2aUpKY0hRTEFDZHJ5bDNDeC1RMlNadjBwY3BUYlcyd1hGX0N5T0pxTVExX01WY0otNHQ4Vk9YUDJFSVZNeC10TXRERGNuY25ycXZndGh2M0xLaWNqWTBtdExxRzg3ZkRtYnB1dGJLck1iQQ?oc=5",
+          "source": "Reporte Indigo",
+          "date": "2026-12-04",
+          "published_at": "2026-12-04T18:35:07Z",
+          "category": "Gobierno",
+          "borough": "Azcapotzalco",
+          "location": "Azcapotzalco (mencionada en el titular)",
+          "local_url": "/noticias/?id=d791ff2a9514682ce476&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con Reporte Indigo, el titular publicado es: «Subejercicio en Azcapotzalco: frena 849 mdp en 2026 y pide 300 mdp más para 2027». La información publicada por Reporte Indigo aborda un asunto que este portal clasifica como Gobierno. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Las decisiones administrativas pueden influir en servicios, trámites y derechos; conviene conocer sus condiciones y a quiénes afectan.",
+            "pending": "Es indispensable consultar los acuerdos, comunicados o documentos oficiales antes de dar una medida por vigente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "alcaldia_azcapotzalco",
+            "kind": "representativa",
+            "url": "/assets/alcaldias/azcapotzalco.jpg",
+            "category": "CDMX",
+            "borough": "Azcapotzalco",
+            "topic": "Parroquia de Santa Catarina, Azcapotzalco",
+            "author": "Ivan alcantara",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:PARROQUIA_DE_SANTA_CATARINA_%28AZCAPOTZALCO%29.jpg"
+          },
+          "alternate_versions": [
+            {
+              "title": "Subejercicio en Azcapotzalco: frena 849 mdp en 2026 y pide 300 mdp más para 2027",
+              "description": "De acuerdo con Reporte Indigo, el titular publicado es: «Subejercicio en Azcapotzalco: frena 849 mdp en 2026 y pide 300 mdp más para 2027». La información publicada por Reporte Indigo aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSFJ5X2ZRX0JibFMtOWViWl9GSUhOR0toY0RFNkdJOEhvWDh2MjJ1Rjh3NGxHOTdWbzV2aFRaWWhCdEVLY1NwUGV0cS02a1JOdXNXSWFXN3pKaDFnQTdfSHhYbVE2aUpKY0hRTEFDZHJ5bDNDeC1RMlNadjBwY3BUYlcyd1hGX0N5T0pxTVExX01WY0otNHQ4Vk9YUDJFSVZNeC10TXRERGNuY25ycXZndGh2M0xLaWNqWTBtdExxRzg3ZkRtYnB1dGJLck1iQQ?oc=5",
+              "source": "Reporte Indigo",
+              "date": "2026-12-04",
+              "published_at": "2026-12-04T06:43:34Z",
+              "category": "CDMX",
+              "borough": "Azcapotzalco",
+              "location": "Azcapotzalco (mencionada en el titular)",
+              "local_url": "/noticias/?id=d791ff2a9514682ce476&mes=2026-12",
+              "brief": {
+                "lead": "De acuerdo con Reporte Indigo, el titular publicado es: «Subejercicio en Azcapotzalco: frena 849 mdp en 2026 y pide 300 mdp más para 2027». La información publicada por Reporte Indigo aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+                "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+                "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+              },
+              "photo": {
+                "id": "alcaldia_azcapotzalco",
+                "kind": "representativa",
+                "url": "/assets/alcaldias/azcapotzalco.jpg",
+                "category": "CDMX",
+                "borough": "Azcapotzalco",
+                "topic": "Parroquia de Santa Catarina, Azcapotzalco",
+                "author": "Ivan alcantara",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:PARROQUIA_DE_SANTA_CATARINA_%28AZCAPOTZALCO%29.jpg"
+              }
+            },
+            {
+              "title": "Subejercicio en Azcapotzalco: frena 849 mdp en 2026 y pide 300 mdp más para 2027",
+              "description": "De acuerdo con Reporte Indigo, el titular publicado es: «Subejercicio en Azcapotzalco: frena 849 mdp en 2026 y pide 300 mdp más para 2027». La información publicada por Reporte Indigo aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSFJ5X2ZRX0JibFMtOWViWl9GSUhOR0toY0RFNkdJOEhvWDh2MjJ1Rjh3NGxHOTdWbzV2aFRaWWhCdEVLY1NwUGV0cS02a1JOdXNXSWFXN3pKaDFnQTdfSHhYbVE2aUpKY0hRTEFDZHJ5bDNDeC1RMlNadjBwY3BUYlcyd1hGX0N5T0pxTVExX01WY0otNHQ4Vk9YUDJFSVZNeC10TXRERGNuY25ycXZndGh2M0xLaWNqWTBtdExxRzg3ZkRtYnB1dGJLck1iQQ?oc=5",
+              "source": "Reporte Indigo",
+              "date": "2026-12-04",
+              "published_at": "2026-12-04T12:30:19Z",
+              "category": "CDMX",
+              "borough": "Azcapotzalco",
+              "location": "Azcapotzalco (mencionada en el titular)",
+              "local_url": "/noticias/?id=d791ff2a9514682ce476&mes=2026-12",
+              "brief": {
+                "lead": "De acuerdo con Reporte Indigo, el titular publicado es: «Subejercicio en Azcapotzalco: frena 849 mdp en 2026 y pide 300 mdp más para 2027». La información publicada por Reporte Indigo aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+                "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+                "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+              },
+              "photo": {
+                "id": "alcaldia_azcapotzalco",
+                "kind": "representativa",
+                "url": "/assets/alcaldias/azcapotzalco.jpg",
+                "category": "CDMX",
+                "borough": "Azcapotzalco",
+                "topic": "Parroquia de Santa Catarina, Azcapotzalco",
+                "author": "Ivan alcantara",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:PARROQUIA_DE_SANTA_CATARINA_%28AZCAPOTZALCO%29.jpg"
+              }
+            }
+          ]
+        },
         {
           "title": "Dan de alta a Giovanni Cuevas, hermano de Sandra Cuevas; continúa investigación por asalto en Azcapotzalco",
           "description": "De acuerdo con Sociedad Noticias, el titular publicado es: «Dan de alta a Giovanni Cuevas, hermano de Sandra Cuevas; continúa investigación por asalto en Azcapotzalco». Una nota de Sociedad Noticias comunica un caso relacionado con una detención o una presunta conducta delictiva en Azcapotzalco. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
@@ -1711,20 +1858,55 @@
             "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
           },
           "photo": {
-            "id": "seguridad",
+            "id": "archivo_seguridad_005",
             "kind": "representativa",
-            "url": "/assets/fotos/seguridad.jpg",
+            "url": "/assets/fotos/archivo_seguridad_005.jpg",
             "category": "Seguridad",
             "borough": "",
-            "topic": "Patrulla de Ciudad de México",
+            "topic": "Jeep policia cdmx",
             "keywords": [
               "Seguridad"
             ],
-            "author": "RainerRowe",
+            "author": "Gobierno de la Ciudad de México",
             "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.es",
-            "source": "https://commons.wikimedia.org/wiki/File:Patrulla_cdmx.jpg"
-          }
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Jeep_policia_cdmx.jpg"
+          },
+          "alternate_versions": [
+            {
+              "title": "Dan de alta a Giovanni Cuevas, hermano de Sandra Cuevas; continúa investigación por asalto en Azcapotzalco",
+              "description": "De acuerdo con Sociedad Noticias, el titular publicado es: «Dan de alta a Giovanni Cuevas, hermano de Sandra Cuevas; continúa investigación por asalto en Azcapotzalco». Una nota de Sociedad Noticias comunica un caso relacionado con una detención o una presunta conducta delictiva en Azcapotzalco. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMDMxN0JJU24zWU04Wml3RHRUQlotX0ZqTUprTzdHbFVMUU5jc0dSV1VpbzhGaFBxSEdRM2pqOXg1cEI4SlliUEp0OHAwN2Y3UHpRdF90S1dZVDZHUE5hLUZaVW56TUlQeGo2cWp5QWIteVROZF9nV0JOSHVBWE5uOXlidlR4a0Y4Z2ZaU1k0bzJSSDJnTWF6bEJnc29YSk9lMXJpejd1MTZvY1VqSE5uSF9UNzZlcVlXUWtKNE42Z1piYWIyTTZubDBvbk81dWJoV3llRVRUSTI0TGcxVzVR?oc=5",
+              "source": "Sociedad Noticias",
+              "date": "2026-12-04",
+              "published_at": "2026-12-04T16:45:16Z",
+              "category": "Seguridad",
+              "borough": "Azcapotzalco",
+              "location": "Azcapotzalco (mencionada en el titular)",
+              "local_url": "/noticias/?id=6d472018f8fb74da9ab4&mes=2026-12",
+              "brief": {
+                "lead": "De acuerdo con Sociedad Noticias, el titular publicado es: «Dan de alta a Giovanni Cuevas, hermano de Sandra Cuevas; continúa investigación por asalto en Azcapotzalco». Una nota de Sociedad Noticias comunica un caso relacionado con una detención o una presunta conducta delictiva en Azcapotzalco. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
+                "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+                "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+              },
+              "photo": {
+                "id": "seguridad",
+                "kind": "representativa",
+                "url": "/assets/fotos/seguridad.jpg",
+                "category": "Seguridad",
+                "borough": "",
+                "topic": "Patrulla de Ciudad de México",
+                "keywords": [
+                  "Seguridad"
+                ],
+                "author": "RainerRowe",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.es",
+                "source": "https://commons.wikimedia.org/wiki/File:Patrulla_cdmx.jpg"
+              }
+            }
+          ]
         },
         {
           "title": "Ataque a balazos en Azcapotzalco: esto pasó mientras dormía",
@@ -1791,68 +1973,6 @@
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
             "source": "https://commons.wikimedia.org/wiki/File:Jeep_policia_cdmx.jpg"
           }
-        },
-        {
-          "title": "Subejercicio en Azcapotzalco: frena 849 mdp en 2026 y pide 300 mdp más para 2027",
-          "description": "De acuerdo con Reporte Indigo, el titular publicado es: «Subejercicio en Azcapotzalco: frena 849 mdp en 2026 y pide 300 mdp más para 2027». La información publicada por Reporte Indigo aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSFJ5X2ZRX0JibFMtOWViWl9GSUhOR0toY0RFNkdJOEhvWDh2MjJ1Rjh3NGxHOTdWbzV2aFRaWWhCdEVLY1NwUGV0cS02a1JOdXNXSWFXN3pKaDFnQTdfSHhYbVE2aUpKY0hRTEFDZHJ5bDNDeC1RMlNadjBwY3BUYlcyd1hGX0N5T0pxTVExX01WY0otNHQ4Vk9YUDJFSVZNeC10TXRERGNuY25ycXZndGh2M0xLaWNqWTBtdExxRzg3ZkRtYnB1dGJLck1iQQ?oc=5",
-          "source": "Reporte Indigo",
-          "date": "2026-12-04",
-          "published_at": "2026-12-04T12:30:19Z",
-          "category": "CDMX",
-          "borough": "Azcapotzalco",
-          "location": "Azcapotzalco (mencionada en el titular)",
-          "local_url": "/noticias/?id=d791ff2a9514682ce476&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con Reporte Indigo, el titular publicado es: «Subejercicio en Azcapotzalco: frena 849 mdp en 2026 y pide 300 mdp más para 2027». La información publicada por Reporte Indigo aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "alcaldia_azcapotzalco",
-            "kind": "representativa",
-            "url": "/assets/alcaldias/azcapotzalco.jpg",
-            "category": "CDMX",
-            "borough": "Azcapotzalco",
-            "topic": "Parroquia de Santa Catarina, Azcapotzalco",
-            "author": "Ivan alcantara",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-            "source": "https://commons.wikimedia.org/wiki/File:PARROQUIA_DE_SANTA_CATARINA_%28AZCAPOTZALCO%29.jpg"
-          },
-          "alternate_versions": [
-            {
-              "title": "Subejercicio en Azcapotzalco: frena 849 mdp en 2026 y pide 300 mdp más para 2027",
-              "description": "De acuerdo con Reporte Indigo, el titular publicado es: «Subejercicio en Azcapotzalco: frena 849 mdp en 2026 y pide 300 mdp más para 2027». La información publicada por Reporte Indigo aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSFJ5X2ZRX0JibFMtOWViWl9GSUhOR0toY0RFNkdJOEhvWDh2MjJ1Rjh3NGxHOTdWbzV2aFRaWWhCdEVLY1NwUGV0cS02a1JOdXNXSWFXN3pKaDFnQTdfSHhYbVE2aUpKY0hRTEFDZHJ5bDNDeC1RMlNadjBwY3BUYlcyd1hGX0N5T0pxTVExX01WY0otNHQ4Vk9YUDJFSVZNeC10TXRERGNuY25ycXZndGh2M0xLaWNqWTBtdExxRzg3ZkRtYnB1dGJLck1iQQ?oc=5",
-              "source": "Reporte Indigo",
-              "date": "2026-12-04",
-              "published_at": "2026-12-04T06:43:34Z",
-              "category": "CDMX",
-              "borough": "Azcapotzalco",
-              "location": "Azcapotzalco (mencionada en el titular)",
-              "local_url": "/noticias/?id=d791ff2a9514682ce476&mes=2026-12",
-              "brief": {
-                "lead": "De acuerdo con Reporte Indigo, el titular publicado es: «Subejercicio en Azcapotzalco: frena 849 mdp en 2026 y pide 300 mdp más para 2027». La información publicada por Reporte Indigo aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-                "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-                "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-              },
-              "photo": {
-                "id": "alcaldia_azcapotzalco",
-                "kind": "representativa",
-                "url": "/assets/alcaldias/azcapotzalco.jpg",
-                "category": "CDMX",
-                "borough": "Azcapotzalco",
-                "topic": "Parroquia de Santa Catarina, Azcapotzalco",
-                "author": "Ivan alcantara",
-                "license": "CC BY-SA 3.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-                "source": "https://commons.wikimedia.org/wiki/File:PARROQUIA_DE_SANTA_CATARINA_%28AZCAPOTZALCO%29.jpg"
-              }
-            }
-          ]
         },
         {
           "title": "PAN exige agua potable para Azcapotzalco; vecinos llevan cuatro meses recibiéndola sucia",
@@ -2525,24 +2645,6 @@
           "local_url": "/noticias/?id=a51acd3cac450430354c&mes=2026-11",
           "brief": {
             "lead": "De acuerdo con El Universal, el titular publicado es: «Rescatan a 10 perritos que se encontraban en refugio de Azcapotzalco». La información publicada por El Universal aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          }
-        },
-        {
-          "title": "Rescatan a diez perros durante cateo en un refugio de Azcapotzalco",
-          "description": "De acuerdo con Diario de México, el titular publicado es: «Rescatan a diez perros durante cateo en un refugio de Azcapotzalco». La información publicada por Diario de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMEtYQjN4dzYwUlU4ZVJVRmJhby1HYkxyRmJrSFdNQ1RGeFI2alZwXzVhR05SOXNfNE9xNVgyZHVuMjhQcHFYTDdPV25BXzRqRGcwQTBJQkR3X2VNMllEZTFCOEdkZmM4amZYVmdjX2hHZ1Q3RllHY21RVUVyanNfdnlYQmhKc3JoNDVva1JJZVVOS0hnaFdONHhSa1J4Wjlq0gGmAUFVX3lxTE9EdkxWVzdxbG1nSGZubC11MTRRb3VQbU5lN2RpTGdZV1k5Yk9peTdkWGk4XzlhUWg2OGYtS0MwMllYWUdiS01kVnhtS0E4eU53MzE2ZzQ5ZklGUGZtQnZMSE44YTlsNjRDSDBkMEM0TDdialdWUzBTaVppUGFBR1pFbFJQTUxscW9EQmM2TjU3SU4zbU5IMTVhVFBaS1N4c0t3T0xiVVE?oc=5",
-          "source": "Diario de México",
-          "date": "2026-11-28",
-          "published_at": "2026-11-28T23:49:36Z",
-          "category": "CDMX",
-          "borough": "Azcapotzalco",
-          "location": "Azcapotzalco (mencionada en el titular)",
-          "local_url": "/noticias/?id=c4f0e2272403e8fbd377&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con Diario de México, el titular publicado es: «Rescatan a diez perros durante cateo en un refugio de Azcapotzalco». La información publicada por Diario de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
             "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
             "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
             "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
@@ -5276,8 +5378,74 @@
     },
     {
       "name": "Cuauhtémoc",
-      "count": 152,
+      "count": 154,
       "articles": [
+        {
+          "title": "Explosión en edificio de la alcaldía Cuauhtémoc destapa otras tres fugas de gas",
+          "description": "De acuerdo con 24-horas, el titular publicado es: «Explosión en edificio de la alcaldía Cuauhtémoc destapa otras tres fugas de gas». La información publicada por 24-horas aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbWQzOWdrdTItNTExY2FoX1NXYlQ2OHdBX0xzNFRPRndLejJ0ZUlxQWdiZ09WZ1ZVSFozOElnNl9XUzMyZ0FFcC0wV19hcnhxbC1NcnZkbWZYRE1DM3ozM3c1UV9xeUk2UWVfTWo2ZWU5cV95cE1BdFdiSGhIV0dWOVhuOHdSTHFraHZZNWU1bzhQNHF4ZUtJbWkzQ3dJU2pRXzJhQkJ2QWI?oc=5",
+          "source": "24-horas",
+          "date": "2026-12-04",
+          "published_at": "2026-12-04T20:56:23Z",
+          "category": "Seguridad",
+          "borough": "Cuauhtémoc",
+          "location": "Cuauhtémoc (mencionada en el titular)",
+          "local_url": "/noticias/?id=3506ef8b4639a80a8371&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con 24-horas, el titular publicado es: «Explosión en edificio de la alcaldía Cuauhtémoc destapa otras tres fugas de gas». La información publicada por 24-horas aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_75139343",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_3027_%2844661909031%29.jpg/960px-Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_3027_%2844661909031%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "Seguridad",
+            "borough": "",
+            "topic": "Equipo de trabajo de los Bomberos CDMX IMG 3027 (44661909031)",
+            "keywords": [
+              "Bomberos Ciudad de México"
+            ],
+            "author": "Gobierno CDMX",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_3027_(44661909031).jpg"
+          }
+        },
+        {
+          "title": "Explosión en calle Nápoles, alcaldía Cuauhtémoc: qué se sabe hasta ahora hoy 4 de diciembre",
+          "description": "De acuerdo con Reporte Indigo, el titular publicado es: «Explosión en calle Nápoles, alcaldía Cuauhtémoc: qué se sabe hasta ahora hoy 4 de diciembre». La información publicada por Reporte Indigo aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNmllR1NPa0ZhRnBrYW5ISTBxYk5HUjBna3lFMHRrMjNNanlQb0lhMXNnUXY5ZzF6M3ZPRjhLcEQ4cC13bmlwZnUtRWJyWS1qQU9WUUdOaHZLdUR6Q2htTE1YUmR4blZkZENhWG5XNmhmV0l6UDFwU1FUN0RFNGZpbkozQjZycHhNX05RVU9jYTJtUWFMVjh4UUs1bkpCQ2oyWGdwLWJaZ1F1eDlfLUd2TFBFWnk0clNncllEeHJnZ0p2dkJYX1pjckdpVU5FemJEUTNqVGQwMEVDX0U?oc=5",
+          "source": "Reporte Indigo",
+          "date": "2026-12-04",
+          "published_at": "2026-12-04T20:44:02Z",
+          "category": "Seguridad",
+          "borough": "Cuauhtémoc",
+          "location": "Cuauhtémoc (mencionada en el titular)",
+          "local_url": "/noticias/?id=92dddcb179d6a1512cdc&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con Reporte Indigo, el titular publicado es: «Explosión en calle Nápoles, alcaldía Cuauhtémoc: qué se sabe hasta ahora hoy 4 de diciembre». La información publicada por Reporte Indigo aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_154003242",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Rescate_de_Unidades_Habitacionales_Alcald%C3%ADa_Cuauht%C3%A9moc_02.jpg/960px-Rescate_de_Unidades_Habitacionales_Alcald%C3%ADa_Cuauht%C3%A9moc_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "Alcaldías",
+            "borough": "",
+            "topic": "Rescate de Unidades Habitacionales Alcaldía Cuauhtémoc 02",
+            "keywords": [
+              "Cuauhtémoc alcaldía Ciudad de México"
+            ],
+            "author": "Gobierno de la Ciudad de México",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Rescate_de_Unidades_Habitacionales_Alcald%C3%ADa_Cuauht%C3%A9moc_02.jpg"
+          }
+        },
         {
           "title": "Se Registra Explosión en Alcaldía Cuauhtémoc Hoy 4 de Diciembre 2026",
           "description": "De acuerdo con N+, el titular publicado es: «Se Registra Explosión en Alcaldía Cuauhtémoc Hoy 4 de Diciembre 2026». La información publicada por N+ aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -6159,65 +6327,43 @@
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
             "source": "https://commons.wikimedia.org/wiki/File:Busto_de_Cuauht%C3%A9moc_en_el_z%C3%B3calo_de_la_CDMX_01.jpg"
           }
-        },
-        {
-          "title": "Alcaldía Cuauhtémoc debe informar sobre envenenamiento de perros: Congreso CDMX",
-          "description": "De acuerdo con Ovaciones, el titular publicado es: «Alcaldía Cuauhtémoc debe informar sobre envenenamiento de perros: Congreso CDMX». La información publicada por Ovaciones aborda un asunto que este portal clasifica como Gobierno. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd0RCSV83eEJEQy1vcnNTanZhN1ctdndIM3RDUkItVmpIa3dVaTlsbDRRUWlSZUtORUNzbkpvbG1pbjhRSTNhNUxuemFFMG1yeUh1TkRMVzRoT3ZzLVRmR0dvWTRmT0M4SW1qMVBCTzRrZ21MWnVFM3pUMXdoS2NrRVM0YUN3Ym5xTU9MdnFYelhjQXpBYkpJM2RqUUJTdk9xbE8yRg?oc=5",
-          "source": "Ovaciones",
-          "date": "2026-11-18",
-          "published_at": "2026-11-19T00:59:00Z",
-          "category": "Gobierno",
-          "borough": "Cuauhtémoc",
-          "location": "Cuauhtémoc (mencionada en el titular)",
-          "local_url": "/noticias/?id=3adbadfb767ffba80afa&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con Ovaciones, el titular publicado es: «Alcaldía Cuauhtémoc debe informar sobre envenenamiento de perros: Congreso CDMX». La información publicada por Ovaciones aborda un asunto que este portal clasifica como Gobierno. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Las decisiones administrativas pueden influir en servicios, trámites y derechos; conviene conocer sus condiciones y a quiénes afectan.",
-            "pending": "Es indispensable consultar los acuerdos, comunicados o documentos oficiales antes de dar una medida por vigente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "sensitive_media": true
-        },
-        {
-          "title": "REPORTA ALCALDÍA CUAUHTÉMOC SALDO BLANCO TRAS OPERATIVO DE SEGURIDAD POR EL BUEN FIN",
-          "description": "De acuerdo con alcaldía Cuauhtémoc, el titular publicado es: «REPORTA ALCALDÍA CUAUHTÉMOC SALDO BLANCO TRAS OPERATIVO DE SEGURIDAD POR EL BUEN FIN». La información publicada por alcaldía Cuauhtémoc aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSEVYS1JCUDNRcHdzdEpnaEkzZGs2TUc3MHZqRzBXQTFvRmxicTZ2a1UtRGJYRmhxRHNLUmliTnZmMXYwU2lCZ0FmbUQ1NlM3dVoyLU1nVF9tc0lHUUFrWDlxNWtid3FqMnJBYzk5MnROVVI2RWRNeFN6QjNkd2EyLVQyR1NkTi1JaTNETW1sWkpDQ3VBeWFCTVlKSFdsOFNIcVVsNFhTTFdTa2pDNW8xVHdpVFVUNkhRWnQwVTZEQUo3TlJOSUE?oc=5",
-          "source": "alcaldía Cuauhtémoc",
-          "date": "2026-11-18",
-          "published_at": "2026-11-19T00:42:57Z",
-          "category": "Seguridad",
-          "borough": "Cuauhtémoc",
-          "location": "Cuauhtémoc (mencionada en el titular)",
-          "local_url": "/noticias/?id=f276692558ca4b941f5e&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con alcaldía Cuauhtémoc, el titular publicado es: «REPORTA ALCALDÍA CUAUHTÉMOC SALDO BLANCO TRAS OPERATIVO DE SEGURIDAD POR EL BUEN FIN». La información publicada por alcaldía Cuauhtémoc aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
-            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "commons_114047310",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Busto_de_Cuauht%C3%A9moc_en_el_z%C3%B3calo_de_la_CDMX_01.jpg/960px-Busto_de_Cuauht%C3%A9moc_en_el_z%C3%B3calo_de_la_CDMX_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "category": "CDMX",
-            "borough": "",
-            "topic": "Busto de Cuauhtémoc en el zócalo de la CDMX 01",
-            "keywords": [
-              "Zócalo Ciudad de México"
-            ],
-            "author": "Luis Alvaz",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Busto_de_Cuauht%C3%A9moc_en_el_z%C3%B3calo_de_la_CDMX_01.jpg"
-          }
         }
       ]
     },
     {
       "name": "Gustavo A. Madero",
-      "count": 79,
+      "count": 80,
       "articles": [
+        {
+          "title": "Cateo en Gustavo A. Madero deja 28 vehículos desmantelados asegurados",
+          "description": "De acuerdo con Diario de México, el titular publicado es: «Cateo en Gustavo A. Madero deja 28 vehículos desmantelados asegurados». La información publicada por Diario de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRUJWUlFXZU9XX3dTYzYwVmdHSXVvSVYyZUxabWVGTzJVdWdmc1dza3RGdXM0M3BXNHc1djNaX0VmelVKS0RyWWd5UGtKQ3FJZEJfd2VGbnA2SUhpeU5CQ1R0U1lvNVVOQmFxZ25jVWtFRjA3S2ZEcUdjWU0tRzJNazc3QmEtYU9qRmotbVJhYkl4Y1dnTzdmUERsWjdhX0w5TDRZMGJOeWNSbS1HUnfSAbMBQVVfeXFMTVE4ZGZCdnJVNUdKTV9DQ0hydGcwTHFsYmVVSHBpS2tYUUxHd3ZxMmx5X1gwVnFKUU9MVnV5Mk95N1JfZ29KTFozcHRjYTdteFJkQjRGNkhNZ1hGWkd5X1ZnbS1qTWZwNWEwUzhHajNfRWdBMGtQZU1yUThXS0Ntc0RQUnI5QXF2a0F4TkZ0YUN0V3hRWVlTUlFMMWw4ZGcwN0JkeUdzcFFLOTdRQUUwRkRvc2M?oc=5",
+          "source": "Diario de México",
+          "date": "2026-12-04",
+          "published_at": "2026-12-04T23:02:53Z",
+          "category": "CDMX",
+          "borough": "Gustavo A. Madero",
+          "location": "Gustavo A. Madero (mencionada en el titular)",
+          "local_url": "/noticias/?id=8e5726f5fc4ce1d5d3f9&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con Diario de México, el titular publicado es: «Cateo en Gustavo A. Madero deja 28 vehículos desmantelados asegurados». La información publicada por Diario de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "alcaldia_gustavo-a-madero",
+            "kind": "representativa",
+            "url": "/assets/alcaldias/gustavo-a-madero.jpg",
+            "category": "CDMX",
+            "borough": "Gustavo A. Madero",
+            "topic": "Capilla del Cerrito en el Tepeyac, Gustavo A. Madero",
+            "author": "Catedrales e Iglesias/Cathedrals and Churches",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Capilla_Cerrito_del_Tepeyac_%28Basilica_Nuestra_Se%C3%B1ora_de_Guadalupe%29_Gustavo_A_Madero%2C_Ciudad_de_M%C3%A9xico_02.jpg"
+          }
+        },
         {
           "title": "Fiscalía CDMX obtiene vinculación a proceso de un hombre y una mujer por el delito de robo y tentativa de homicidio en la alcaldía Gustavo A. Madero",
           "description": "De acuerdo con Fiscalía General de Justicia de la CDMX, el titular publicado es: «Fiscalía CDMX obtiene vinculación a proceso de un hombre y una mujer por el delito de robo y tentativa de homicidio en la alcaldía Gustavo A. Madero». La información publicada por Fiscalía General de Justicia de la CDMX aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -7082,74 +7228,6 @@
             "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
             "source": "https://commons.wikimedia.org/wiki/File:Afluencia_Indios_Verdes_Cableb%C3%BAs_(2024).png"
           }
-        },
-        {
-          "title": "Fiscalía CDMX aprehende a un hombre por robo a casa habitación cometido por personas que se hicieron pasar por trabajadores de limpia en Gustavo A. Madero",
-          "description": "De acuerdo con Fiscalía General de Justicia de la CDMX, el titular publicado es: «Fiscalía CDMX aprehende a un hombre por robo a casa habitación cometido por personas que se hicieron pasar por trabajadores de limpia en Gustavo A. Madero». La información publicada por Fiscalía General de Justicia de la CDMX aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tenlJYXhZc3dTLU4tR29LY0Y3MUZTcjRMcnlyYXdNZHQ0TXlOM3hndV9HaUxGbXVlNmpCN0dJdHgyTHFxX2N3dUlfODJZVGZmZXJld3dPMUY2TkxhWVVXLWFpMjdCZw?oc=5",
-          "source": "Fiscalía General de Justicia de la CDMX",
-          "date": "2026-11-11",
-          "published_at": "2026-11-11T22:41:15Z",
-          "category": "Seguridad",
-          "borough": "Gustavo A. Madero",
-          "location": "Gustavo A. Madero (mencionada en el titular)",
-          "local_url": "/noticias/?id=b11b81b8e275a181341d&mes=2026-11",
-          "alternate_versions": [
-            {
-              "title": "Fiscalía CDMX aprehende a un hombre por robo a casa habitación cometido por personas que se hicieron pasar por trabajadores de limpia en Gustavo A. Madero",
-              "description": "De acuerdo con Fiscalía General de Justicia de la CDMX, el titular publicado es: «Fiscalía CDMX aprehende a un hombre por robo a casa habitación cometido por personas que se hicieron pasar por trabajadores de limpia en Gustavo A. Madero». La información publicada por Fiscalía General de Justicia de la CDMX aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tenlJYXhZc3dTLU4tR29LY0Y3MUZTcjRMcnlyYXdNZHQ0TXlOM3hndV9HaUxGbXVlNmpCN0dJdHgyTHFxX2N3dUlfODJZVGZmZXJld3dPMUY2TkxhWVVXLWFpMjdCZw?oc=5",
-              "source": "Fiscalía General de Justicia de la CDMX",
-              "date": "2026-11-11",
-              "published_at": "2026-11-11T22:41:15Z",
-              "category": "Seguridad",
-              "borough": "Gustavo A. Madero",
-              "location": "Gustavo A. Madero (mencionada en el titular)",
-              "local_url": "/noticias/?id=b11b81b8e275a181341d&mes=2026-11",
-              "brief": {
-                "lead": "De acuerdo con Fiscalía General de Justicia de la CDMX, el titular publicado es: «Fiscalía CDMX aprehende a un hombre por robo a casa habitación cometido por personas que se hicieron pasar por trabajadores de limpia en Gustavo A. Madero». La información publicada por Fiscalía General de Justicia de la CDMX aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-                "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
-                "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-              },
-              "photo": {
-                "id": "archivo_seguridad_010",
-                "kind": "representativa",
-                "url": "/assets/fotos/archivo_seguridad_010.jpg",
-                "category": "Seguridad",
-                "borough": "",
-                "topic": "Entrega Claudia Sheinbaum 113 nuevas patrullas en Gustavo A Madero 04",
-                "keywords": [
-                  "Seguridad"
-                ],
-                "author": "Gobierno de la Ciudad de México",
-                "license": "CC BY 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Entrega_Claudia_Sheinbaum_113_nuevas_patrullas_en_Gustavo_A_Madero_04.jpg"
-              }
-            }
-          ],
-          "brief": {
-            "lead": "De acuerdo con Fiscalía General de Justicia de la CDMX, el titular publicado es: «Fiscalía CDMX aprehende a un hombre por robo a casa habitación cometido por personas que se hicieron pasar por trabajadores de limpia en Gustavo A. Madero». La información publicada por Fiscalía General de Justicia de la CDMX aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
-            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "archivo_seguridad_005",
-            "kind": "representativa",
-            "url": "/assets/fotos/archivo_seguridad_005.jpg",
-            "category": "Seguridad",
-            "borough": "",
-            "topic": "Jeep policia cdmx",
-            "keywords": [
-              "Seguridad"
-            ],
-            "author": "Gobierno de la Ciudad de México",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Jeep_policia_cdmx.jpg"
-          }
         }
       ]
     },
@@ -7946,8 +8024,177 @@
     },
     {
       "name": "Iztapalapa",
-      "count": 330,
+      "count": 335,
       "articles": [
+        {
+          "title": "Iztapalapa, Miguel Hidalgo y Cuauhtémoc: así fueron los operativos contra el narcomenudeo y la mercancía irregular",
+          "description": "De acuerdo con El Sol de México, el titular publicado es: «Iztapalapa, Miguel Hidalgo y Cuauhtémoc: así fueron los operativos contra el narcomenudeo y la mercancía irregular». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTkRUSldWNlkwOUFMLUh3SFNzdEJZNVRieVlId2gwMXhJVFNFZW5MSjNRRXBKV3BFSGc5Ml8yZXl1T2xOVHlpSTRrTjVoOGl0RDVEYzRPeTRlT0txV1RtR19DMERaSXNzLXYtSF9Rc2JCbnoyOHk5V21kbG9aWWVHcGNHaFk2bzIzaHpPYWExbmcza1RaeUVQV2VTTm56VEtVRTlHbVFYbEZ1NjJXOFlUMjFvZi1OVnlKcjNJdThlUlY3b211SFIyUjRFaHl5akVyd2tfWi1YSGQ4bTNFMGZEekJGQl9XRk0yT1ZGc1R3?oc=5",
+          "source": "El Sol de México",
+          "date": "2026-12-04",
+          "published_at": "2026-12-04T22:45:15Z",
+          "category": "CDMX",
+          "borough": "Iztapalapa",
+          "location": "Iztapalapa (mencionada en el titular)",
+          "local_url": "/noticias/?id=d23a33191205c3197ddc&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con El Sol de México, el titular publicado es: «Iztapalapa, Miguel Hidalgo y Cuauhtémoc: así fueron los operativos contra el narcomenudeo y la mercancía irregular». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "alcaldia_iztapalapa",
+            "kind": "representativa",
+            "url": "/assets/alcaldias/iztapalapa.jpg",
+            "category": "CDMX",
+            "borough": "Iztapalapa",
+            "topic": "Vista de Iztapalapa desde el Cerro de la Estrella",
+            "author": "Secretaría de Cultura Ciudad de México from México",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:MX_MM_MUSEO_CERRO_DE_LA_ESTRELLA_%2849522225751%29.jpg"
+          }
+        },
+        {
+          "title": "Atienden Incendio en Conjunto Departamental de Ampliación El Triunfo, Iztapalapa",
+          "description": "De acuerdo con N+, el titular publicado es: «Atienden Incendio en Conjunto Departamental de Ampliación El Triunfo, Iztapalapa». La información publicada por N+ aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcmxlVTZyRHlReHYwZHJPLWRfQmsxU0Q5VUY0blM5V0JjeDNVdHh1UDliZ3pXZU1YSDljSWZlTG1yWmhwcVpXMHpmYUtLQlp5SHZqQlFwZjNMUEIteU9nN3I2enROZWxPaHNJMGlJcWdEV1BNcDBOUnJfR2k2Yk5kVlVQN2pSQjk0b1FPbXhmdk02U0NNM1pzakVTR1VaeGpza083NnJjaUNrYWRjb0FFZ3R3amJWekIwY3dWa3dTQ2NCUC1GdmpubVJiVkRzTXBVanljY3FpbEI2UDJPQmFlN1B3?oc=5",
+          "source": "N+",
+          "date": "2026-12-04",
+          "published_at": "2026-12-04T22:23:07Z",
+          "category": "Seguridad",
+          "borough": "Iztapalapa",
+          "location": "Iztapalapa (mencionada en el titular)",
+          "local_url": "/noticias/?id=968c28371c9f887ad3d5&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con N+, el titular publicado es: «Atienden Incendio en Conjunto Departamental de Ampliación El Triunfo, Iztapalapa». La información publicada por N+ aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_75139345",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_3039_%2829724113197%29.jpg/960px-Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_3039_%2829724113197%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "Seguridad",
+            "borough": "",
+            "topic": "Equipo de trabajo de los Bomberos CDMX IMG 3039 (29724113197)",
+            "keywords": [
+              "Bomberos Ciudad de México"
+            ],
+            "author": "Gobierno CDMX",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_3039_(29724113197).jpg"
+          }
+        },
+        {
+          "title": "Recuperan 41 hectáreas de suelo verde en el Parque Cuitláhuac, en Iztapalapa - La Prensa",
+          "description": "De acuerdo con El Sol de México, el titular publicado es: «Recuperan 41 hectáreas de suelo verde en el Parque Cuitláhuac, en Iztapalapa - La Prensa». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRGEwWjBLUldtTl9tVjRVam82TUhXNDZvMHBWenhtc01MV0E5RlJjbVRPd3BVa2hDOUk2LU5EMkxXOFJIWF9EY1FEZ2s0cWp2MHlvNXFCQ3BmVEpBQ3VyTktxOFJua2h2dkRRUWs4UkdTMmN0bjQ0VF9HNkd2RG04LXRab3J3UkFsNUJDdm5RSmtWQUVEVV8xS0ZXMTdIakk2VGZfZzU5T1RUYnAxampKOWRNWldjeEN2NHI5Q0JQWkY?oc=5",
+          "source": "El Sol de México",
+          "date": "2026-12-04",
+          "published_at": "2026-12-04T20:37:01Z",
+          "category": "CDMX",
+          "borough": "Iztapalapa",
+          "location": "Iztapalapa (mencionada en el titular)",
+          "local_url": "/noticias/?id=11955c1c2d18c28c2bf5&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con El Sol de México, el titular publicado es: «Recuperan 41 hectáreas de suelo verde en el Parque Cuitláhuac, en Iztapalapa - La Prensa». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_20284563",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Metro_Iztapalapa_02.jpg/960px-Metro_Iztapalapa_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "Alcaldías",
+            "borough": "",
+            "topic": "Metro Iztapalapa 02",
+            "keywords": [
+              "Iztapalapa Ciudad de México"
+            ],
+            "author": "GAED",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Metro_Iztapalapa_02.jpg"
+          }
+        },
+        {
+          "title": "Clara Brugada inaugura Utopía Acatitla en Iztapalapa; “las Utopías regresan a casa”, presume la jefa de Gobierno",
+          "description": "De acuerdo con El Universal, el titular publicado es: «Clara Brugada inaugura Utopía Acatitla en Iztapalapa; “las Utopías regresan a casa”, presume la jefa de Gobierno». En su información, El Universal aborda una decisión, declaración o debate relacionado con las instituciones de la ciudad. Conviene distinguir la intención anunciada de las resoluciones que hayan sido aprobadas y publicado oficialmente.",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVFEyYTJvbXJyUGY0NXVhVkIyNTQyRVhpSnBiOTc2ckFnVnJDNU9uX0o2eEZLSmxRc0hzTlRpY3JXSnNrX1J4d2UzdHJIUHp4b1hUWUxLQWpCNXNtM2FsUGJra3lLMVE2ZUFuV1pwYVlrUGRxNU80TE5vLVk4RkRZRi10NU5veEJBU2JEUEIzd00yRUZfMi1QRjEyYmlreGFJVHd1UE0zeDJQSlVtakJfNDJlTmxubmZmbjlfbjVpd2ttRHJ1My1lMkVJemxzSERLbmZzZFFzblNoanRWLUtrQU41T1g?oc=5",
+          "source": "El Universal",
+          "date": "2026-12-04",
+          "published_at": "2026-12-04T19:23:51Z",
+          "category": "CDMX",
+          "borough": "Iztapalapa",
+          "location": "Iztapalapa (mencionada en el titular)",
+          "local_url": "/noticias/?id=e81430b3fad74c0a6fef&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con El Universal, el titular publicado es: «Clara Brugada inaugura Utopía Acatitla en Iztapalapa; “las Utopías regresan a casa”, presume la jefa de Gobierno». En su información, El Universal aborda una decisión, declaración o debate relacionado con las instituciones de la ciudad. Conviene distinguir la intención anunciada de las resoluciones que hayan sido aprobadas y publicado oficialmente.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "contexto_utopia_meyehualco_program",
+            "kind": "representativa",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Utop%C3%ADa_Meyehualco.jpg/960px-Utop%C3%ADa_Meyehualco.jpg",
+            "category": "Gobierno",
+            "borough": "",
+            "topic": "Alberca de Utopía Meyehualco, Iztapalapa (archivo 2023; imagen de contexto, no documenta incorporaciones de 2026)",
+            "keywords": [
+              "Utopía Meyehualco",
+              "Utopías",
+              "Iztapalapa",
+              "alberca olímpica",
+              "deporte",
+              "salud",
+              "cuidados",
+              "Ciudad de México"
+            ],
+            "author": "Wotancito",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Utop%C3%ADa_Meyehualco.jpg"
+          }
+        },
+        {
+          "title": "Vuelca Pipa de Agua Hoy en Iztapalapa, CDMX",
+          "description": "De acuerdo con N+, el titular publicado es: «Vuelca Pipa de Agua Hoy en Iztapalapa, CDMX». De acuerdo con N+, se informa de un hecho vial relacionado con personas o vehículos involucrados en Iztapalapa. El encabezado no permite determinar por sí solo si hubo personas lesionadas o fallecidas. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaGVhUDZENU5wTmJYY3JwVVJBeGctdjA4T3BYWnJCZDV3bG5GTnMxS3MxSTJoaGw1czFUd2FLMlNhSVdaZVptcEU2X1lCenlRaWFPSUtzRjlWM1IwS3RTN2l6cHVZUkplbmJycy1pVjcxaWl4LUlTVmFGZUVzSGdIa0wyNjJ5OHR2WExTdFhqR0FGUzJJbmQzdURLR3BaMllfbXQ5N1E5RlhfbjRHS2p4Uw?oc=5",
+          "source": "N+",
+          "date": "2026-12-04",
+          "published_at": "2026-12-04T17:27:45Z",
+          "category": "Movilidad",
+          "borough": "Iztapalapa",
+          "location": "Iztapalapa (mencionada en el titular)",
+          "local_url": "/noticias/?id=5c083a83305a6f6c7997&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con N+, el titular publicado es: «Vuelca Pipa de Agua Hoy en Iztapalapa, CDMX». De acuerdo con N+, se informa de un hecho vial relacionado con personas o vehículos involucrados en Iztapalapa. El encabezado no permite determinar por sí solo si hubo personas lesionadas o fallecidas. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
+            "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
+            "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_75043059",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/003041-004_CAMIONES_DE_LIMPIA_FEBRERO_17_1930_%2832497046872%29.jpg/960px-003041-004_CAMIONES_DE_LIMPIA_FEBRERO_17_1930_%2832497046872%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "Servicios",
+            "borough": "",
+            "topic": "003041-004 CAMIONES DE LIMPIA FEBRERO 17 1930 (32497046872)",
+            "keywords": [
+              "Recolección de basura CDMX"
+            ],
+            "author": "Unknown",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:003041-004_CAMIONES_DE_LIMPIA_FEBRERO_17_1930_(32497046872).jpg"
+          }
+        },
         {
           "title": "Sara e Isaac, adolescentes desaparecidos en Iztapalapa, son localizados en Acapulco",
           "description": "De acuerdo con Maya Comunicación, el titular publicado es: «Sara e Isaac, adolescentes desaparecidos en Iztapalapa, son localizados en Acapulco». La información publicada por Maya Comunicación aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -8649,207 +8896,79 @@
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
             "source": "https://commons.wikimedia.org/wiki/File:Metro_Iztapalapa_02.jpg"
           }
-        },
-        {
-          "title": "Mujer Muere al Chocar su Auto contra un Camión de Transporte Público en Iztapalapa, CDMX",
-          "description": "De acuerdo con N+, el titular publicado es: «Mujer Muere al Chocar su Auto contra un Camión de Transporte Público en Iztapalapa, CDMX». De acuerdo con N+, se informa de un hecho vial relacionado con vehículos en Iztapalapa. El propio titular señala un fallecimiento, sin que esta ficha agregue cifras ni identidades. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNa2ZnX3NoQW5XNTJ1M2VscXd4MUwybU5TSXJGVmhLTkd0TTBDTUFkeTdrajk5TWlBUzc2aHhsWHFZdEwzaElJYUE3cVJXdUh2VlJpM2JrOEZzalkycVlmT1plR3ZJZzhfX1lKcFpycEN4d1hOcjE1eU5xOVMtdjd0aHlFM2ZVbWtBeG1ZTnBkb3JiWk4zSC0xU09zUHpZLTlYSTJrZjgwQXJtU1FkSTd5MFBwMkRHcmJKYmpoRXFGSURObnZhQklvMFJlaTYwS21VRHhlVHU5MzMyaTZoV2JsRXdtazBRNUhKbGJKbDhTQ2hYOGdUMkVN?oc=5",
-          "source": "N+",
-          "date": "2026-11-29",
-          "published_at": "2026-11-29T18:00:49Z",
-          "category": "Movilidad",
-          "borough": "Iztapalapa",
-          "location": "Iztapalapa (mencionada en el titular)",
-          "local_url": "/noticias/?id=df1bdc39a001e4489e59&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con N+, el titular publicado es: «Mujer Muere al Chocar su Auto contra un Camión de Transporte Público en Iztapalapa, CDMX». De acuerdo con N+, se informa de un hecho vial relacionado con vehículos en Iztapalapa. El propio titular señala un fallecimiento, sin que esta ficha agregue cifras ni identidades. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
-            "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
-            "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          }
-        },
-        {
-          "title": "Accidente en Iztapalapa: Muere automovilista tras chocar contra microbús estacionado en Eje 5 Sur",
-          "description": "De acuerdo con TV Azteca, el titular publicado es: «Accidente en Iztapalapa: Muere automovilista tras chocar contra microbús estacionado en Eje 5 Sur». De acuerdo con TV Azteca, se informa de un hecho vial relacionado con un microbús en Iztapalapa. El propio titular señala un fallecimiento, sin que esta ficha agregue cifras ni identidades. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcXk4a1Mya0hDSmhTUGVIYTNEdEx1NzdIcjI2NTNwd0dPMGRrb05EbHFQSjNqdVBpUy1iZUhRbTZjeWlMR2loaFB2dHRkUFhUckV3TUJ2SjZmZWIxaHAwUTIyZDluRzBjWkU0NGlYN0pGcVJtQy1KQkZjNU1uRnFmcTNCSmhyczR1ZzB3M1o4bEJZRGpvNUZBT3dJWjNoUjBmaFpuQ08xYUVENzZhVGFQV1dDSVBXTWxlN3U3ZEpaenJibVh5ckdWNmR4UDREalE4bmxhdzhzZ04wc1h0QVlmQTNFOEZ4TWYtcWt0a0RB?oc=5",
-          "source": "TV Azteca",
-          "date": "2026-11-29",
-          "published_at": "2026-11-29T17:56:17Z",
-          "category": "Movilidad",
-          "borough": "Iztapalapa",
-          "location": "Iztapalapa (mencionada en el titular)",
-          "local_url": "/noticias/?id=29c22420012aa5f32277&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con TV Azteca, el titular publicado es: «Accidente en Iztapalapa: Muere automovilista tras chocar contra microbús estacionado en Eje 5 Sur». De acuerdo con TV Azteca, se informa de un hecho vial relacionado con un microbús en Iztapalapa. El propio titular señala un fallecimiento, sin que esta ficha agregue cifras ni identidades. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
-            "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
-            "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "contexto_trafico_eje_central",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Eje_Central_CDMX.jpg/1280px-Eje_Central_CDMX.jpg",
-            "category": "Movilidad",
-            "borough": "",
-            "topic": "Tráfico vehicular en Eje Central, Ciudad de México (fotografía de 2018)",
-            "keywords": [
-              "tráfico",
-              "vehículos",
-              "automóviles",
-              "movilidad",
-              "hoy no circula",
-              "vialidad"
-            ],
-            "author": "Sergio Estrada Flores",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "source": "https://commons.wikimedia.org/wiki/File:Eje_Central_CDMX.jpg"
-          }
-        },
-        {
-          "title": "Choque en Eje 5 Sur y Circuito Interior en Iztapalapa Deja un Muerto",
-          "description": "De acuerdo con N+, el titular publicado es: «Choque en Eje 5 Sur y Circuito Interior en Iztapalapa Deja un Muerto». De acuerdo con N+, se informa de un hecho vial relacionado con personas o vehículos involucrados en Iztapalapa. El propio titular señala un fallecimiento, sin que esta ficha agregue cifras ni identidades. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT2lWeG9fZEVvb0xkYU5YNEtxTThPN0FHWUJHYTgwMXl0bHRWVzcyNk1aMDFMWE9GSTNoOURGSFFDWk5kVzRDaERWMW5GZHB5OUxGWkFObmZFMzB4Zk5TeUFyaFFGTWdwZ0tKek13cFB0czd1WURPbmJXeWRQT2hmYmdWUGxtcFVPREZac1lhQ3F5TURJYkJFbjlXZUthWHNqVS1lMW1aRGtFMUZLYmo0TEk2RWhMUkp1UmtzX2lqbHVoTERIRF9IOQ?oc=5",
-          "source": "N+",
-          "date": "2026-11-29",
-          "published_at": "2026-11-29T17:38:24Z",
-          "category": "Movilidad",
-          "borough": "Iztapalapa",
-          "location": "Iztapalapa (mencionada en el titular)",
-          "local_url": "/noticias/?id=c83a80728fbaa1bf9826&mes=2026-11",
-          "alternate_versions": [
-            {
-              "title": "Choque en Eje 5 Sur y Circuito Interior en Iztapalapa Deja un Muerto",
-              "description": "De acuerdo con N+, el titular publicado es: «Choque en Eje 5 Sur y Circuito Interior en Iztapalapa Deja un Muerto». De acuerdo con N+, se informa de un hecho vial relacionado con personas o vehículos involucrados en Iztapalapa. El propio titular señala un fallecimiento, sin que esta ficha agregue cifras ni identidades. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
-              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT2lWeG9fZEVvb0xkYU5YNEtxTThPN0FHWUJHYTgwMXl0bHRWVzcyNk1aMDFMWE9GSTNoOURGSFFDWk5kVzRDaERWMW5GZHB5OUxGWkFObmZFMzB4Zk5TeUFyaFFGTWdwZ0tKek13cFB0czd1WURPbmJXeWRQT2hmYmdWUGxtcFVPREZac1lhQ3F5TURJYkJFbjlXZUthWHNqVS1lMW1aRGtFMUZLYmo0TEk2RWhMUkp1UmtzX2lqbHVoTERIRF9IOQ?oc=5",
-              "source": "N+",
-              "date": "2026-11-29",
-              "published_at": "2026-11-29T17:38:24Z",
-              "category": "Movilidad",
-              "borough": "Iztapalapa",
-              "location": "Iztapalapa (mencionada en el titular)",
-              "local_url": "/noticias/?id=c83a80728fbaa1bf9826&mes=2026-11",
-              "brief": {
-                "lead": "De acuerdo con N+, el titular publicado es: «Choque en Eje 5 Sur y Circuito Interior en Iztapalapa Deja un Muerto». De acuerdo con N+, se informa de un hecho vial relacionado con personas o vehículos involucrados en Iztapalapa. El propio titular señala un fallecimiento, sin que esta ficha agregue cifras ni identidades. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
-                "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
-                "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-              },
-              "photo": {
-                "id": "contexto_autopista_sol_mexico_acapulco",
-                "kind": "representativa",
-                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg/960px-Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg",
-                "category": "Movilidad",
-                "borough": "",
-                "topic": "Paisaje de la Autopista del Sol en Guerrero (archivo 2008); no muestra el tráfico ni los puntos afectados.",
-                "keywords": [
-                  "Autopista del Sol",
-                  "México-Acapulco",
-                  "carretera",
-                  "Guerrero",
-                  "Río Mezcala",
-                  "tráfico"
-                ],
-                "author": "jc_castaneda",
-                "license": "CC BY-SA 3.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-                "source": "https://commons.wikimedia.org/wiki/File:Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg"
-              }
-            }
-          ],
-          "brief": {
-            "lead": "De acuerdo con N+, el titular publicado es: «Choque en Eje 5 Sur y Circuito Interior en Iztapalapa Deja un Muerto». De acuerdo con N+, se informa de un hecho vial relacionado con personas o vehículos involucrados en Iztapalapa. El propio titular señala un fallecimiento, sin que esta ficha agregue cifras ni identidades. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
-            "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
-            "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "contexto_autopista_sol_mexico_acapulco",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg/960px-Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg",
-            "category": "Movilidad",
-            "borough": "",
-            "topic": "Paisaje de la Autopista del Sol en Guerrero (archivo 2008); no muestra el tráfico ni los puntos afectados.",
-            "keywords": [
-              "Autopista del Sol",
-              "México-Acapulco",
-              "carretera",
-              "Guerrero",
-              "Río Mezcala",
-              "tráfico"
-            ],
-            "author": "jc_castaneda",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "source": "https://commons.wikimedia.org/wiki/File:Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg"
-          }
-        },
-        {
-          "title": "Caso de Sara Santiago e Isaac: ¿Qué sabemos de la desaparición de dos adolescentes en Iztapalapa?",
-          "description": "De acuerdo con El Financiero, el titular publicado es: «Caso de Sara Santiago e Isaac: ¿Qué sabemos de la desaparición de dos adolescentes en Iztapalapa?». La información publicada por El Financiero aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUkswZ2V4cXBIR3VEb19zZzdXRU1nQkEzeUt3TUFNTERNaVlqVEFONFMxb0dscnZsSjNuLUNqNGpvSENQNzdGMHFyczRpR0dNZGxuTUtwMXFuLU1HeGYxd2U1T3RETWlEU2VubHBVWm0zZjlWUy1NUTlud2hOZ04zd0hmOTl4bWhIWFN3NlF4ZlhrWS0xV1lwMHo2bjA3aTBkMGRMci1sZU5FSlFVOU1YdUM2UHdlQlYxRVBtUC1MS3luZ0ZubWxmdl9oQm44aWU5R1dKUE5jQzRQbm1FbzhV?oc=5",
-          "source": "El Financiero",
-          "date": "2026-11-27",
-          "published_at": "2026-11-28T04:23:00Z",
-          "category": "CDMX",
-          "borough": "Iztapalapa",
-          "location": "Iztapalapa (mencionada en el titular)",
-          "local_url": "/noticias/?id=d763b2c5dff1e03d5bc1&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con El Financiero, el titular publicado es: «Caso de Sara Santiago e Isaac: ¿Qué sabemos de la desaparición de dos adolescentes en Iztapalapa?». La información publicada por El Financiero aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "alcaldia_iztapalapa",
-            "kind": "representativa",
-            "url": "/assets/alcaldias/iztapalapa.jpg",
-            "category": "CDMX",
-            "borough": "Iztapalapa",
-            "topic": "Vista de Iztapalapa desde el Cerro de la Estrella",
-            "author": "Secretaría de Cultura Ciudad de México from México",
-            "license": "CC BY 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-            "source": "https://commons.wikimedia.org/wiki/File:MX_MM_MUSEO_CERRO_DE_LA_ESTRELLA_%2849522225751%29.jpg"
-          }
-        },
-        {
-          "title": "Falsos misioneros intentan ingresar a una casa en Iztapalapa, CDMX",
-          "description": "De acuerdo con Quinta Fuerza, el titular publicado es: «Falsos misioneros intentan ingresar a una casa en Iztapalapa, CDMX». La información publicada por Quinta Fuerza aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOejQtRHNUMEtSblI0OF94VzR2MVVNMVNvQTFudHhwekZxa0xMQmNfcGlQS1NmR2JJbFMyZWlhV1c2b0wxSzlBbXloQURpZGx2b0kwb1o5R3dWVzB2Y1haSXN6a3NmOUdhdVZUdGg5MXliN0FiOE1ZT1lkRVNWTXNLUjRYd1Y0S3NLbWZtaGE3XzlPaFhCdzBicjFNMXowZw?oc=5",
-          "source": "Quinta Fuerza",
-          "date": "2026-11-27",
-          "published_at": "2026-11-28T01:54:55Z",
-          "category": "Seguridad",
-          "borough": "Iztapalapa",
-          "location": "Iztapalapa (mencionada en el titular)",
-          "local_url": "/noticias/?id=b9fc9157ea7f63d73efb&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con Quinta Fuerza, el titular publicado es: «Falsos misioneros intentan ingresar a una casa en Iztapalapa, CDMX». La información publicada por Quinta Fuerza aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
-            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "archivo_seguridad_015",
-            "kind": "representativa",
-            "url": "/assets/fotos/archivo_seguridad_015.jpg",
-            "category": "Seguridad",
-            "borough": "",
-            "topic": "Claudia Sheinbaum entrega patrullas Iztapalapa 01",
-            "author": "Gobierno de la Ciudad de México",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_entrega_patrullas_Iztapalapa_01.jpg"
-          }
         }
       ]
     },
     {
       "name": "Miguel Hidalgo",
-      "count": 124,
+      "count": 126,
       "articles": [
+        {
+          "title": "Detienen a dos escoltas con pistola sin permiso y 2.2 millones de pesos en la alcaldía Miguel Hidalgo",
+          "description": "De acuerdo con Infobae, el titular publicado es: «Detienen a dos escoltas con pistola sin permiso y 2.2 millones de pesos en la alcaldía Miguel Hidalgo». Una nota de Infobae comunica un caso relacionado con una detención o una presunta conducta delictiva en Miguel Hidalgo. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZW5XVGxuTkVlYnFYMGFJU2RlZTJHUGlKV2ZSSEZYZ0N6cHAzUVhBeVl5NFF0Zlp4UmcySmIzX3JkTTJGdUVqWnpzSDJtdngwa29qRzl3Z0NxbUJkQkhrV2JwNXcwUzF3QVJmQ1FlRU9xMHFkYWZPNjJpclU0cVFBYktseEp5Q210bzFxREhYLW1nd3FVdWlidG1ibkt4VGRVMnVQcHNqMmhwd0tnNFdpM1BSa1Nqd2JsMkdaM2JFZjBCU1RqaTJRTUR0QjNGSk9jNm1ya0ZiTmVjZEXSAfYBQVVfeXFMUE52T3Iyc1FwMTdmTEllWkNwZlR2YXZscW5ncEFQVU9URG51SWJjUkZfdVdDQXJmTGY0dEJrOWw5X3kwUnUyM3NWSklBS3lDczhqZG8tczU1Mk1BWHlzeTNhaVBrbFJNVGdreHI3ckhEdFkzbGxzRW1McURCUHFBQUx2VmoxQ3JRSm1XTDU3b2hFX3dQUUFIaGo0ZGNWRVBadWo4SG1ET2JPV252cUdyQnh5eXctRnNGUnRGbVltcVZKeWdnZlI1YUdORjdIb0JWVFNnUnp2dnpJNG9CQ2dvRTFPVnUzemctREpEVHk0a3REem1TbFdn?oc=5",
+          "source": "Infobae",
+          "date": "2026-12-04",
+          "published_at": "2026-12-04T23:16:00Z",
+          "category": "Seguridad",
+          "borough": "Miguel Hidalgo",
+          "location": "Miguel Hidalgo (mencionada en el titular)",
+          "local_url": "/noticias/?id=83dc7c2174e0991a48a2&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con Infobae, el titular publicado es: «Detienen a dos escoltas con pistola sin permiso y 2.2 millones de pesos en la alcaldía Miguel Hidalgo». Una nota de Infobae comunica un caso relacionado con una detención o una presunta conducta delictiva en Miguel Hidalgo. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "archivo_seguridad_002",
+            "kind": "representativa",
+            "url": "/assets/fotos/archivo_seguridad_002.jpg",
+            "category": "Seguridad",
+            "borough": "",
+            "topic": "Patrulla vecinal",
+            "keywords": [
+              "Seguridad"
+            ],
+            "author": "Daniel Yonka",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Patrulla_vecinal.jpg"
+          }
+        },
+        {
+          "title": "Detienen a tres hombres armados en Miguel Hidalgo; transportaban más de 2.2 millones de pesos",
+          "description": "De acuerdo con El Sol de México, el titular publicado es: «Detienen a tres hombres armados en Miguel Hidalgo; transportaban más de 2.2 millones de pesos». Una nota de El Sol de México comunica un caso relacionado con una detención o una presunta conducta delictiva en Miguel Hidalgo. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcFNWM1JLaEUzZy0wSWxmQU1UYUxlbDJJTF80MDgyNEVqYWJ2TjQtWWlPaFp0NHdpbUhQc2xvZDdVTUVHMnFXVUhjM2ZrQjM3ZFA3Vm1yTGtpOHJXdWVhZ1NoOEQ2OVFXNk55Mm9zZkF0Y1Mxd2N2cTR5M2RsOHBTUHBKdm5pUEVrNFY2V21fMGR6Rm9xYWJLX3ozbE12dUtnZzI4QUsyakhoemZLaGpnOEFWREZiRFV0U29aejJWeXptSWlSTmlmQ2JhOVZCNFMwaW9lMWJsOA?oc=5",
+          "source": "El Sol de México",
+          "date": "2026-12-04",
+          "published_at": "2026-12-04T20:47:10Z",
+          "category": "Seguridad",
+          "borough": "Miguel Hidalgo",
+          "location": "Miguel Hidalgo (mencionada en el titular)",
+          "local_url": "/noticias/?id=1333b211dd10b83769fa&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con El Sol de México, el titular publicado es: «Detienen a tres hombres armados en Miguel Hidalgo; transportaban más de 2.2 millones de pesos». Una nota de El Sol de México comunica un caso relacionado con una detención o una presunta conducta delictiva en Miguel Hidalgo. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "seguridad",
+            "kind": "representativa",
+            "url": "/assets/fotos/seguridad.jpg",
+            "category": "Seguridad",
+            "borough": "",
+            "topic": "Patrulla de Ciudad de México",
+            "keywords": [
+              "Seguridad"
+            ],
+            "author": "RainerRowe",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.es",
+            "source": "https://commons.wikimedia.org/wiki/File:Patrulla_cdmx.jpg"
+          }
+        },
         {
           "title": "Rescatan a Perro Durante Incendio Provocado por Corto Circuito en Miguel Hidalgo, CDMX",
           "description": "De acuerdo con N+, el titular publicado es: «Rescatan a Perro Durante Incendio Provocado por Corto Circuito en Miguel Hidalgo, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -9524,72 +9643,6 @@
             "lead": "De acuerdo con Nación321, el titular publicado es: «Fiscalía CDMX investiga por homicidio culposo muerte de mujer tras explosión en Miguel Hidalgo». La información publicada por Nación321 aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
             "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
             "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "commons_75139349",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_3061_%2844661911131%29.jpg/960px-Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_3061_%2844661911131%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "category": "Seguridad",
-            "borough": "",
-            "topic": "Equipo de trabajo de los Bomberos CDMX IMG 3061 (44661911131)",
-            "keywords": [
-              "Bomberos Ciudad de México"
-            ],
-            "author": "Gobierno CDMX",
-            "license": "CC0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "https://commons.wikimedia.org/wiki/File:Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_3061_(44661911131).jpg"
-          }
-        },
-        {
-          "title": "Explosión por gas LP deja un muerto en Miguel Hidalgo",
-          "description": "De acuerdo con Enfoque Noticias, el titular publicado es: «Explosión por gas LP deja un muerto en Miguel Hidalgo». La información publicada por Enfoque Noticias aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRU81UVpoUzVLWVh1X3hJWFNBTVFZNW9KeFRMUHFHM25aU2lJMmwzOXVXTE9QMEVRcmZfa1JpVGVDaEtJeEVPdzEzdXFUY2l3cWdSckpURjNlbXpxV1c0LTlXb1RPc09FdkNHWTVWT1dkT3ctTnp3RDhkdVYwNl9Ub0UzSk5mcDlhUzFSZ2R4bGlZZUxsMkVIdQ?oc=5",
-          "source": "Enfoque Noticias",
-          "date": "2026-11-16",
-          "published_at": "2026-11-16T19:46:44Z",
-          "category": "CDMX",
-          "borough": "Miguel Hidalgo",
-          "location": "Miguel Hidalgo (mencionada en el titular)",
-          "local_url": "/noticias/?id=93d54719497010e7bca7&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con Enfoque Noticias, el titular publicado es: «Explosión por gas LP deja un muerto en Miguel Hidalgo». La información publicada por Enfoque Noticias aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "commons_75139349",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_3061_%2844661911131%29.jpg/960px-Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_3061_%2844661911131%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "category": "Seguridad",
-            "borough": "",
-            "topic": "Equipo de trabajo de los Bomberos CDMX IMG 3061 (44661911131)",
-            "keywords": [
-              "Bomberos Ciudad de México"
-            ],
-            "author": "Gobierno CDMX",
-            "license": "CC0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "https://commons.wikimedia.org/wiki/File:Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_3061_(44661911131).jpg"
-          }
-        },
-        {
-          "title": "Explosión en Miguel Hidalgo deja un muerto y cuatro heridos; Tabe supervisa atención",
-          "description": "De acuerdo con Capital CDMX, el titular publicado es: «Explosión en Miguel Hidalgo deja un muerto y cuatro heridos; Tabe supervisa atención». La información publicada por Capital CDMX aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMGpoRXVBQ1BxbDJwbDBnVWtPS2xKQTNRSnlJMTZSd2FfMHBDTnRZQ0ZBckhROVBYRWVMQVJHYzhNa3dtdFZScjVDQ0gydGZacF85NmlmUVlaV3hnOFJVS2dFa2J0dk1yZVR3enQxVEZuaHN3bl81YTZTaXd2dTNlUnRuOEo0VXFUYTBJZEN4b3FtbjNlcm12RjAyeXk4aGRXTUNDQWtYZXp0T0NyVUE?oc=5",
-          "source": "Capital CDMX",
-          "date": "2026-11-16",
-          "published_at": "2026-11-16T19:42:29Z",
-          "category": "CDMX",
-          "borough": "Miguel Hidalgo",
-          "location": "Miguel Hidalgo (mencionada en el titular)",
-          "local_url": "/noticias/?id=2df318301436c0764be1&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con Capital CDMX, el titular publicado es: «Explosión en Miguel Hidalgo deja un muerto y cuatro heridos; Tabe supervisa atención». La información publicada por Capital CDMX aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
             "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
           },
           "photo": {
@@ -12153,8 +12206,46 @@
     },
     {
       "name": "Venustiano Carranza",
-      "count": 91,
+      "count": 92,
       "articles": [
+        {
+          "title": "Develarán estatua a Hugo Sánchez este sábado en Jardín Balbuena en la alcaldía Venustiano Carranza, CDMX",
+          "description": "De acuerdo con 24-horas, el titular publicado es: «Develarán estatua a Hugo Sánchez este sábado en Jardín Balbuena en la alcaldía Venustiano Carranza, CDMX». La información publicada por 24-horas aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaXVqUWVjLWRqN0UxV05fTDZ4ekdPc194TEo2VGlKa1JJTlB1eVNRUzRibDU1X05zWnozeHRzVFFNS1ZmdXdQNFVMaE1kbUhlTG1VOVEycElNNGZhU1dtRGNIWEF6LVhLMTIwa1pfRmJkYWFjdzFNV3RLVlJPM29hTDRPQQ?oc=5",
+          "source": "24-horas",
+          "date": "2026-12-04",
+          "published_at": "2026-12-04T19:38:31Z",
+          "category": "CDMX",
+          "borough": "Venustiano Carranza",
+          "location": "Venustiano Carranza (mencionada en el titular)",
+          "local_url": "/noticias/?id=fadb2201afff6f9f5738&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con 24-horas, el titular publicado es: «Develarán estatua a Hugo Sánchez este sábado en Jardín Balbuena en la alcaldía Venustiano Carranza, CDMX». La información publicada por 24-horas aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "contexto_jardin_balbuena_denuncias",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Vista_a%C3%A9rea_del_Vel%C3%B3dromo_Ol%C3%ADmpico_Agust%C3%ADn_Melgar_y_sus_alrededores_07.jpg/960px-Vista_a%C3%A9rea_del_Vel%C3%B3dromo_Ol%C3%ADmpico_Agust%C3%ADn_Melgar_y_sus_alrededores_07.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+            "category": "Alcaldías",
+            "borough": "",
+            "topic": "Vista aérea de Jardín Balbuena, Venustiano Carranza (archivo 2025); imagen contextual, no documenta las denuncias de 2024.",
+            "keywords": [
+              "Jardín Balbuena",
+              "Venustiano Carranza",
+              "Velódromo Olímpico Agustín Melgar",
+              "Parque Galindo",
+              "Ciudad de México",
+              "denuncias por colonia"
+            ],
+            "author": "ProtoplasmaKid",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_del_Vel%C3%B3dromo_Ol%C3%ADmpico_Agust%C3%ADn_Melgar_y_sus_alrededores_07.jpg"
+          }
+        },
         {
           "title": "Clima y pronóstico en Venustiano Carranza este miércoles 2 de diciembre: Frío y nubes",
           "description": "De acuerdo con El Heraldo de México, el titular publicado es: «Clima y pronóstico en Venustiano Carranza este miércoles 2 de diciembre: Frío y nubes». El pronóstico recogido por El Heraldo de México se refiere a condiciones meteorológicas en Venustiano Carranza. Se trata de una previsión, no de una constatación de lluvia en cada calle. Las condiciones pueden variar según la hora y la colonia.",
@@ -12953,31 +13044,43 @@
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
             "source": "https://commons.wikimedia.org/wiki/File:Ciudad_de_M%C3%A9xico_en_cuarentena_1.jpg"
           }
-        },
-        {
-          "title": "Socavón deja al descubierto túnel huachicolero de 400 metros en la alcaldía Venustiano Carranza, CDMX",
-          "description": "De acuerdo con Infobae, el titular publicado es: «Socavón deja al descubierto túnel huachicolero de 400 metros en la alcaldía Venustiano Carranza, CDMX». La información publicada por Infobae aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWUhLWDc4RnhQOFBoTWNCQk1mNHUyVEFuZTY3S3ItZE5XY3pOZ3Fyc2Y0RWVURmprNDBWX2E1RWN2aE5xbENZaF9ORjViQkJ4ZVFTX0V5WEY3bS1RWWJCYmc5em8tX3FCckpsR0NtQThEQkMtMEF5d3p2YW1VRkpRaHl0ZThLdXBIYnA4MXNJYXhPV19JeTEwbGdVS2xBU1M4R2hCX3M0bnpCamZjMlVPN0puaTUtYlFlb2thZER4bHlmbE10VnpGTndzT0pwaW1MTmJ3VHo0X1BMLUnSAfYBQVVfeXFMUHVHSF95WHpydGRuWVBYeUhUUS1rWHpYb1QzMldwelFDcjV4SFo4c3phNmdZVDVDSWwtMUpMei1tbzlnS0lRUFJhZy1zR2p0WnJGODVmOWZXRmRXUkdfRjZlcVNrblhwcnQwb0tRVjBXVnpuMnFvY1dES1VTLTl5a2xoMkM4TDFWSW5ka1pkZkZYRS1EU3lFSHJDM0VvaGQzTHRscm0yOEVwMkhHaGU2Q3otWnhhM0RmcDQtLVBBMndrdmFtVmY5Y09QQi0tbDIzcW1maG15OEdWVXRXaU9YeXByeHJRLTg5aUZ0aVVLVjI0Nm9CUUlR?oc=5",
-          "source": "Infobae",
-          "date": "2026-11-19",
-          "published_at": "2026-11-19T06:26:00Z",
-          "category": "CDMX",
-          "borough": "Venustiano Carranza",
-          "location": "Venustiano Carranza (mencionada en el titular)",
-          "local_url": "/noticias/?id=e2ab0fa4dd5d20aba4ce&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con Infobae, el titular publicado es: «Socavón deja al descubierto túnel huachicolero de 400 metros en la alcaldía Venustiano Carranza, CDMX». La información publicada por Infobae aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          }
         }
       ]
     },
     {
       "name": "Xochimilco",
-      "count": 245,
+      "count": 246,
       "articles": [
+        {
+          "title": "Por qué una nochebuena de Xochimilco puede durar más que una cultivada fuera de la CDMX",
+          "description": "De acuerdo con Meteored México, el titular publicado es: «Por qué una nochebuena de Xochimilco puede durar más que una cultivada fuera de la CDMX». La información publicada por Meteored México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOENVS1FQTXNQR3h6N3N5MUVkVmlpVE5JTER1VXJaTjkwcjJ3Q19nNzM5TGN6Tm1WWXR2T2traDZIbV90NTNxM0w2U05WZUM0V3BJOG9SMm9xQVhKRHpvOHV6czNEYUhaUWFsZXo2TW9jY0t6OU9IaENraVZGcDNZbUNGQnh1MV95aVkzTXI4U2VvVUoxNEZvQjNvdHVoQkwyR1RBbHpuUURRVXYwWjdJWVNVSnM2c3FIV2NBaVcxY3VVSVNWSDRnbWhPOFFaZw?oc=5",
+          "source": "Meteored México",
+          "date": "2026-12-04",
+          "published_at": "2026-12-04T17:06:27Z",
+          "category": "CDMX",
+          "borough": "Xochimilco",
+          "location": "Xochimilco (mencionada en el titular)",
+          "local_url": "/noticias/?id=a62d3028d9d65296ae92&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con Meteored México, el titular publicado es: «Por qué una nochebuena de Xochimilco puede durar más que una cultivada fuera de la CDMX». La información publicada por Meteored México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "alcaldia_xochimilco",
+            "kind": "representativa",
+            "url": "/assets/alcaldias/xochimilco.jpg",
+            "category": "CDMX",
+            "borough": "Xochimilco",
+            "topic": "Trajineras y canales de Xochimilco",
+            "author": "Xbauerx",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Trajineras_de_Xochimilco.jpg"
+          }
+        },
         {
           "title": "Xochimilco suma denuncias por envenenamiento de perros; víctimas exigen justicia",
           "description": "De acuerdo con 24-horas, el titular publicado es: «Xochimilco suma denuncias por envenenamiento de perros; víctimas exigen justicia». La información publicada por 24-horas aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -13802,39 +13905,6 @@
             "license": "CC BY-SA 4.0",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
             "source": "https://commons.wikimedia.org/wiki/File:Mexican_Police_station.JPG"
-          }
-        },
-        {
-          "title": "Abandonan a dos bebés bajo la lluvia: uno en la Basílica y otro en Xochimilco",
-          "description": "De acuerdo con MTP Noticias, el titular publicado es: «Abandonan a dos bebés bajo la lluvia: uno en la Basílica y otro en Xochimilco». El pronóstico recogido por MTP Noticias se refiere a lluvias en Xochimilco. Se trata de una previsión, no de una constatación de lluvia en cada calle. Las condiciones pueden variar según la hora y la colonia.",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVDF5Uk02UGhwVGNqVGNkN2Fsd0RzN083em5pT3RJekFkMm9CSFlFWEdtS1RlaFVlZ1YxdExuMjdvNE5yQUNfc3F1dmhSSm9DWFdEN0ZXbWh0NjQ0RFFOYm04S1Vra0hLR2IzNmJ3cHV6QmtacHJSdERId05LTTFDR2R1RnBkcEItVWZsWElOQkpxa0FIaUJQMWpISWJ3WGkxRFVOSDl5bUcxSFpYNlBoYnJPWWhhMkpTaGRWYmg3SElxaW8?oc=5",
-          "source": "MTP Noticias",
-          "date": "2026-11-24",
-          "published_at": "2026-11-24T14:39:21Z",
-          "category": "CDMX",
-          "borough": "Xochimilco",
-          "location": "Xochimilco (mencionada en el titular)",
-          "local_url": "/noticias/?id=3924501891fda11cc828&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con MTP Noticias, el titular publicado es: «Abandonan a dos bebés bajo la lluvia: uno en la Basílica y otro en Xochimilco». El pronóstico recogido por MTP Noticias se refiere a lluvias en Xochimilco. Se trata de una previsión, no de una constatación de lluvia en cada calle. Las condiciones pueden variar según la hora y la colonia.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "commons_75263681",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Operativo_de_Lluvias_CDMX_-i---i-_%2836298058533%29.jpg/960px-Operativo_de_Lluvias_CDMX_-i---i-_%2836298058533%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "category": "Medio Ambiente",
-            "borough": "",
-            "topic": "Operativo de Lluvias CDMX -i---i- (36298058533)",
-            "keywords": [
-              "Lluvia Ciudad de México"
-            ],
-            "author": "Gobierno CDMX",
-            "license": "CC0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "https://commons.wikimedia.org/wiki/File:Operativo_de_Lluvias_CDMX_-i---i-_(36298058533).jpg"
           }
         }
       ]
