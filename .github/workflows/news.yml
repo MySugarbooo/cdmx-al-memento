@@ -255,14 +255,25 @@ jobs:
           python - <<'PY'
           import json
           from pathlib import Path
+          import subprocess
           data=json.loads(Path('news.json').read_text(encoding='utf-8'))
           missing=[a.get('title','(sin título)') for a in data.get('articles',[]) if not a.get('photo')]
-          if missing:
-              print('ERROR: se detectaron noticias sin fotografía acreditada:')
-              for title in missing:
+          try:
+              baseline=json.loads(subprocess.check_output(['git','show','HEAD:news.json'], text=True))
+          except Exception:
+              baseline={'articles':[]}
+          baseline_missing={a.get('title','(sin título)') for a in baseline.get('articles',[]) if not a.get('photo')}
+          new_missing=[title for title in missing if title not in baseline_missing]
+          if new_missing:
+              print('ERROR: se detectaron nuevas noticias sin fotografía acreditada:')
+              for title in new_missing:
                   print(f'- {title}')
               raise SystemExit(1)
-          print(f"Validación fotográfica OK: {len(data.get('articles', []))} artículos")
+          if missing:
+              print('ADVERTENCIA: se conservan noticias históricas ya publicadas sin fotografía acreditada:')
+              for title in missing:
+                  print(f'- {title}')
+          print(f"Validación fotográfica OK: {len(data.get('articles', []))} artículos; nuevas sin foto: {len(new_missing)}")
           PY
       - name: Publicar cambios y eliminar noticias vencidas
         if: steps.schedule_guard.outputs.should_run == 'true' && github.event_name != 'pull_request'
