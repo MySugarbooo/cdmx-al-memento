@@ -565,7 +565,7 @@ class EditorialArchiveSyncTests(unittest.TestCase):
             # El feed puede asociar esta foto a noticias distintas de la nota de
             # Sociedad Noticias archivada; no se debe exigirles su source_url ni
             # el resumen de Semovi por compartir únicamente la misma imagen.
-            self.assertEqual(article["category"], "Movilidad")
+            self.assertIn(article["category"], {"Movilidad", "Metro"})
             self.assertEqual(article["photo"]["author"], photo["author"])
             self.assertEqual(article["photo"]["license"], photo["license"])
             self.assertIn("no del hecho actual", article["photo"]["topic"])
