@@ -65,7 +65,7 @@ class ArticleSeoWorkflowTests(unittest.TestCase):
         self.assertIn("id: schedule_guard", self.news_workflow)
         self.assertIn("run: python scripts/news_schedule_guard.py", self.news_workflow)
         self.assertEqual(
-            8,
+            9,
             self.news_workflow.count("steps.schedule_guard.outputs.should_run == 'true'"),
         )
 
