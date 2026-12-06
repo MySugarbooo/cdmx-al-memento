@@ -249,6 +249,21 @@ jobs:
       - name: Buscar fotografías recientes y revisar licencias en Wikimedia Commons
         if: steps.schedule_guard.outputs.should_run == 'true' && github.event_name != 'pull_request'
         run: python scripts/actualizar_fotos.py
+      - name: Bloquear publicación de noticias sin fotografía acreditada
+        if: steps.schedule_guard.outputs.should_run == 'true' && github.event_name != 'pull_request'
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          data=json.loads(Path('news.json').read_text(encoding='utf-8'))
+          missing=[a.get('title','(sin título)') for a in data.get('articles',[]) if not a.get('photo')]
+          if missing:
+              print('ERROR: se detectaron noticias sin fotografía acreditada:')
+              for title in missing:
+                  print(f'- {title}')
+              raise SystemExit(1)
+          print(f"Validación fotográfica OK: {len(data.get('articles', []))} artículos")
+          PY
       - name: Publicar cambios y eliminar noticias vencidas
         if: steps.schedule_guard.outputs.should_run == 'true' && github.event_name != 'pull_request'
         run: |
