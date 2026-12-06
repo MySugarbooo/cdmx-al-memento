@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 03:35 UTC",
+  "updated": "2026-12-06 12:33 UTC",
   "boroughs": [
     {
       "name": "La Magdalena Contreras",
@@ -1779,15 +1779,48 @@
     },
     {
       "name": "Azcapotzalco",
-      "count": 230,
+      "count": 231,
       "articles": [
+        {
+          "title": "Azcapotzalco reporta asesinatos y asalto a hermano de Cuevas",
+          "description": "De acuerdo con MILENIO, el titular publicado es: «Azcapotzalco reporta asesinatos y asalto a hermano de Cuevas». Una nota de MILENIO comunica un caso relacionado con una detención o una presunta conducta delictiva en Azcapotzalco. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZlpjY3F2SnJPMGttM0gyRVQyR1Ztc3BvTUwzRXktM2NSQVdPT3BHc2h4VXo3Mk9UUGx6UkpiOF96Yl8zOTR3azFVNVBJVkFrdW10MkVCWXBhaUh6Z3cwTjE4NHF6RzM0NUg5aGxmdkpIalNYNFpfNlpnWFMzbmx4OG1pdkdRYzFxTW5aTnIzWGJ6VkxG0gGUAUFVX3lxTE5BbWF5WXNrakU3dWFNekZiOC13dk9BS3JqRTZMbnhrdXV4OEtmV3FfaFJsRzMtU1hDMXctZ2ktVWdSRHVCYTlPS25raWU2aWZnRDVYVEU4Slh5a3F3SXc3QXd0aWhQOUY3SUFIU3BybVFFbGw0YXBPMzdud1BpS1JsRTd4dFJPS1o1dFRWVWJ4SUxBamc?oc=5",
+          "source": "MILENIO",
+          "date": "2026-12-05",
+          "published_at": "2026-12-06T05:56:50Z",
+          "category": "Seguridad",
+          "borough": "Azcapotzalco",
+          "location": "Azcapotzalco (mencionada en el titular)",
+          "local_url": "/noticias/?id=c42003e0dfba80f7e6ec&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con MILENIO, el titular publicado es: «Azcapotzalco reporta asesinatos y asalto a hermano de Cuevas». Una nota de MILENIO comunica un caso relacionado con una detención o una presunta conducta delictiva en Azcapotzalco. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "archivo_seguridad_005",
+            "kind": "representativa",
+            "url": "/assets/fotos/archivo_seguridad_005.jpg",
+            "category": "Seguridad",
+            "borough": "",
+            "topic": "Jeep policia cdmx",
+            "keywords": [
+              "Seguridad"
+            ],
+            "author": "Gobierno de la Ciudad de México",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Jeep_policia_cdmx.jpg"
+          }
+        },
         {
           "title": "Hundimiento en Azcapotzalco pone en riesgo 20 viviendas; piden apoyo urgente para familias",
           "description": "De acuerdo con El Sol de México, el titular publicado es: «Hundimiento en Azcapotzalco pone en riesgo 20 viviendas; piden apoyo urgente para familias». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc1FzU2hmR1o4U1FZZW5KdlBrX21YOVNRS0V3QlBHZk4zb2R0WXNPYjA1N2phNEFtRUl5aWRmNjJnRS1TVXhSUnVuMnkzNzgwdHBoNEFqU3AzdHRwZGNuWjNYbzFKbWQzUVFMYVNPQ3FoOUozZVpnNUFUZERZZWFtMHJwc1JaRXZQMS10WjlPclJEbWdJVzJXME9KWldDenB3Rm00cFRBaXN4WG5MVV9rT3BjM0JhM0pUUFRSZ2N3UnVSSGdqT1gzcXhNdUxMUTJjVVRR?oc=5",
           "source": "El Sol de México",
           "date": "2026-12-05",
-          "published_at": "2026-12-06T00:22:30Z",
+          "published_at": "2026-12-06T00:30:35Z",
           "category": "CDMX",
           "borough": "Azcapotzalco",
           "location": "Azcapotzalco (mencionada en el titular)",
@@ -1806,6 +1839,24 @@
               "source": "El Sol de México",
               "date": "2026-12-05",
               "published_at": "2026-12-05T18:45:00Z",
+              "category": "CDMX",
+              "borough": "Azcapotzalco",
+              "location": "Azcapotzalco (mencionada en el titular)",
+              "local_url": "/noticias/?id=d8bcdd8eaf9029baea2e&mes=2026-12",
+              "brief": {
+                "lead": "De acuerdo con El Sol de México, el titular publicado es: «Hundimiento en Azcapotzalco pone en riesgo 20 viviendas; piden apoyo urgente para familias». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+                "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+                "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+              }
+            },
+            {
+              "title": "Hundimiento en Azcapotzalco pone en riesgo 20 viviendas; piden apoyo urgente para familias",
+              "description": "De acuerdo con El Sol de México, el titular publicado es: «Hundimiento en Azcapotzalco pone en riesgo 20 viviendas; piden apoyo urgente para familias». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc1FzU2hmR1o4U1FZZW5KdlBrX21YOVNRS0V3QlBHZk4zb2R0WXNPYjA1N2phNEFtRUl5aWRmNjJnRS1TVXhSUnVuMnkzNzgwdHBoNEFqU3AzdHRwZGNuWjNYbzFKbWQzUVFMYVNPQ3FoOUozZVpnNUFUZERZZWFtMHJwc1JaRXZQMS10WjlPclJEbWdJVzJXME9KWldDenB3Rm00cFRBaXN4WG5MVV9rT3BjM0JhM0pUUFRSZ2N3UnVSSGdqT1gzcXhNdUxMUTJjVVRR?oc=5",
+              "source": "El Sol de México",
+              "date": "2026-12-05",
+              "published_at": "2026-12-06T00:22:30Z",
               "category": "CDMX",
               "borough": "Azcapotzalco",
               "location": "Azcapotzalco (mencionada en el titular)",
@@ -2738,24 +2789,6 @@
             "license": "CC BY-SA 4.0",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
             "source": "https://commons.wikimedia.org/wiki/File:Carnaval_de_Azcapotzalco,_Ciudad_de_M%C3%A9xico_-_Marzo_2020_I.jpg"
-          }
-        },
-        {
-          "title": "Rescata Fiscalía CDMX a diez perros en Azcapotzalco",
-          "description": "De acuerdo con INFO7, el titular publicado es: «Rescata Fiscalía CDMX a diez perros en Azcapotzalco». La información publicada por INFO7 aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbi1ZSVNqUHZIU24tc0NXZzNYRkFrRzU4SUlxeUswakc1Q0w4R1lOZjE0NVNWUjNCanhFNi1BX05KMVBhaEd6Zm5ITFlzVF9iMEtCbUZEdTU0T3VBY0tuYmxzT3FRZVk2NkdWXzN5VTVsdGdGRXBuV3pEb3NYUXZ4WGZwbVBsSnk4RFktZms4b0JMZw?oc=5",
-          "source": "INFO7",
-          "date": "2026-11-28",
-          "published_at": "2026-11-29T00:51:00Z",
-          "category": "CDMX",
-          "borough": "Azcapotzalco",
-          "location": "Azcapotzalco (mencionada en el titular)",
-          "local_url": "/noticias/?id=92c4b6573bcd5a43814a&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con INFO7, el titular publicado es: «Rescata Fiscalía CDMX a diez perros en Azcapotzalco». La información publicada por INFO7 aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
           }
         }
       ]
@@ -5578,7 +5611,7 @@
     },
     {
       "name": "Cuauhtémoc",
-      "count": 163,
+      "count": 164,
       "articles": [
         {
           "title": "Se incendia bodega en Santa María Insurgentes, alcaldía Cuauhtémoc - La Prensa",
@@ -5615,6 +5648,39 @@
             "license": "CC BY-SA 4.0",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
             "source": "https://commons.wikimedia.org/wiki/File:Farmacia_en_Santa_Mar%C3%ADa_de_la_Ribera.jpg"
+          }
+        },
+        {
+          "title": "Sofocan incendio en tres bodegas en la alcaldía Cuauhtémoc · ENfoque",
+          "description": "De acuerdo con Enfoque Noticias, el titular publicado es: «Sofocan incendio en tres bodegas en la alcaldía Cuauhtémoc · ENfoque». La información publicada por Enfoque Noticias aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQzR5NWNQVndRVDJhTTQ2b1MwUVpkNmVJa2dlRXpiaU40eHlINS0zT1NnM2sxOThDaDdFeFdUOVNpQXJ2dGpFSmZNRndxYVlXNXpMZXVqcnQ1RkpGU3VMWnEtUG5DVG41SGpFVnMyci05RUJYQ0dHUGhYMnVOS3ZKU0ZMSWFtUUJxelFRT3Zmc1RlQzJSaUpCbjBPcFFsVFJ3dGZkYUpkV3NBRHNtaHhN?oc=5",
+          "source": "Enfoque Noticias",
+          "date": "2026-12-05",
+          "published_at": "2026-12-06T00:38:00Z",
+          "category": "Seguridad",
+          "borough": "Cuauhtémoc",
+          "location": "Cuauhtémoc (mencionada en el titular)",
+          "local_url": "/noticias/?id=9ad94c6bc396481499cc&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con Enfoque Noticias, el titular publicado es: «Sofocan incendio en tres bodegas en la alcaldía Cuauhtémoc · ENfoque». La información publicada por Enfoque Noticias aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_75139296",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_2932_%2829724092137%29.jpg/960px-Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_2932_%2829724092137%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "Seguridad",
+            "borough": "",
+            "topic": "Equipo de trabajo de los Bomberos CDMX IMG 2932 (29724092137)",
+            "keywords": [
+              "Bomberos Ciudad de México"
+            ],
+            "author": "Gobierno CDMX",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_2932_(29724092137).jpg"
           }
         },
         {
@@ -6406,43 +6472,6 @@
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
             "source": "https://commons.wikimedia.org/wiki/File:Farmacia_en_Santa_Mar%C3%ADa_de_la_Ribera.jpg"
           }
-        },
-        {
-          "title": "VIDEO: De la nada, auto se incendia sobre Insurgentes Norte, en la alcaldía Cuauhtémoc, CDMX",
-          "description": "De acuerdo con UnoTV, el titular publicado es: «VIDEO: De la nada, auto se incendia sobre Insurgentes Norte, en la alcaldía Cuauhtémoc, CDMX». La información publicada por UnoTV aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQzl2bV9LWFVmaFpORWpCNVpNYmhtMFo1VnlSM3BFOEFpSHlMWWtIMnBVRXRRNWc0V0tBcDdiWGxsdjViYjZ3UTMtVkpBTVM3Rk5YTDFaWFNoS3dzRWpkMGg5QURGVnVpOHR0dEphZElOYTd3eXUtMklfRHh1ck5mYVhEOGFKX051b1pBazdjdmdkbzJYbW1IdV96Qk9VbGxWQUhqallIN1ZabW0tWkZKZ1YtNmVLR2poNGRxSFZBWXpCQ0E?oc=5",
-          "source": "UnoTV",
-          "date": "2026-11-23",
-          "published_at": "2026-11-24T02:40:12Z",
-          "category": "CDMX",
-          "borough": "Cuauhtémoc",
-          "location": "Cuauhtémoc (mencionada en el titular)",
-          "local_url": "/noticias/?id=0fbf7fbbf5362c2f2f8c&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con UnoTV, el titular publicado es: «VIDEO: De la nada, auto se incendia sobre Insurgentes Norte, en la alcaldía Cuauhtémoc, CDMX». La información publicada por UnoTV aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "contexto_farmacia_santa_maria_ribera_2022",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Farmacia_en_Santa_Mar%C3%ADa_de_la_Ribera.jpg/960px-Farmacia_en_Santa_Mar%C3%ADa_de_la_Ribera.jpg",
-            "category": "CDMX",
-            "borough": "",
-            "topic": "Farmacia de barrio en Santa María de la Ribera, Cuauhtémoc, CDMX (29 dic 2022); imagen representativa, no es de Farmacias del Ahorro ni Benavides.",
-            "keywords": [
-              "farmacia",
-              "farmacia de barrio",
-              "Santa María de la Ribera",
-              "Cuauhtémoc",
-              "Ciudad de México"
-            ],
-            "author": "ProtoplasmaKid",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "source": "https://commons.wikimedia.org/wiki/File:Farmacia_en_Santa_Mar%C3%ADa_de_la_Ribera.jpg"
-          }
         }
       ]
     },
@@ -6461,32 +6490,6 @@
           "borough": "Gustavo A. Madero",
           "location": "Gustavo A. Madero (mencionada en el titular)",
           "local_url": "/noticias/?id=5219680925fb9dd99b41&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con N+, el titular publicado es: «Arrollan a Motociclista por Semáforos Descompuestos en la Alcaldía Gustavo A. Madero, CDMX». De acuerdo con N+, se informa de un hecho vial relacionado con una motocicleta en Gustavo A. Madero. El encabezado no permite determinar por sí solo si hubo personas lesionadas o fallecidas. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
-            "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
-            "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "contexto_autopista_sol_mexico_acapulco",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg/960px-Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg",
-            "category": "Movilidad",
-            "borough": "",
-            "topic": "Paisaje de la Autopista del Sol en Guerrero (archivo 2008); no muestra el tráfico ni los puntos afectados.",
-            "keywords": [
-              "Autopista del Sol",
-              "México-Acapulco",
-              "carretera",
-              "Guerrero",
-              "Río Mezcala",
-              "tráfico"
-            ],
-            "author": "jc_castaneda",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "source": "https://commons.wikimedia.org/wiki/File:Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg"
-          },
           "alternate_versions": [
             {
               "title": "Arrollan a Motociclista por Semáforos Descompuestos en la Alcaldía Gustavo A. Madero, CDMX",
@@ -6526,7 +6529,33 @@
                 "source": "https://commons.wikimedia.org/wiki/File:Eje_Central_CDMX.jpg"
               }
             }
-          ]
+          ],
+          "brief": {
+            "lead": "De acuerdo con N+, el titular publicado es: «Arrollan a Motociclista por Semáforos Descompuestos en la Alcaldía Gustavo A. Madero, CDMX». De acuerdo con N+, se informa de un hecho vial relacionado con una motocicleta en Gustavo A. Madero. El encabezado no permite determinar por sí solo si hubo personas lesionadas o fallecidas. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
+            "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
+            "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "contexto_autopista_sol_mexico_acapulco",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg/960px-Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg",
+            "category": "Movilidad",
+            "borough": "",
+            "topic": "Paisaje de la Autopista del Sol en Guerrero (archivo 2008); no muestra el tráfico ni los puntos afectados.",
+            "keywords": [
+              "Autopista del Sol",
+              "México-Acapulco",
+              "carretera",
+              "Guerrero",
+              "Río Mezcala",
+              "tráfico"
+            ],
+            "author": "jc_castaneda",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg"
+          }
         },
         {
           "title": "Motociclista es Atropellado por Taxista tras Falla de Semáforos en Gustavo A. Madero",
@@ -7318,33 +7347,15 @@
     },
     {
       "name": "Iztacalco",
-      "count": 189,
+      "count": 190,
       "articles": [
-        {
-          "title": "Detienen a cuatro hombres tras ataque a viviendas en Iztacalco; aseguran armas y presunta droga",
-          "description": "De acuerdo con Libertad Oaxaca, el titular publicado es: «Detienen a cuatro hombres tras ataque a viviendas en Iztacalco; aseguran armas y presunta droga». Una nota de Libertad Oaxaca comunica un caso relacionado con una detención o una presunta conducta delictiva en Iztacalco. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeG44ck1sVnZLZzQ4by1tR0x4T2pHSVM4TktWd0hPSnRmOWdZS3AxZDEwcDRGUDNqXzZBaXZiNGxaRlVST2c0akxGUHY1bHJBWnBiU3F2bFVpRlF1MVgwcThLVjFPa2oxZTVtcmhQU2FHV29BLUFSUnpJend1UG1nakp6LWN5aF95M3B4VXBYT2hDYzBzNy12WjVuWUhubFdyXzRtVFR3UWFzUXZuQXFVOU9Ub21xcjF6V3BzWU9yRVJRZw?oc=5",
-          "source": "Libertad Oaxaca",
-          "date": "2026-12-05",
-          "published_at": "2026-12-06T00:36:09Z",
-          "category": "Seguridad",
-          "borough": "Iztacalco",
-          "location": "Iztacalco (mencionada en el titular)",
-          "local_url": "/noticias/?id=d1b1fb02b26254a92bc5&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con Libertad Oaxaca, el titular publicado es: «Detienen a cuatro hombres tras ataque a viviendas en Iztacalco; aseguran armas y presunta droga». Una nota de Libertad Oaxaca comunica un caso relacionado con una detención o una presunta conducta delictiva en Iztacalco. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
-            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
-            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          }
-        },
         {
           "title": "Detienen a cuatro hombres con armas y presunta cocaína tras balacera en Iztacalco - La Prensa",
           "description": "De acuerdo con El Sol de México, el titular publicado es: «Detienen a cuatro hombres con armas y presunta cocaína tras balacera en Iztacalco - La Prensa». Una nota de El Sol de México comunica un caso relacionado con una detención o una presunta conducta delictiva en Iztacalco. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNTd5dk1sM0k5SWhlMGY4bFYwY1VsS2VuRWpvekVhd1o4c21OTXJOVGRMTTVkZC1OdG5qREtaVmxtVmtoYVpzenh1dnE5WXBGbjBKX0pFZ0JUbFJYcFNPQk1yNUtibTFiY1VYVWFtMjFhVUFHS2lyVnhoYktaZVdQNDFOZlZ5Nk1PdS1OU19oNkhkLTlqRTg2M1lMTnpodUhhSzdFbU8zQjRvLVo0RHpGUmlydVQzYTJDZm54eDRSenphdmx1S1RqdQ?oc=5",
           "source": "El Sol de México",
           "date": "2026-12-05",
-          "published_at": "2026-12-06T00:20:34Z",
+          "published_at": "2026-12-06T05:09:10Z",
           "category": "Seguridad",
           "borough": "Iztacalco",
           "location": "Iztacalco (mencionada en el titular)",
@@ -7403,8 +7414,77 @@
                 "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
                 "source": "https://commons.wikimedia.org/wiki/File:Patrulla_vecinal.jpg"
               }
+            },
+            {
+              "title": "Detienen a cuatro hombres con armas y presunta cocaína tras balacera en Iztacalco - La Prensa",
+              "description": "De acuerdo con El Sol de México, el titular publicado es: «Detienen a cuatro hombres con armas y presunta cocaína tras balacera en Iztacalco - La Prensa». Una nota de El Sol de México comunica un caso relacionado con una detención o una presunta conducta delictiva en Iztacalco. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNTd5dk1sM0k5SWhlMGY4bFYwY1VsS2VuRWpvekVhd1o4c21OTXJOVGRMTTVkZC1OdG5qREtaVmxtVmtoYVpzenh1dnE5WXBGbjBKX0pFZ0JUbFJYcFNPQk1yNUtibTFiY1VYVWFtMjFhVUFHS2lyVnhoYktaZVdQNDFOZlZ5Nk1PdS1OU19oNkhkLTlqRTg2M1lMTnpodUhhSzdFbU8zQjRvLVo0RHpGUmlydVQzYTJDZm54eDRSenphdmx1S1RqdQ?oc=5",
+              "source": "El Sol de México",
+              "date": "2026-12-05",
+              "published_at": "2026-12-06T00:20:34Z",
+              "category": "Seguridad",
+              "borough": "Iztacalco",
+              "location": "Iztacalco (mencionada en el titular)",
+              "local_url": "/noticias/?id=f3f5fb2eacf75164a7f6&mes=2026-12",
+              "brief": {
+                "lead": "De acuerdo con El Sol de México, el titular publicado es: «Detienen a cuatro hombres con armas y presunta cocaína tras balacera en Iztacalco - La Prensa». Una nota de El Sol de México comunica un caso relacionado con una detención o una presunta conducta delictiva en Iztacalco. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
+                "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+                "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+              },
+              "photo": {
+                "id": "archivo_seguridad_002",
+                "kind": "representativa",
+                "url": "/assets/fotos/archivo_seguridad_002.jpg",
+                "category": "Seguridad",
+                "borough": "",
+                "topic": "Patrulla vecinal",
+                "keywords": [
+                  "Seguridad"
+                ],
+                "author": "Daniel Yonka",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Patrulla_vecinal.jpg"
+              }
             }
           ]
+        },
+        {
+          "title": "La SSC-CdMx detiene a 4 ligados a un ataque armado contra viviendas en Iztacalco",
+          "description": "De acuerdo con Sin Embargo, el titular publicado es: «La SSC-CdMx detiene a 4 ligados a un ataque armado contra viviendas en Iztacalco». Una nota de Sin Embargo comunica un caso relacionado con una detención o una presunta conducta delictiva en Iztacalco. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc2s2LS1GZE0yTlM0UDkzbVlaWnl4Y1JwR3daYjBncnY4aldMMGZiLXRMRndTR21oNUQ2UURNbWoxcjA5elBZNUlsLWRnU2Z4MGxTWGphdjVQR2hzNlNJcjNySnA3NTlndzNxaHhFaGFQUmpNT1hRQXhGWGw3MlNWZDdkcU0xeldkYkQ5NG5zdldvOTFzNENLYnNTdUVWcWx2bk5hYWdOd3YwMjYxTjQyOXdoY3EtZw?oc=5",
+          "source": "Sin Embargo",
+          "date": "2026-12-05",
+          "published_at": "2026-12-06T03:42:02Z",
+          "category": "Seguridad",
+          "borough": "Iztacalco",
+          "location": "Iztacalco (mencionada en el titular)",
+          "local_url": "/noticias/?id=a7c79f783e9ee22c3e43&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con Sin Embargo, el titular publicado es: «La SSC-CdMx detiene a 4 ligados a un ataque armado contra viviendas en Iztacalco». Una nota de Sin Embargo comunica un caso relacionado con una detención o una presunta conducta delictiva en Iztacalco. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          }
+        },
+        {
+          "title": "Detienen a cuatro hombres tras ataque a viviendas en Iztacalco; aseguran armas y presunta droga",
+          "description": "De acuerdo con Libertad Oaxaca, el titular publicado es: «Detienen a cuatro hombres tras ataque a viviendas en Iztacalco; aseguran armas y presunta droga». Una nota de Libertad Oaxaca comunica un caso relacionado con una detención o una presunta conducta delictiva en Iztacalco. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeG44ck1sVnZLZzQ4by1tR0x4T2pHSVM4TktWd0hPSnRmOWdZS3AxZDEwcDRGUDNqXzZBaXZiNGxaRlVST2c0akxGUHY1bHJBWnBiU3F2bFVpRlF1MVgwcThLVjFPa2oxZTVtcmhQU2FHV29BLUFSUnpJend1UG1nakp6LWN5aF95M3B4VXBYT2hDYzBzNy12WjVuWUhubFdyXzRtVFR3UWFzUXZuQXFVOU9Ub21xcjF6V3BzWU9yRVJRZw?oc=5",
+          "source": "Libertad Oaxaca",
+          "date": "2026-12-05",
+          "published_at": "2026-12-06T00:36:09Z",
+          "category": "Seguridad",
+          "borough": "Iztacalco",
+          "location": "Iztacalco (mencionada en el titular)",
+          "local_url": "/noticias/?id=d1b1fb02b26254a92bc5&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con Libertad Oaxaca, el titular publicado es: «Detienen a cuatro hombres tras ataque a viviendas en Iztacalco; aseguran armas y presunta droga». Una nota de Libertad Oaxaca comunica un caso relacionado con una detención o una presunta conducta delictiva en Iztacalco. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          }
         },
         {
           "title": "Sujetos dispararon contra viviendas en Iztacalco; detienen a cuatro con armas semiautomáticas",
@@ -7534,27 +7614,6 @@
           "borough": "Iztacalco",
           "location": "Iztacalco (mencionada en el titular)",
           "local_url": "/noticias/?id=cf346c789848a9dca9be&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con Maya Comunicación, el titular publicado es: «Metrobús: la estación Iztacalco seguirá cerrada hasta el domingo». La información publicada por Maya Comunicación aborda un asunto que este portal clasifica como Movilidad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
-            "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "commons_180477540",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Afluencia_Iztacalco_L%C3%ADnea_8_%282024%29.png/960px-Afluencia_Iztacalco_L%C3%ADnea_8_%282024%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "category": "Alcaldías",
-            "borough": "",
-            "topic": "Afluencia Iztacalco Línea 8 (2024)",
-            "keywords": [
-              "Iztacalco Ciudad de México"
-            ],
-            "author": "Sistema Transporte Colectivo / Gobierno de la Ciudad de México",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Afluencia_Iztacalco_L%C3%ADnea_8_(2024).png"
-          },
           "alternate_versions": [
             {
               "title": "Metrobús: la estación Iztacalco seguirá cerrada hasta el domingo",
@@ -7586,7 +7645,28 @@
                 "source": "https://commons.wikimedia.org/wiki/File:SanMatiasChurchIztacalco02.jpg"
               }
             }
-          ]
+          ],
+          "brief": {
+            "lead": "De acuerdo con Maya Comunicación, el titular publicado es: «Metrobús: la estación Iztacalco seguirá cerrada hasta el domingo». La información publicada por Maya Comunicación aborda un asunto que este portal clasifica como Movilidad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
+            "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_180477540",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Afluencia_Iztacalco_L%C3%ADnea_8_%282024%29.png/960px-Afluencia_Iztacalco_L%C3%ADnea_8_%282024%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "Alcaldías",
+            "borough": "",
+            "topic": "Afluencia Iztacalco Línea 8 (2024)",
+            "keywords": [
+              "Iztacalco Ciudad de México"
+            ],
+            "author": "Sistema Transporte Colectivo / Gobierno de la Ciudad de México",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Afluencia_Iztacalco_L%C3%ADnea_8_(2024).png"
+          }
         },
         {
           "title": "Motociclista Lesionado por Choque en Avenida Azúcar, Iztacalco",
@@ -8083,24 +8163,6 @@
             "license": "CC BY-SA 3.0",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
             "source": "https://commons.wikimedia.org/wiki/File:SanMatiasChurchIztacalco02.jpg"
-          }
-        },
-        {
-          "title": "Incendio en fábrica de muebles de la Agrícola Oriental provoca evacuación preventiva de escuela en Iztacalco",
-          "description": "De acuerdo con ContraRéplica, el titular publicado es: «Incendio en fábrica de muebles de la Agrícola Oriental provoca evacuación preventiva de escuela en Iztacalco». La información publicada por ContraRéplica aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbURndVFuaVlhbGZveENUSmdWbXZ1enkyNGd0NTlKR0VCeE10Q0xMc0RzXzl5YTlrSHNJenFPV00wR3lwV2ZNQ2tfaVhNVjlHWXFxUnF3SE13Zlg2M0hGbXctYnJkUWQwcEFkUnNqZDQwZnFGYmJCcmE2S2N5S0ZSLXowV1F5MjhoSWd6S2dIc25ScnRpWEoxUEFwQ3ZPcjZod1RCNHMwUFVmUjFucy1aT24zTFZwY3NReTZzUjhDSGhzUHdOT2dBLWZlTWVoamJSaHpxenZJazNpN1Q1YWlWM3l2b05ncHNt?oc=5",
-          "source": "ContraRéplica",
-          "date": "2026-11-23",
-          "published_at": "2026-11-23T21:00:00Z",
-          "category": "Seguridad",
-          "borough": "Iztacalco",
-          "location": "Iztacalco (mencionada en el titular)",
-          "local_url": "/noticias/?id=71a37b078cdad841fb95&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con ContraRéplica, el titular publicado es: «Incendio en fábrica de muebles de la Agrícola Oriental provoca evacuación preventiva de escuela en Iztacalco». La información publicada por ContraRéplica aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
-            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
           }
         }
       ]
@@ -9946,8 +10008,38 @@
     },
     {
       "name": "Milpa Alta",
-      "count": 94,
+      "count": 95,
       "articles": [
+        {
+          "title": "Octavio Rivero, alcalde de Milpa Alta, rinde segundo informe de gobierno",
+          "description": "De acuerdo con El Universal, el titular publicado es: «Octavio Rivero, alcalde de Milpa Alta, rinde segundo informe de gobierno». En su información, El Universal aborda una decisión, declaración o debate relacionado con las instituciones de la ciudad. Conviene distinguir la intención anunciada de las resoluciones que hayan sido aprobadas y publicado oficialmente.",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQd0NIVWNfVmx1UUJ3bktBSERxZUJnZG9WeGFIWGItYXIwWVlvb0djOHF6c3lhTlJ0d0FMejRFZFdNaUYxcEYwbjRUbEpMeURUNm5qR05yRkZ0UFRwa1NnWlNQVkc3aVNnSU5OcWZFX1FVLXpXeC1Nb1pXTUJEMk9BZmc5NFY0T0xIX0dNV2l3QzBVWWVrQlhhVzlxRnVsakdoSTVlNVRISEh0Mlc3QUZUT2k4NzN4dW0ycTUyVmYyaGcxa3VxVEJBUV9jYXFwTTFNRzJWSUJ5UUZ2ZlJKM3cxVFBzT0I0UWNYVGfSAf4BQVVfeXFMUExfWGFKLVNVN2lDcDJYU095VHlyQXpvakRWS3ZNMllqV3NYeC01akFXQ1hoNXdYY2xJTVJWODBKYTZ2dFN4SVNlYzRRaTJCM0lLbjVoRFE5UEw1czBFQ2I4OG1taUlndUQ4Yjc4MnJza01xaHZOWHRhMGJZLVpnTV9pTktSNkU0NHpPSXg2ZlRfOFVYek1nQm9XQTNHdUdCN0NHYWoxaTREN2t2VzV4ZXRmQjhxc3hseU1rdHJIS1VpWXpHanVTaVJCbTE4b2pQWE1uZkxvd2hBdVh5VDVXQmxGNGhENEEzdFd1MDRYRFlMSWR0VmZ3ZndhR2hjSVE?oc=5",
+          "source": "El Universal",
+          "date": "2026-12-05",
+          "published_at": "2026-12-06T03:10:05Z",
+          "category": "CDMX",
+          "borough": "Milpa Alta",
+          "location": "Milpa Alta (mencionada en el titular)",
+          "local_url": "/noticias/?id=36424a664976768fec13&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con El Universal, el titular publicado es: «Octavio Rivero, alcalde de Milpa Alta, rinde segundo informe de gobierno». En su información, El Universal aborda una decisión, declaración o debate relacionado con las instituciones de la ciudad. Conviene distinguir la intención anunciada de las resoluciones que hayan sido aprobadas y publicado oficialmente.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "alcaldia_milpa-alta",
+            "kind": "representativa",
+            "url": "/assets/alcaldias/milpa-alta.jpg",
+            "category": "CDMX",
+            "borough": "Milpa Alta",
+            "topic": "Villa Milpa Alta y su entorno rural",
+            "author": "Comisión Mexicana de Filmaciones from México D. F., México",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Villa_Milpa_Alta%2C_Ciudad_de_M%C3%A9xico_%2832886264042%29.jpg"
+          }
+        },
         {
           "title": "Brugada ofrece consulta en Milpa Alta para Cablebús; Octavio Rivero acusa a oposición",
           "description": "De acuerdo con MILENIO, el titular publicado es: «Brugada ofrece consulta en Milpa Alta para Cablebús; Octavio Rivero acusa a oposición». La información publicada por MILENIO aborda un asunto que este portal clasifica como Movilidad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -9999,17 +10091,52 @@
             "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
           },
           "photo": {
-            "id": "alcaldia_milpa-alta",
+            "id": "commons_75454528",
             "kind": "representativa",
-            "url": "/assets/alcaldias/milpa-alta.jpg",
-            "category": "CDMX",
-            "borough": "Milpa Alta",
-            "topic": "Villa Milpa Alta y su entorno rural",
-            "author": "Comisión Mexicana de Filmaciones from México D. F., México",
-            "license": "CC BY-SA 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Villa_Milpa_Alta%2C_Ciudad_de_M%C3%A9xico_%2832886264042%29.jpg"
-          }
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Milpa_Alta_-_Stock_IMG_1787_%2824888454473%29.jpg/960px-Milpa_Alta_-_Stock_IMG_1787_%2824888454473%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "Alcaldías",
+            "borough": "",
+            "topic": "Milpa Alta - Stock IMG 1787 (24888454473)",
+            "keywords": [
+              "Milpa Alta CDMX"
+            ],
+            "author": "Gobierno CDMX",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Milpa_Alta_-_Stock_IMG_1787_(24888454473).jpg"
+          },
+          "alternate_versions": [
+            {
+              "title": "Bajan 25% los delitos de alto impacto en Milpa Alta; Rivero refrenda apoyo al campo",
+              "description": "De acuerdo con 24-horas, el titular publicado es: «Bajan 25% los delitos de alto impacto en Milpa Alta; Rivero refrenda apoyo al campo». La información publicada por 24-horas aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORWxvSXpyelZfM05lR2Q5QTFLYzl2WEVUa1FnNnR0Nm40X2hjWHZsNXJNczVhcEd5d3BGNks0ZEstZDg5ZnMtam84TEtfLVBZcGpYaTRLV3l1a19NV1FXTzlocFg3T3JBRkNtODNXbXJBd2F4eWxRUkR0SDIwNURISS1UVTFQa1BuQjdFdi1WdFYwZlpWYWltSWt0Nmo1cFNabi1SbEhhbEczZ3M?oc=5",
+              "source": "24-horas",
+              "date": "2026-12-05",
+              "published_at": "2026-12-06T02:13:06Z",
+              "category": "CDMX",
+              "borough": "Milpa Alta",
+              "location": "Milpa Alta (mencionada en el titular)",
+              "local_url": "/noticias/?id=af5a2307cbe427202ba2&mes=2026-12",
+              "brief": {
+                "lead": "De acuerdo con 24-horas, el titular publicado es: «Bajan 25% los delitos de alto impacto en Milpa Alta; Rivero refrenda apoyo al campo». La información publicada por 24-horas aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+                "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+                "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+              },
+              "photo": {
+                "id": "alcaldia_milpa-alta",
+                "kind": "representativa",
+                "url": "/assets/alcaldias/milpa-alta.jpg",
+                "category": "CDMX",
+                "borough": "Milpa Alta",
+                "topic": "Villa Milpa Alta y su entorno rural",
+                "author": "Comisión Mexicana de Filmaciones from México D. F., México",
+                "license": "CC BY-SA 2.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Villa_Milpa_Alta%2C_Ciudad_de_M%C3%A9xico_%2832886264042%29.jpg"
+              }
+            }
+          ]
         },
         {
           "title": "Cablebús tendría 4,904 millones en 2027 y la llegada a Villa Milpa Alta depende de una consulta",
@@ -10797,24 +10924,6 @@
             "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
             "source": "https://commons.wikimedia.org/wiki/File:Milpa_Alta_-_Stock_IMG_1801_(24888456493).jpg"
           }
-        },
-        {
-          "title": "Clima en Milpa Alta: domingo 8 de noviembre con ambiente templado y nubes dispersas",
-          "description": "De acuerdo con El Heraldo de México, el titular publicado es: «Clima en Milpa Alta: domingo 8 de noviembre con ambiente templado y nubes dispersas». El pronóstico recogido por El Heraldo de México se refiere a condiciones meteorológicas en Milpa Alta. Se trata de una previsión, no de una constatación de lluvia en cada calle. Las condiciones pueden variar según la hora y la colonia.",
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNd3JVUUk2TWMteGppTVBOUy1YR2JoVkdIU0RVWWRsbXpkUUhtQmMxQnZuQURkeDBOc0ZKY3hJQk0talZIY1d6SVptLXJZQU9PV3RiWFVCN054NlFsRE03QmhEMnd3RzFWY2ZzOUMxbzJkTFhvLVhReG9qQjhJQVNDU2JiRkNoQWtlM1pfNzdpV2swME9fSEtiNVAyTnBIOTBZaWl1UE44NWJJNGFEdkwyNG9QSWxURmV6a1JzcFhyTjFRWlBSRkRsZWQ5QmhPTlFrNmhpSkFmcHV2bGtUd0wwSWptZWtzV2VnVFQzcmNOc2pDWDEyWDVidUtKTV80ZE1HbjlBQVJPNWlwMGxaV1VBSA?oc=5",
-          "source": "El Heraldo de México",
-          "date": "2026-11-07",
-          "published_at": "2026-11-08T05:00:00Z",
-          "category": "CDMX",
-          "borough": "Milpa Alta",
-          "location": "Milpa Alta (mencionada en el titular)",
-          "local_url": "/noticias/?id=5c70d254a71f7a09d13f&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con El Heraldo de México, el titular publicado es: «Clima en Milpa Alta: domingo 8 de noviembre con ambiente templado y nubes dispersas». El pronóstico recogido por El Heraldo de México se refiere a condiciones meteorológicas en Milpa Alta. Se trata de una previsión, no de una constatación de lluvia en cada calle. Las condiciones pueden variar según la hora y la colonia.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          }
         }
       ]
     },
@@ -11598,8 +11707,41 @@
     },
     {
       "name": "Tlalpan",
-      "count": 300,
+      "count": 301,
       "articles": [
+        {
+          "title": "Árboles de Navidad en CDMX: conoce el bosque de Tlalpan donde puedes elegir y cortar el tuyo",
+          "description": "De acuerdo con El Sol de México, el titular publicado es: «Árboles de Navidad en CDMX: conoce el bosque de Tlalpan donde puedes elegir y cortar el tuyo». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbGpvbGFTOTBpbXZiS011YUhpV09tMHcwS1NLNXpGaU9GZmlqVzdXMHFTNEpocTBDZ0I4UmMzdUhiME8zcTdxemplUGZ0TVZ6bEJpV0MzRFFZYURaNlNOUHZKdGZlUUdzZ0NJZ3VFNnNjNWFfQzV0RFA2Z045cERySE10WE9BS0kwRXRmRDdkbVBvNnhYTV9vU3RLR0pVdXFxaGVDREVPRkdWTXRnRnJFU2FEVmxnSUdKY1BEeUptR0dhUVE3amJTc3hIdVY5ZktGY2NxWll3?oc=5",
+          "source": "El Sol de México",
+          "date": "2026-12-06",
+          "published_at": "2026-12-06T11:03:45Z",
+          "category": "CDMX",
+          "borough": "Tlalpan",
+          "location": "Tlalpan (mencionada en el titular)",
+          "local_url": "/noticias/?id=1a9f1cd654151e5fcc53&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con El Sol de México, el titular publicado es: «Árboles de Navidad en CDMX: conoce el bosque de Tlalpan donde puedes elegir y cortar el tuyo». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_35624632",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Animales_Bosque_de_Tlalpan_07.JPG/960px-Animales_Bosque_de_Tlalpan_07.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "Alcaldías",
+            "borough": "",
+            "topic": "Animales Bosque de Tlalpan 07",
+            "keywords": [
+              "Tlalpan Ciudad de México"
+            ],
+            "author": "Inakiherrasti",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Animales_Bosque_de_Tlalpan_07.JPG"
+          }
+        },
         {
           "title": "Anuncia Brugada 4 nuevas Utopías y 42 consultorios gratuitos en Tlalpan",
           "description": "De acuerdo con Quadratín México, el titular publicado es: «Anuncia Brugada 4 nuevas Utopías y 42 consultorios gratuitos en Tlalpan». La información publicada por Quadratín México aborda un asunto que este portal clasifica como Gobierno. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -11665,19 +11807,19 @@
         },
         {
           "title": "CDMX anuncia cuatro nuevas Utopías en Tlalpan, ¿en dónde se ubicarán?",
-          "description": "De acuerdo con El Sol de México, el titular publicado es: «CDMX anuncia cuatro nuevas Utopías en Tlalpan, ¿en dónde se ubicarán?». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "description": "De acuerdo con El Sol de México, el titular publicado es: «CDMX anuncia cuatro nuevas Utopías en Tlalpan, ¿en dónde se ubicarán?». La información publicada por El Sol de México aborda un asunto que este portal clasifica como Gobierno. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTk1uUng5RjZRall1YWthTWVHaXRzMGpZV0tjQmV2SGQwV2hqUFF3TERzTjREYVRtS05ENGFXa1hTN1F6Sld5dHpzVk42dFA0LXdZNHY2Qm1WVDFFcVhBd3lVdjg5VThGckFCZUw2VDZYTVlnTXFWUXBiaE1ZMFhQa1FrQkhMYmpta1M5T3l0WlppbkdYYXdjSEJGUjliX1NxSi1EOEFNdkxpSVVKcU5DWUFJVG40VncwVHc?oc=5",
           "source": "El Sol de México",
           "date": "2026-12-05",
           "published_at": "2026-12-05T23:09:05Z",
-          "category": "CDMX",
+          "category": "Gobierno",
           "borough": "Tlalpan",
           "location": "Tlalpan (mencionada en el titular)",
           "local_url": "/noticias/?id=21e0317e7b4d9d8033ac&mes=2026-12",
           "brief": {
-            "lead": "De acuerdo con El Sol de México, el titular publicado es: «CDMX anuncia cuatro nuevas Utopías en Tlalpan, ¿en dónde se ubicarán?». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "lead": "De acuerdo con El Sol de México, el titular publicado es: «CDMX anuncia cuatro nuevas Utopías en Tlalpan, ¿en dónde se ubicarán?». La información publicada por El Sol de México aborda un asunto que este portal clasifica como Gobierno. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Las decisiones administrativas pueden influir en servicios, trámites y derechos; conviene conocer sus condiciones y a quiénes afectan.",
+            "pending": "Es indispensable consultar los acuerdos, comunicados o documentos oficiales antes de dar una medida por vigente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
             "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
           },
           "photo": {
@@ -11694,7 +11836,42 @@
             "license": "CC BY-SA 4.0",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
             "source": "https://commons.wikimedia.org/wiki/File:Animales_Bosque_de_Tlalpan_05.JPG"
-          }
+          },
+          "alternate_versions": [
+            {
+              "title": "CDMX anuncia cuatro nuevas Utopías en Tlalpan, ¿en dónde se ubicarán?",
+              "description": "De acuerdo con El Sol de México, el titular publicado es: «CDMX anuncia cuatro nuevas Utopías en Tlalpan, ¿en dónde se ubicarán?». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTk1uUng5RjZRall1YWthTWVHaXRzMGpZV0tjQmV2SGQwV2hqUFF3TERzTjREYVRtS05ENGFXa1hTN1F6Sld5dHpzVk42dFA0LXdZNHY2Qm1WVDFFcVhBd3lVdjg5VThGckFCZUw2VDZYTVlnTXFWUXBiaE1ZMFhQa1FrQkhMYmpta1M5T3l0WlppbkdYYXdjSEJGUjliX1NxSi1EOEFNdkxpSVVKcU5DWUFJVG40VncwVHc?oc=5",
+              "source": "El Sol de México",
+              "date": "2026-12-05",
+              "published_at": "2026-12-05T23:09:05Z",
+              "category": "CDMX",
+              "borough": "Tlalpan",
+              "location": "Tlalpan (mencionada en el titular)",
+              "local_url": "/noticias/?id=21e0317e7b4d9d8033ac&mes=2026-12",
+              "brief": {
+                "lead": "De acuerdo con El Sol de México, el titular publicado es: «CDMX anuncia cuatro nuevas Utopías en Tlalpan, ¿en dónde se ubicarán?». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+                "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+                "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+              },
+              "photo": {
+                "id": "commons_35624631",
+                "kind": "representativa",
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Animales_Bosque_de_Tlalpan_05.JPG/960px-Animales_Bosque_de_Tlalpan_05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "category": "Alcaldías",
+                "borough": "",
+                "topic": "Animales Bosque de Tlalpan 05",
+                "keywords": [
+                  "Tlalpan Ciudad de México"
+                ],
+                "author": "Inakiherrasti",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Animales_Bosque_de_Tlalpan_05.JPG"
+              }
+            }
+          ]
         },
         {
           "title": "Tlalpan tendrá nueva universidad, preparatoria y Cablebús; anuncian más obras para la alcaldía",
@@ -12380,39 +12557,6 @@
             "context": "Las decisiones administrativas pueden influir en servicios, trámites y derechos; conviene conocer sus condiciones y a quiénes afectan.",
             "pending": "Es indispensable consultar los acuerdos, comunicados o documentos oficiales antes de dar una medida por vigente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
             "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          }
-        },
-        {
-          "title": "CDMX entrega rehabilitación del paso comercial Manuel Caballero en Calzada de Tlalpan",
-          "description": "De acuerdo con Maya Comunicación, el titular publicado es: «CDMX entrega rehabilitación del paso comercial Manuel Caballero en Calzada de Tlalpan». La información publicada por Maya Comunicación aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU1drLTl3WWxpd0F2SWdVZTl4dzJnMFlYYVFFbEV6bEg4NG0wU0hYaUtSblhqLUxINlNLQUxLNGZIc0l1aHVaMUhzbTk4cVI3N2lOM3JxN0VQaGtTMjRUc1F2WllrcDNmWlNDczloZGpncEpqUUZ6UDhuaHRYdjgzdHpnczV2WFRzWHJDb2ctdklia1BHUG00X2VhcC1DUU9YaTZkSGd5Wm50T3Q3ZGhUZ0JXUEl5S0RWVmc?oc=5",
-          "source": "Maya Comunicación",
-          "date": "2026-11-27",
-          "published_at": "2026-11-27T17:44:37Z",
-          "category": "CDMX",
-          "borough": "Tlalpan",
-          "location": "Tlalpan (mencionada en el titular)",
-          "local_url": "/noticias/?id=9dacb9aaecf01a96c777&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con Maya Comunicación, el titular publicado es: «CDMX entrega rehabilitación del paso comercial Manuel Caballero en Calzada de Tlalpan». La información publicada por Maya Comunicación aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "commons_193467141",
-            "kind": "representativa",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Calzada_Flotante_de_Tlalpan_en_construcci%C3%B3n_en_Ciudad_de_M%C3%A9xico_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-            "category": "Alcaldías",
-            "borough": "",
-            "topic": "Calzada Flotante de Tlalpan en construcción en Ciudad de México 01",
-            "keywords": [
-              "Tlalpan Ciudad de México"
-            ],
-            "author": "B.jars",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Calzada_Flotante_de_Tlalpan_en_construcci%C3%B3n_en_Ciudad_de_M%C3%A9xico_01.jpg"
           }
         }
       ]
@@ -13267,8 +13411,74 @@
     },
     {
       "name": "Xochimilco",
-      "count": 248,
+      "count": 250,
       "articles": [
+        {
+          "title": "Piden que Línea 6 del Cablebús conecte con Xochimilco",
+          "description": "De acuerdo con El Universal, el titular publicado es: «Piden que Línea 6 del Cablebús conecte con Xochimilco». La información publicada por El Universal aborda un asunto que este portal clasifica como Movilidad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc3NPaGNwclU1cjlXaUdpdERKaGpUVEJCOTk1UW1hQXIwOGo1UC1mV1BDUVgwbDRtb1lMSWJkVDRhZ0lxanBtN0VQbVktSUZSMk9uTFdMZmN2amEyTnF0SExnNmlzcW4yYW1kWUNucWg0U2QtbFpCVHhWTEpoVHZYQmdFV1Njczh0TGtjdG9qQlB4SW5tQ0FXVW5BckM2Z0hhM0o0ZTZNbWY3Zw?oc=5",
+          "source": "El Universal",
+          "date": "2026-12-06",
+          "published_at": "2026-12-06T10:48:34Z",
+          "category": "Movilidad",
+          "borough": "Xochimilco",
+          "location": "Xochimilco (mencionada en el titular)",
+          "local_url": "/noticias/?id=d3b65ad7b7419665c64d&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con El Universal, el titular publicado es: «Piden que Línea 6 del Cablebús conecte con Xochimilco». La información publicada por El Universal aborda un asunto que este portal clasifica como Movilidad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
+            "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_108310960",
+            "kind": "representativa",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Estaci%C3%B3n_Cableb%C3%BAs_Santa_Marta_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "category": "Movilidad",
+            "borough": "",
+            "topic": "Estación Cablebús Santa Marta 2",
+            "keywords": [
+              "Cablebús Ciudad de México"
+            ],
+            "author": "Secretaría de Obras de la Ciudad de México / Gobierno de la Ciudad de México",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_Cableb%C3%BAs_Santa_Marta_2.png"
+          }
+        },
+        {
+          "title": "rescate ecosistema lacustre y humedales de Xochimilco patrimonio ambiental CDMX",
+          "description": "De acuerdo con El Momento Nacional, el titular publicado es: «rescate ecosistema lacustre y humedales de Xochimilco patrimonio ambiental CDMX». La información publicada por El Momento Nacional aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaFY4S0c0XzI3NjhjU0t3QXBUSHBicGlMOENUSTVoZ0cxRlNIa1A0bHFBVDFRX29sS01UWlhIclNoSWVZMGxBUkJhTlByd2hhWmoxWnVTdklFUW1DbjVJZDNWdW1NRmlvTTEyZTNpRUl0a2xsSUtfRkJWdXdhVUhGbkZ6V3VpZ1FzYUtpbXhzWTBGdnN3U0dNVGdEdnZqLWpZQkxhM3IxM2k?oc=5",
+          "source": "El Momento Nacional",
+          "date": "2026-12-05",
+          "published_at": "2026-12-06T00:04:31Z",
+          "category": "CDMX",
+          "borough": "Xochimilco",
+          "location": "Xochimilco (mencionada en el titular)",
+          "local_url": "/noticias/?id=f429924a4949fab18682&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con El Momento Nacional, el titular publicado es: «rescate ecosistema lacustre y humedales de Xochimilco patrimonio ambiental CDMX». La información publicada por El Momento Nacional aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_99791802",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Paseo_en_trajinera_-_Xochimilco%2C_Ciudad_de_M%C3%A9xico.jpg/960px-Paseo_en_trajinera_-_Xochimilco%2C_Ciudad_de_M%C3%A9xico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "CDMX",
+            "borough": "",
+            "topic": "Paseo en trajinera - Xochimilco, Ciudad de México",
+            "keywords": [
+              "CDMX"
+            ],
+            "author": "Juan Carlos Fonseca Mata",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Paseo_en_trajinera_-_Xochimilco,_Ciudad_de_M%C3%A9xico.jpg"
+          }
+        },
         {
           "title": "Tren Ligero de CDMX se quedó sin servicio de Tasqueña a Xochimilco por falla de energía",
           "description": "De acuerdo con Antena San Luis, el titular publicado es: «Tren Ligero de CDMX se quedó sin servicio de Tasqueña a Xochimilco por falla de energía». La información publicada por Antena San Luis aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -13951,76 +14161,6 @@
             "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
             "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
             "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          }
-        },
-        {
-          "title": "Recibe 20 años de cárcel por violar a su hija de 13 años en Xochimilco",
-          "description": "De acuerdo con Quadratín México, el titular publicado es: «Recibe 20 años de cárcel por violar a su hija de 13 años en Xochimilco». La información publicada por Quadratín México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONG1fWUE3eFFtVVJYbTNENmhxMGZhZG9sMjFCSDhBWGJBZ1B1bE55ZHpNcExzeUtweHYtcU4wQ1V2N1pfdEpYU0xaeG5Ga0xzOXg4bF9YUjlUOTk2ZXZYa0wtX0wtcVhpOF9neEY0YTl2bm1lcW1HbEpQaHV2czJIRjJKWUUzWkxJVDMxSExiQkhGb3htMVI0OGh3M3dMNzkyZkN5UUx3?oc=5",
-          "source": "Quadratín México",
-          "date": "2026-11-25",
-          "published_at": "2026-11-25T17:29:00Z",
-          "category": "CDMX",
-          "borough": "Xochimilco",
-          "location": "Xochimilco (mencionada en el titular)",
-          "local_url": "/noticias/?id=4b45cae1b8ab421ca901&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con Quadratín México, el titular publicado es: «Recibe 20 años de cárcel por violar a su hija de 13 años en Xochimilco». La información publicada por Quadratín México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "commons_80038563",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Mariachis_-_Xochimilco%2C_Ciudad_de_M%C3%A9xico_II.jpg/960px-Mariachis_-_Xochimilco%2C_Ciudad_de_M%C3%A9xico_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "category": "CDMX",
-            "borough": "",
-            "topic": "Mariachis - Xochimilco, Ciudad de México II",
-            "keywords": [
-              "CDMX"
-            ],
-            "author": "Juan Carlos Fonseca Mata",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Mariachis_-_Xochimilco,_Ciudad_de_M%C3%A9xico_II.jpg"
-          }
-        },
-        {
-          "title": "Hallan a recién nacido de tres horas de vida en predio de Xochimilco en CDMX",
-          "description": "De acuerdo con Quinta Fuerza, el titular publicado es: «Hallan a recién nacido de tres horas de vida en predio de Xochimilco en CDMX». La información publicada por Quinta Fuerza aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaHhLQm1MNllQWlB5MTlCdHMzN3YzQzhhbXBYcG5jaEs3RTZwRTc1TzNNWTkyNnEzQ01MU1BKdl9fcFFNZFpxT2gzRF9ISzVjRTB1dkJlYk9tNElJNFV6ei16eDBBTGVCeVFVdDVMUW84RWIzUllYc0hTa3Frc1dOeklON0lRcEJzTzBjNV9wMlg2c0k?oc=5",
-          "source": "Quinta Fuerza",
-          "date": "2026-11-24",
-          "published_at": "2026-11-25T03:49:38Z",
-          "category": "Seguridad",
-          "borough": "Xochimilco",
-          "location": "Xochimilco (mencionada en el titular)",
-          "local_url": "/noticias/?id=f007b4763ebad13b105b&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con Quinta Fuerza, el titular publicado es: «Hallan a recién nacido de tres horas de vida en predio de Xochimilco en CDMX». La información publicada por Quinta Fuerza aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
-            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "contexto_policia_xochimilco",
-            "kind": "representativa",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Mexican_Police_station.JPG/960px-Mexican_Police_station.JPG",
-            "category": "Seguridad",
-            "borough": "",
-            "topic": "Estación de policía frente al Tren Ligero de Xochimilco (archivo 2015); no documenta denuncias de 2026.",
-            "keywords": [
-              "policía",
-              "seguridad",
-              "Xochimilco",
-              "estación de policía",
-              "Tren Ligero"
-            ],
-            "author": "Celinebj",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "source": "https://commons.wikimedia.org/wiki/File:Mexican_Police_station.JPG"
           }
         }
       ]
