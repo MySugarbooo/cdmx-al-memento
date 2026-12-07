@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 22:43 UTC",
+  "updated": "2026-12-07 02:11 UTC",
   "boroughs": [
     {
       "name": "La Magdalena Contreras",
@@ -3708,7 +3708,7 @@
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1VOUkM4dFl2NlRGb21QUEpVdzNBQ0VzeGlSX2l1R1JkWHpRX1gtTUhxZTAyYlp1WUJha2ZUMWlSbEhicTFtYkNlWnFubWllaF9oMkowMUFYZnRpR1BvWXN6SENaM1RlMm5LUm5MenU3eVdaTVNGU19RNFZZc0d4cUNJOW5ka1Q0U1pxTW12VkkzblVRcVlSODFNdTB3LUp2MF8yQkNGLTVBaWRnV3BYUFM2cGVJdGhKZXlmUTdwMA?oc=5",
           "source": "El Sol de México",
           "date": "2026-12-06",
-          "published_at": "2026-12-06T19:30:00Z",
+          "published_at": "2026-12-06T23:07:30Z",
           "category": "CDMX",
           "borough": "Coyoacán",
           "location": "Coyoacán (mencionada en el titular)",
@@ -3733,7 +3733,42 @@
             "license": "CC BY-SA 4.0",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
             "source": "https://commons.wikimedia.org/wiki/File:1._Coyoac%C3%A1n_Ciudad_de_M%C3%A9xico.jpg"
-          }
+          },
+          "alternate_versions": [
+            {
+              "title": "Giovani Gutiérrez prepara libro sobre su experiencia al frente de Coyoacán",
+              "description": "De acuerdo con El Sol de México, el titular publicado es: «Giovani Gutiérrez prepara libro sobre su experiencia al frente de Coyoacán». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1VOUkM4dFl2NlRGb21QUEpVdzNBQ0VzeGlSX2l1R1JkWHpRX1gtTUhxZTAyYlp1WUJha2ZUMWlSbEhicTFtYkNlWnFubWllaF9oMkowMUFYZnRpR1BvWXN6SENaM1RlMm5LUm5MenU3eVdaTVNGU19RNFZZc0d4cUNJOW5ka1Q0U1pxTW12VkkzblVRcVlSODFNdTB3LUp2MF8yQkNGLTVBaWRnV3BYUFM2cGVJdGhKZXlmUTdwMA?oc=5",
+              "source": "El Sol de México",
+              "date": "2026-12-06",
+              "published_at": "2026-12-06T19:30:00Z",
+              "category": "CDMX",
+              "borough": "Coyoacán",
+              "location": "Coyoacán (mencionada en el titular)",
+              "local_url": "/noticias/?id=3fac3cc22b96b841a83e&mes=2026-12",
+              "brief": {
+                "lead": "De acuerdo con El Sol de México, el titular publicado es: «Giovani Gutiérrez prepara libro sobre su experiencia al frente de Coyoacán». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+                "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+                "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+              },
+              "photo": {
+                "id": "commons_106559901",
+                "kind": "representativa",
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/1._Coyoac%C3%A1n_Ciudad_de_M%C3%A9xico.jpg/960px-1._Coyoac%C3%A1n_Ciudad_de_M%C3%A9xico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "category": "CDMX",
+                "borough": "",
+                "topic": "1. Coyoacán Ciudad de México",
+                "keywords": [
+                  "CDMX"
+                ],
+                "author": "Machristen",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:1._Coyoac%C3%A1n_Ciudad_de_M%C3%A9xico.jpg"
+              }
+            }
+          ]
         },
         {
           "title": "Operativo navideño Frontera Segura refuerza vigilancia entre Benito Juárez y Coyoacán",
@@ -6472,8 +6507,41 @@
     },
     {
       "name": "Gustavo A. Madero",
-      "count": 87,
+      "count": 88,
       "articles": [
+        {
+          "title": "Policías Auxilian a Niño de Tres Años Extraviado en la Alcaldía Gustavo A. Madero, CDMX",
+          "description": "De acuerdo con N+, el titular publicado es: «Policías Auxilian a Niño de Tres Años Extraviado en la Alcaldía Gustavo A. Madero, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRzNmYVp6eXhodVZTdC1hcDZEVUZmNGs2QmtMRkdCR1Noc05SY0NYOUhRbnIxN3V5RkZ5WHdaRHZTRlpEQ19IQWJ2VlZQRll3eTdYZ05ueG9Zcy05NkxWX3d0VUNYZ05GUmN2QUNlVXVmd3NoZzV1bU1CNjd6VEVIeVMzQkhwa00zZEZvdzkzX0NUclVjVTdPdnczUzk4R2Jxa1ZkT2w4Tjl0QUR3MTJtajlyak1XVWdTU282SEMxRnFxUS1ZTUNhRUVqTVlnMXBwYTQtQmZZdnB2M2c?oc=5",
+          "source": "N+",
+          "date": "2026-12-06",
+          "published_at": "2026-12-06T22:36:35Z",
+          "category": "Seguridad",
+          "borough": "Gustavo A. Madero",
+          "location": "Gustavo A. Madero (mencionada en el titular)",
+          "local_url": "/noticias/?id=8bee8b771ed77da48f4b&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con N+, el titular publicado es: «Policías Auxilian a Niño de Tres Años Extraviado en la Alcaldía Gustavo A. Madero, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "archivo_seguridad_009",
+            "kind": "representativa",
+            "url": "/assets/fotos/archivo_seguridad_009.jpg",
+            "category": "Seguridad",
+            "borough": "",
+            "topic": "Entrega Claudia Sheinbaum 113 nuevas patrullas en Gustavo A Madero 02",
+            "keywords": [
+              "Seguridad"
+            ],
+            "author": "Gobierno de la Ciudad de México",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Entrega_Claudia_Sheinbaum_113_nuevas_patrullas_en_Gustavo_A_Madero_02.jpg"
+          }
+        },
         {
           "title": "Arrollan a Motociclista por Semáforos Descompuestos en la Alcaldía Gustavo A. Madero, CDMX",
           "description": "De acuerdo con N+, el titular publicado es: «Arrollan a Motociclista por Semáforos Descompuestos en la Alcaldía Gustavo A. Madero, CDMX». De acuerdo con N+, se informa de un hecho vial relacionado con una motocicleta en Gustavo A. Madero. El encabezado no permite determinar por sí solo si hubo personas lesionadas o fallecidas. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
@@ -7319,31 +7387,76 @@
             "source": "https://commons.wikimedia.org/wiki/File:Instalaciones_del_Centro,_vistas_desde_afuera..jpg"
           },
           "source_url": "https://www.infobae.com/mexico/2026/11/17/concierto-tributo-a-depeche-mode-en-la-cdmx-horario-fecha-y-sede-del-evento-gratuito/"
-        },
-        {
-          "title": "Clima en Gustavo A. Madero: domingo 15 de noviembre con ambiente templado y nubes",
-          "description": "De acuerdo con El Heraldo de México, el titular publicado es: «Clima en Gustavo A. Madero: domingo 15 de noviembre con ambiente templado y nubes». El pronóstico recogido por El Heraldo de México se refiere a condiciones meteorológicas en Gustavo A. Madero. Se trata de una previsión, no de una constatación de lluvia en cada calle. Las condiciones pueden variar según la hora y la colonia.",
-          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOSVpBaEwzMFowME5WSmlfWVkzTmM2aDR5MkxRUVlzYjVxUlR3eGZzSjMzb0FIQ2M4TXJXYnJSaUFONm5XdWF1SUtjVW9Da2N4ZkhpUy10TXZCd3AzbC1CbTk0ZFVqZi1sU1pCWFk0c3N0OXpRaUpHMFQ4ZlpvS1Y0Mkp0ZlI1VGdIcnFIYy1saE1menJ4RENOZFJ1QzlvN3ZkQWt3b0FUSHM4SFpIT2JHOG9oTzIxY0FPamctMEthR0wzY3AyRHNPdVZ0ZXF6Y09xMmZHSVJhT1QzamJLZmJZY0R5RDAzdzhUdzFEZWVVQVN3d1BUa3Zva1BrVVZRU2QxRXpIem54bjkxSmh0elpTc3ZieERMeHNPMFE?oc=5",
-          "source": "El Heraldo de México",
-          "date": "2026-11-14",
-          "published_at": "2026-11-15T05:00:22Z",
-          "category": "CDMX",
-          "borough": "Gustavo A. Madero",
-          "location": "Gustavo A. Madero (mencionada en el titular)",
-          "local_url": "/noticias/?id=f1458a9b4e54670ebc2b&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con El Heraldo de México, el titular publicado es: «Clima en Gustavo A. Madero: domingo 15 de noviembre con ambiente templado y nubes». El pronóstico recogido por El Heraldo de México se refiere a condiciones meteorológicas en Gustavo A. Madero. Se trata de una previsión, no de una constatación de lluvia en cada calle. Las condiciones pueden variar según la hora y la colonia.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          }
         }
       ]
     },
     {
       "name": "Iztacalco",
-      "count": 190,
+      "count": 192,
       "articles": [
+        {
+          "title": "Lourdes Paz enciende la Navidad en Iztacalco",
+          "description": "De acuerdo con Diario Basta!, el titular publicado es: «Lourdes Paz enciende la Navidad en Iztacalco». La información publicada por Diario Basta! aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWXF5SWxYczRZaUtLMTNNM1pFWTJGM0swbGx2UXk2LUFuOUxsMnZhUThPQ3doMXlLRmcxaXJMUDZNQnYyTHozRDZraE1ycjhUcmZMbG50eXA0dkhmZGVYU25RTzJSSk45bUVMelpDSzVITlktS1BpekhVWVNxVnRXWk1YS1o?oc=5",
+          "source": "Diario Basta!",
+          "date": "2026-12-06",
+          "published_at": "2026-12-07T00:01:29Z",
+          "category": "CDMX",
+          "borough": "Iztacalco",
+          "location": "Iztacalco (mencionada en el titular)",
+          "local_url": "/noticias/?id=9c6338ccf20a91c4b4b6&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con Diario Basta!, el titular publicado es: «Lourdes Paz enciende la Navidad en Iztacalco». La información publicada por Diario Basta! aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "alcaldia_iztacalco",
+            "kind": "representativa",
+            "url": "/assets/alcaldias/iztacalco.jpg",
+            "category": "CDMX",
+            "borough": "Iztacalco",
+            "topic": "Iglesia de San Matías en el antiguo pueblo de Iztacalco",
+            "author": "AlejandroLinaresGarcia",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:SanMatiasChurchIztacalco02.jpg"
+          }
+        },
+        {
+          "title": "Encienden Árbol Navideño ante más de 4 mil familias en Iztacalco",
+          "description": "De acuerdo con El Sol de México, el titular publicado es: «Encienden Árbol Navideño ante más de 4 mil familias en Iztacalco». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR3lOX3BLNFlDaWNHNFZLRjJ0SmlLNWJsejZma3Jjdm5BN295b0VKSnRQd2UzMF85Ti1FVGRJUlJWdE9wVG5BZWlFVDZ1QW01VnJhN0tDeHlENU10YmgtRU4tNGlETDdjUmJ6Ym0tUHdLUnMySTlIaXBEV2l0UUY3bUhMR1RfX0s3cnhTRFFHNm85QjJLYkpqYWQ4SDhOLVJ6WGxPTi1oMnpKbkFBZnkwbVFB?oc=5",
+          "source": "El Sol de México",
+          "date": "2026-12-06",
+          "published_at": "2026-12-06T23:51:48Z",
+          "category": "CDMX",
+          "borough": "Iztacalco",
+          "location": "Iztacalco (mencionada en el titular)",
+          "local_url": "/noticias/?id=68e5460eee4deee91094&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con El Sol de México, el titular publicado es: «Encienden Árbol Navideño ante más de 4 mil familias en Iztacalco». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_180477540",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Afluencia_Iztacalco_L%C3%ADnea_8_%282024%29.png/960px-Afluencia_Iztacalco_L%C3%ADnea_8_%282024%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "Alcaldías",
+            "borough": "",
+            "topic": "Afluencia Iztacalco Línea 8 (2024)",
+            "keywords": [
+              "Iztacalco Ciudad de México"
+            ],
+            "author": "Sistema Transporte Colectivo / Gobierno de la Ciudad de México",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Afluencia_Iztacalco_L%C3%ADnea_8_(2024).png"
+          }
+        },
         {
           "title": "Detienen a cuatro hombres con armas y presunta cocaína tras balacera en Iztacalco - La Prensa",
           "description": "De acuerdo con El Sol de México, el titular publicado es: «Detienen a cuatro hombres con armas y presunta cocaína tras balacera en Iztacalco - La Prensa». Una nota de El Sol de México comunica un caso relacionado con una detención o una presunta conducta delictiva en Iztacalco. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
@@ -8099,73 +8212,94 @@
             "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
             "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
           }
-        },
-        {
-          "title": "¡Cada vez más cerca de regalar sonrisas a Iztacalco! Chucho el Pelón prepara Jornada Dental Gratuita para 10 mil personas",
-          "description": "De acuerdo con Unomásuno, el titular publicado es: «¡Cada vez más cerca de regalar sonrisas a Iztacalco! Chucho el Pelón prepara Jornada Dental Gratuita para 10 mil personas». La información publicada por Unomásuno aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNS1lb01Qa1NiQUk5NHhEZlFCNUt6N0c5eU1VWHF2OFVObVpJTXV0TTQ0Tm5tR2RzODNncFRjQXZJOGhTMTBrRUJpMHQ2N2gtUjlzaDBQUWVFVUhXeGlQVzhIal9nX3h0VlhtZnJjNU5Rbk8ybkJNU0E4VlJWVWNKbFBPNFEzLXI4Y2ZPQzd2d3Zyd1dWaUJqRENXU3JjekwtQjRrYTNaekZHQXFSbTN5U3ljZnZaVWlCdU9TZnlLMWF1elRla2lYcG9xdy05b2ZocnlhQy0zTDNBVnJVR2prMmJxY0E?oc=5",
-          "source": "Unomásuno",
-          "date": "2026-11-23",
-          "published_at": "2026-11-23T23:57:32Z",
-          "category": "CDMX",
-          "borough": "Iztacalco",
-          "location": "Iztacalco (mencionada en el titular)",
-          "local_url": "/noticias/?id=7da59119e0190f1540b0&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con Unomásuno, el titular publicado es: «¡Cada vez más cerca de regalar sonrisas a Iztacalco! Chucho el Pelón prepara Jornada Dental Gratuita para 10 mil personas». La información publicada por Unomásuno aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "alcaldia_iztacalco",
-            "kind": "representativa",
-            "url": "/assets/alcaldias/iztacalco.jpg",
-            "category": "CDMX",
-            "borough": "Iztacalco",
-            "topic": "Iglesia de San Matías en el antiguo pueblo de Iztacalco",
-            "author": "AlejandroLinaresGarcia",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-            "source": "https://commons.wikimedia.org/wiki/File:SanMatiasChurchIztacalco02.jpg"
-          }
-        },
-        {
-          "title": "Iztacalco pide aumento de 20% a su presupuesto para 2027",
-          "description": "De acuerdo con El Sol de México, el titular publicado es: «Iztacalco pide aumento de 20% a su presupuesto para 2027». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYk9meE9HR05KMktvZ2JyNmNXVVhrM3dneWYyQU9CdURaay1KR3NzOV9Pc0NhUTlvdzJQS0NhdF9waGlwcy1XVnZYWkw0YldGeWF1d0JseHBkbWo5bjNibGF0amF1ektFemlOa2x5dzF3MVRHNnJDcC1tbHVDZS15QnVxeDltd3BNYjJBR1QzWk9HVTltclhZdXI4cmM1dnNHMGVkM0p3?oc=5",
-          "source": "El Sol de México",
-          "date": "2026-11-23",
-          "published_at": "2026-11-23T21:24:30Z",
-          "category": "CDMX",
-          "borough": "Iztacalco",
-          "location": "Iztacalco (mencionada en el titular)",
-          "local_url": "/noticias/?id=3efb539d037372844901&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con El Sol de México, el titular publicado es: «Iztacalco pide aumento de 20% a su presupuesto para 2027». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "alcaldia_iztacalco",
-            "kind": "representativa",
-            "url": "/assets/alcaldias/iztacalco.jpg",
-            "category": "CDMX",
-            "borough": "Iztacalco",
-            "topic": "Iglesia de San Matías en el antiguo pueblo de Iztacalco",
-            "author": "AlejandroLinaresGarcia",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-            "source": "https://commons.wikimedia.org/wiki/File:SanMatiasChurchIztacalco02.jpg"
-          }
         }
       ]
     },
     {
       "name": "Iztapalapa",
-      "count": 344,
+      "count": 347,
       "articles": [
+        {
+          "title": "Anuncian quien interpretará a Jesús en la Pasión de Cristo en Iztapalapa 2027",
+          "description": "De acuerdo con UnoTV, el titular publicado es: «Anuncian quien interpretará a Jesús en la Pasión de Cristo en Iztapalapa 2027». La información publicada por UnoTV aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWWNqWjZjQkdYWGk2ZWNpZUNSajYwRVFrMkZpMlg0TkJRNkxrODVnZkt2VjJBdTVZa1c2aHRod3RpVmozeUJMd1VPNVRfSnNFWUtMLW51UURTQjNneGQyX2diZ1hlR0lMS0I4RWVaVldGMUZ3eEFLZzN1LWNUZTAwa25EWlUyZThud0RPTzV0WGFIb2c5bHc4c0RBdWQ5NEhlZU1BUkVNTlhPbGtVY0FoWEpwTXNGTWVWWDFPNkxjN2tGVVU?oc=5",
+          "source": "UnoTV",
+          "date": "2026-12-06",
+          "published_at": "2026-12-07T01:17:42Z",
+          "category": "CDMX",
+          "borough": "Iztapalapa",
+          "location": "Iztapalapa (mencionada en el titular)",
+          "local_url": "/noticias/?id=0b807856c03a91dfdc26&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con UnoTV, el titular publicado es: «Anuncian quien interpretará a Jesús en la Pasión de Cristo en Iztapalapa 2027». La información publicada por UnoTV aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "alcaldia_iztapalapa",
+            "kind": "representativa",
+            "url": "/assets/alcaldias/iztapalapa.jpg",
+            "category": "CDMX",
+            "borough": "Iztapalapa",
+            "topic": "Vista de Iztapalapa desde el Cerro de la Estrella",
+            "author": "Secretaría de Cultura Ciudad de México from México",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:MX_MM_MUSEO_CERRO_DE_LA_ESTRELLA_%2849522225751%29.jpg"
+          }
+        },
+        {
+          "title": "Vinculan a proceso a “El Linguini”, presunto integrante de \"La Glendisa\" en Iztapalapa",
+          "description": "De acuerdo con El Universal, el titular publicado es: «Vinculan a proceso a “El Linguini”, presunto integrante de \"La Glendisa\" en Iztapalapa». La información publicada por El Universal aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZkRWazI3TTdoYnpqUnJSSW9EV2d5Y19LZXd1SkdhdmxjODJ0RDFmRzJLQTdsSjJkZU5fZzVWTHQ5WXZ5dUtWQ0REdGktWDYzcTN3VExiTXNFLVU4WVlXN2ZNWUN1aVdvaURNa2hrMDh1V0N4QkIwTFFHektDVFN0aHFuZ3l0Rk5PTFI5QWNxNXBRRFhtMkx1Umc2MUpmQUV6OG80RzhuRHdiZjRzOXNmZlJuNUwwemtNN3dCLVhMeS0yalBncTQ4MWFEUlFfZXRoVVlpcVdudlB2eER0a013a0FQYnB1UUhOeGV0dkNn?oc=5",
+          "source": "El Universal",
+          "date": "2026-12-06",
+          "published_at": "2026-12-07T00:20:01Z",
+          "category": "CDMX",
+          "borough": "Iztapalapa",
+          "location": "Iztapalapa (mencionada en el titular)",
+          "local_url": "/noticias/?id=6100a73b42aa54206ae6&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con El Universal, el titular publicado es: «Vinculan a proceso a “El Linguini”, presunto integrante de \"La Glendisa\" en Iztapalapa». La información publicada por El Universal aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          }
+        },
+        {
+          "title": "Aleida Alavez plantea convertir a Iztapalapa en el nuevo polo de desarrollo del oriente",
+          "description": "De acuerdo con Capital CDMX, el titular publicado es: «Aleida Alavez plantea convertir a Iztapalapa en el nuevo polo de desarrollo del oriente». La información publicada por Capital CDMX aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZHNEYk5aTmJQcFFlYTVoNmV1d3hSWHRpTXFtQlI0a29QSm8zNWw4dWRRZFlpZW1jLXlJcFA5Q1Z2U3Jsb1QwMjFzRzJvdWVSZW5lWkMyOWpGc09IcERSQjBETFlqVG84SkpJLU04R3BJdVphaXhLbkszcU9FM2RNcmk0RHNMTEJwczdNV3JsOTBYWHQ5V2dvd0lrbi12X19Eb3o2Nnh5Uy1ERTB5Qk9wUGcxdw?oc=5",
+          "source": "Capital CDMX",
+          "date": "2026-12-06",
+          "published_at": "2026-12-07T00:15:58Z",
+          "category": "CDMX",
+          "borough": "Iztapalapa",
+          "location": "Iztapalapa (mencionada en el titular)",
+          "local_url": "/noticias/?id=486eb90ae5d3149a31ab&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con Capital CDMX, el titular publicado es: «Aleida Alavez plantea convertir a Iztapalapa en el nuevo polo de desarrollo del oriente». La información publicada por Capital CDMX aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_20284563",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Metro_Iztapalapa_02.jpg/960px-Metro_Iztapalapa_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "Alcaldías",
+            "borough": "",
+            "topic": "Metro Iztapalapa 02",
+            "keywords": [
+              "Iztapalapa Ciudad de México"
+            ],
+            "author": "GAED",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Metro_Iztapalapa_02.jpg"
+          }
+        },
         {
           "title": "Brugada promete universidad, nuevas vialidades y escrituración de predios en Iztapalapa",
           "description": "De acuerdo con 24-horas, el titular publicado es: «Brugada promete universidad, nuevas vialidades y escrituración de predios en Iztapalapa». La información publicada por 24-horas aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -8184,17 +8318,57 @@
             "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
           },
           "photo": {
-            "id": "alcaldia_iztapalapa",
+            "id": "contexto_autodromo_hermanos_rodriguez",
             "kind": "representativa",
-            "url": "/assets/alcaldias/iztapalapa.jpg",
-            "category": "CDMX",
-            "borough": "Iztapalapa",
-            "topic": "Vista de Iztapalapa desde el Cerro de la Estrella",
-            "author": "Secretaría de Cultura Ciudad de México from México",
-            "license": "CC BY 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-            "source": "https://commons.wikimedia.org/wiki/File:MX_MM_MUSEO_CERRO_DE_LA_ESTRELLA_%2849522225751%29.jpg"
-          }
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Vista_a%C3%A9rea_del_Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez_03.jpg/1280px-Vista_a%C3%A9rea_del_Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez_03.jpg",
+            "category": "Movilidad",
+            "borough": "",
+            "topic": "Vista aérea del Autódromo Hermanos Rodríguez, Ciudad de México (fotografía de 2025)",
+            "keywords": [
+              "autódromo",
+              "Hermanos Rodríguez",
+              "gran premio",
+              "formula 1",
+              "F1",
+              "automovilismo"
+            ],
+            "author": "ProtoplasmaKid",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_del_Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez_03.jpg"
+          },
+          "alternate_versions": [
+            {
+              "title": "Brugada promete universidad, nuevas vialidades y escrituración de predios en Iztapalapa",
+              "description": "De acuerdo con 24-horas, el titular publicado es: «Brugada promete universidad, nuevas vialidades y escrituración de predios en Iztapalapa». La información publicada por 24-horas aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMkF1blVSSmlNcnltRml1QmEzeFFBU2tsOTl3Xy13dXBaWEltYWliQTNHT0g3SURaMnk1MzE2LTNuNkhickVlZ1RiT0o1TjdwU0tjbW93Ni1fSE9OWW5mcTI5NGM1MUtqWVBjb2FFV3FUZ3RfdVQ1clo1MW5paEREd2tEVzlnMzlpWXR0aEswVV9FTXZBUUJ4TzBzeUZCQXJHLVIwUWxBaHNianpEMkhMaU9n?oc=5",
+              "source": "24-horas",
+              "date": "2026-12-06",
+              "published_at": "2026-12-06T20:25:29Z",
+              "category": "CDMX",
+              "borough": "Iztapalapa",
+              "location": "Iztapalapa (mencionada en el titular)",
+              "local_url": "/noticias/?id=c3a75a38f4fba29df3e7&mes=2026-12",
+              "brief": {
+                "lead": "De acuerdo con 24-horas, el titular publicado es: «Brugada promete universidad, nuevas vialidades y escrituración de predios en Iztapalapa». La información publicada por 24-horas aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+                "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+                "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+              },
+              "photo": {
+                "id": "alcaldia_iztapalapa",
+                "kind": "representativa",
+                "url": "/assets/alcaldias/iztapalapa.jpg",
+                "category": "CDMX",
+                "borough": "Iztapalapa",
+                "topic": "Vista de Iztapalapa desde el Cerro de la Estrella",
+                "author": "Secretaría de Cultura Ciudad de México from México",
+                "license": "CC BY 2.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:MX_MM_MUSEO_CERRO_DE_LA_ESTRELLA_%2849522225751%29.jpg"
+              }
+            }
+          ]
         },
         {
           "title": "Destaca Clara Brugada inversión de más de 2 mil mdp en agua y drenaje para Iztapalapa; anuncia regularización de predios",
@@ -8214,24 +8388,19 @@
             "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
           },
           "photo": {
-            "id": "contexto_central_abasto_iztapalapa",
+            "id": "commons_43614939",
             "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Central_de_Abasto_de_la_Ciudad_de_M%C3%A9xico_-_6.JPG/960px-Central_de_Abasto_de_la_Ciudad_de_M%C3%A9xico_-_6.JPG",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Salida_del_drenaje_hacia_el_canal_del_Humedal.JPG/960px-Salida_del_drenaje_hacia_el_canal_del_Humedal.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
             "category": "Servicios",
             "borough": "",
-            "topic": "Especias en la Central de Abasto de Iztapalapa (archivo 2015); representa el lugar, no las cifras de 2024.",
+            "topic": "Salida del drenaje hacia el canal del Humedal",
             "keywords": [
-              "Central de Abasto",
-              "Iztapalapa",
-              "mercado",
-              "alimentos",
-              "especias",
-              "comercio"
+              "Drenaje Ciudad de México"
             ],
-            "author": "ProtoplasmaKid",
+            "author": "Topster37",
             "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "source": "https://commons.wikimedia.org/wiki/File:Central_de_Abasto_de_la_Ciudad_de_M%C3%A9xico_-_6.JPG"
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Salida_del_drenaje_hacia_el_canal_del_Humedal.JPG"
           },
           "alternate_versions": [
             {
@@ -8241,6 +8410,44 @@
               "source": "El Sol de México",
               "date": "2026-12-06",
               "published_at": "2026-12-06T20:03:45Z",
+              "category": "CDMX",
+              "borough": "Iztapalapa",
+              "location": "Iztapalapa (mencionada en el titular)",
+              "local_url": "/noticias/?id=d0fdb8adcb9e0d7d74fd&mes=2026-12",
+              "brief": {
+                "lead": "De acuerdo con El Sol de México, el titular publicado es: «Destaca Clara Brugada inversión de más de 2 mil mdp en agua y drenaje para Iztapalapa; anuncia regularización de predios». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+                "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+                "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+              },
+              "photo": {
+                "id": "contexto_central_abasto_iztapalapa",
+                "kind": "representativa",
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Central_de_Abasto_de_la_Ciudad_de_M%C3%A9xico_-_6.JPG/960px-Central_de_Abasto_de_la_Ciudad_de_M%C3%A9xico_-_6.JPG",
+                "category": "Servicios",
+                "borough": "",
+                "topic": "Especias en la Central de Abasto de Iztapalapa (archivo 2015); representa el lugar, no las cifras de 2024.",
+                "keywords": [
+                  "Central de Abasto",
+                  "Iztapalapa",
+                  "mercado",
+                  "alimentos",
+                  "especias",
+                  "comercio"
+                ],
+                "author": "ProtoplasmaKid",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:Central_de_Abasto_de_la_Ciudad_de_M%C3%A9xico_-_6.JPG"
+              }
+            },
+            {
+              "title": "Destaca Clara Brugada inversión de más de 2 mil mdp en agua y drenaje para Iztapalapa; anuncia regularización de predios",
+              "description": "De acuerdo con El Sol de México, el titular publicado es: «Destaca Clara Brugada inversión de más de 2 mil mdp en agua y drenaje para Iztapalapa; anuncia regularización de predios». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+              "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNaDE3bVQzSjF3MTQtTnFZMHdoZzRJWWxKZXZSbDdGZE50RTlZYk51dDVTUHo0eTdLV3NQQks3MXJ3SGR4R1lTaWN0bk1HdWJ0Z3BwdzJfMWkwVy1jSDNtaFlWVHY0Z2NKbTRtbTZ0YXljNWtKblpjTFJxa3Z0S1YxWUJLbVlLTk5UcElydjFCd2xia3U1RHBsS1NuNE5GN1I5aVpDSGM2OS1zVzZ0R1A1RzdiSGRucEpEXzY2c3N0N2tCSW9YeGh3VUkwajdQNk5kUjdoUXNyUWc4cTZPek1hU2p0R2ZHQ3h6U2stbHZVQV83QXJWZG5JRWRJdw?oc=5",
+              "source": "El Sol de México",
+              "date": "2026-12-06",
+              "published_at": "2026-12-06T20:07:14Z",
               "category": "CDMX",
               "borough": "Iztapalapa",
               "location": "Iztapalapa (mencionada en el titular)",
@@ -8312,36 +8519,78 @@
         },
         {
           "title": "En Iztapalapa nacieron las Utopías que conquistan toda la CDMX: Brugada",
-          "description": "De acuerdo con Quadratín México, el titular publicado es: «En Iztapalapa nacieron las Utopías que conquistan toda la CDMX: Brugada». La información publicada por Quadratín México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "description": "De acuerdo con Quadratín México, el titular publicado es: «En Iztapalapa nacieron las Utopías que conquistan toda la CDMX: Brugada». La información publicada por Quadratín México aborda un asunto que este portal clasifica como Gobierno. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdHpINnNJMDVHTHIzWUpwMDBCREZKWGVBYnBmOTlFZmVIWG1PaHNTTF84Sm1TZkgyQk5BWUxNM2l2WWt2ZVJSZmhQSDFtbjRiNEdtM0cwLU9LUi1GalVVWUo4elhtNkpJc2VYRDhnb20zZHFHYk9ycXNzT1ZPRTBOby1OYmlfeVBEWHp4ZFVXN3RlWkxnc1pFb05KRzlRZkViTlUtLXh3?oc=5",
           "source": "Quadratín México",
           "date": "2026-12-06",
           "published_at": "2026-12-06T18:14:00Z",
-          "category": "CDMX",
+          "category": "Gobierno",
           "borough": "Iztapalapa",
           "location": "Iztapalapa (mencionada en el titular)",
           "local_url": "/noticias/?id=f908fccf25b31bcc53ee&mes=2026-12",
           "brief": {
-            "lead": "De acuerdo con Quadratín México, el titular publicado es: «En Iztapalapa nacieron las Utopías que conquistan toda la CDMX: Brugada». La información publicada por Quadratín México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "lead": "De acuerdo con Quadratín México, el titular publicado es: «En Iztapalapa nacieron las Utopías que conquistan toda la CDMX: Brugada». La información publicada por Quadratín México aborda un asunto que este portal clasifica como Gobierno. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Las decisiones administrativas pueden influir en servicios, trámites y derechos; conviene conocer sus condiciones y a quiénes afectan.",
+            "pending": "Es indispensable consultar los acuerdos, comunicados o documentos oficiales antes de dar una medida por vigente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
             "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
           },
           "photo": {
-            "id": "commons_20284563",
+            "id": "contexto_utopia_meyehualco_program",
             "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Metro_Iztapalapa_02.jpg/960px-Metro_Iztapalapa_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "category": "Alcaldías",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Utop%C3%ADa_Meyehualco.jpg/960px-Utop%C3%ADa_Meyehualco.jpg",
+            "category": "Gobierno",
             "borough": "",
-            "topic": "Metro Iztapalapa 02",
+            "topic": "Alberca de Utopía Meyehualco, Iztapalapa (archivo 2023; imagen de contexto, no documenta incorporaciones de 2026)",
             "keywords": [
-              "Iztapalapa Ciudad de México"
+              "Utopía Meyehualco",
+              "Utopías",
+              "Iztapalapa",
+              "alberca olímpica",
+              "deporte",
+              "salud",
+              "cuidados",
+              "Ciudad de México"
             ],
-            "author": "GAED",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Metro_Iztapalapa_02.jpg"
-          }
+            "author": "Wotancito",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Utop%C3%ADa_Meyehualco.jpg"
+          },
+          "alternate_versions": [
+            {
+              "title": "En Iztapalapa nacieron las Utopías que conquistan toda la CDMX: Brugada",
+              "description": "De acuerdo con Quadratín México, el titular publicado es: «En Iztapalapa nacieron las Utopías que conquistan toda la CDMX: Brugada». La información publicada por Quadratín México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdHpINnNJMDVHTHIzWUpwMDBCREZKWGVBYnBmOTlFZmVIWG1PaHNTTF84Sm1TZkgyQk5BWUxNM2l2WWt2ZVJSZmhQSDFtbjRiNEdtM0cwLU9LUi1GalVVWUo4elhtNkpJc2VYRDhnb20zZHFHYk9ycXNzT1ZPRTBOby1OYmlfeVBEWHp4ZFVXN3RlWkxnc1pFb05KRzlRZkViTlUtLXh3?oc=5",
+              "source": "Quadratín México",
+              "date": "2026-12-06",
+              "published_at": "2026-12-06T18:14:00Z",
+              "category": "CDMX",
+              "borough": "Iztapalapa",
+              "location": "Iztapalapa (mencionada en el titular)",
+              "local_url": "/noticias/?id=f908fccf25b31bcc53ee&mes=2026-12",
+              "brief": {
+                "lead": "De acuerdo con Quadratín México, el titular publicado es: «En Iztapalapa nacieron las Utopías que conquistan toda la CDMX: Brugada». La información publicada por Quadratín México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+                "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+                "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+              },
+              "photo": {
+                "id": "commons_20284563",
+                "kind": "representativa",
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Metro_Iztapalapa_02.jpg/960px-Metro_Iztapalapa_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "category": "Alcaldías",
+                "borough": "",
+                "topic": "Metro Iztapalapa 02",
+                "keywords": [
+                  "Iztapalapa Ciudad de México"
+                ],
+                "author": "GAED",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Metro_Iztapalapa_02.jpg"
+              }
+            }
+          ]
         },
         {
           "title": "Detienen a hombre y adolescente de 13 años por robo a joyería en Iztapalapa; SSC recupera relojes y celulares",
@@ -9054,113 +9303,6 @@
             "license": "CC BY 3.0",
             "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
             "source": "https://commons.wikimedia.org/wiki/File:Catedral_Ii_%28172219027%29.jpeg"
-          }
-        },
-        {
-          "title": "Fiscalía CDMX localiza con vida a Sara e Isaac, adolescentes desaparecidos en Iztapalapa",
-          "description": "De acuerdo con UnoTV, el titular publicado es: «Fiscalía CDMX localiza con vida a Sara e Isaac, adolescentes desaparecidos en Iztapalapa». La información publicada por UnoTV aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVkd3M1NHMEZWLVhkMXR0Z3VwWHZYSEJVY0ltNFBGcWU0cjAybmxiSWlGNWdrQVZMU2VPMG9lRzU4clZHcVhyekoxTlZrZGdQQXdqYUNyM01SOU1xZmdER1lFTDhqYkpJa21zanF1WnZCX0lEVEZRbUQxQkhCY0l2MmdreVBGU3BtRDJUb0QxX3hGRHhfTVI1Sl9rWEFnZGlaOWx3cmNsRXludmg4YjBoeG1qLWFZR1BWTm4xZV9KMFY0TzZ0ZHRFSnNmbmxVSkJW?oc=5",
-          "source": "UnoTV",
-          "date": "2026-12-03",
-          "published_at": "2026-12-03T21:11:35Z",
-          "category": "CDMX",
-          "borough": "Iztapalapa",
-          "location": "Iztapalapa (mencionada en el titular)",
-          "local_url": "/noticias/?id=c93962ae3f43119b2fd5&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con UnoTV, el titular publicado es: «Fiscalía CDMX localiza con vida a Sara e Isaac, adolescentes desaparecidos en Iztapalapa». La información publicada por UnoTV aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "contexto_patrullas_iztapalapa_denuncias",
-            "kind": "representativa",
-            "url": "/assets/fotos/archivo_seguridad_011.jpg",
-            "category": "Seguridad",
-            "borough": "",
-            "topic": "Patrullas en Iztapalapa, foto de archivo; representa seguridad pública, no documenta el secuestro reportado en Tlalpan.",
-            "keywords": [
-              "Iztapalapa",
-              "patrullas",
-              "seguridad",
-              "denuncias"
-            ],
-            "author": "Gobierno de la Ciudad de México",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_entrega_patrullas_Iztapalapa_02.jpg"
-          }
-        },
-        {
-          "title": "Hallan a Sara e Isaac, jóvenes desaparecidos en Iztapalapa; fueron encontrados en Acapulco, Guerrero",
-          "description": "De acuerdo con El Financiero, el titular publicado es: «Hallan a Sara e Isaac, jóvenes desaparecidos en Iztapalapa; fueron encontrados en Acapulco, Guerrero». La información publicada por El Financiero aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQM1VjNjRCTGU3R2xuN2hZYTBETVFTWXFDbFZ5TnJrRW9XQlhxRnl5Zm9rbHF1NVVSc1g5YWQ5amJtX2pfaU5qV3F0UXY5SlhsZ3p1S3lBekxTR01vdllDYk5UbmxFTzVxamtscTZORE9YRHViUkRPNHIzV1lCX21oemZkYktJSG9YNDB1RTdmWWJsZHhsUjIySWZVdTgyN25WLVZPbHhObTZjYjdpZHZrUVFmeW12TnZVdXU1MzBaOUJGNjg4MEJEUkxicnlhOE4yVDZrRi1RT0tiNUx1b0Z3?oc=5",
-          "source": "El Financiero",
-          "date": "2026-12-03",
-          "published_at": "2026-12-03T20:59:35Z",
-          "category": "CDMX",
-          "borough": "Iztapalapa",
-          "location": "Iztapalapa (mencionada en el titular)",
-          "local_url": "/noticias/?id=bde4c6b56ca108437ee1&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con El Financiero, el titular publicado es: «Hallan a Sara e Isaac, jóvenes desaparecidos en Iztapalapa; fueron encontrados en Acapulco, Guerrero». La información publicada por El Financiero aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "commons_46665796",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Vista_de_la_Casa_de_los_Azulejos_con_la_Torre_Latinoamericana_de_fondo%2C_Ciudad_de_M%C3%A9xico.JPG/960px-Vista_de_la_Casa_de_los_Azulejos_con_la_Torre_Latinoamericana_de_fondo%2C_Ciudad_de_M%C3%A9xico.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "category": "CDMX",
-            "borough": "",
-            "topic": "Vista de la Casa de los Azulejos con la Torre Latinoamericana de fondo, Ciudad de México",
-            "keywords": [
-              "Torre Latinoamericana Ciudad de México"
-            ],
-            "author": "Luisalvaz",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Vista_de_la_Casa_de_los_Azulejos_con_la_Torre_Latinoamericana_de_fondo,_Ciudad_de_M%C3%A9xico.JPG"
-          }
-        },
-        {
-          "title": "Así Fue Asalto a Transporte Público en Iztapalapa: Disparan y Dejan Herida a Adolescente",
-          "description": "De acuerdo con N+, el titular publicado es: «Así Fue Asalto a Transporte Público en Iztapalapa: Disparan y Dejan Herida a Adolescente». Una nota de N+ comunica un caso relacionado con una detención o una presunta conducta delictiva en Iztapalapa. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcW9jYVh3MFBYaU9FRkRTbllCYktWMmZBSmJJajJLX2NvblpxZGVHMWtoVWwtcHR4QVU5bGlRRENOZlJWU25JVHBsTi1JcWJBX3BkWmtqYmF4QUstc0ZYakpqTEFGb2FacV95RzF4TWNxM183a05sQWwydjI2bmNPcEQtTWxZZWdqdWZQa3c5SENWRktic1VwV2pIVExwTjR2V1gtNXlhVlJhdy1DNDJoTHpQUkFWZnN3SG02LThBSGZZa0Y2SDZCeVB0eVhQZTZCTTRsaG5B?oc=5",
-          "source": "N+",
-          "date": "2026-12-02",
-          "published_at": "2026-12-03T03:56:37Z",
-          "category": "Seguridad",
-          "borough": "Iztapalapa",
-          "location": "Iztapalapa (mencionada en el titular)",
-          "local_url": "/noticias/?id=337f30fe0434f297f059&mes=2026-12",
-          "alternate_versions": [
-            {
-              "title": "Así Fue Asalto a Transporte Público en Iztapalapa: Disparan y Dejan Herida a Adolescente",
-              "description": "De acuerdo con N+, el titular publicado es: «Así Fue Asalto a Transporte Público en Iztapalapa: Disparan y Dejan Herida a Adolescente». Una nota de N+ comunica un caso relacionado con una detención o una presunta conducta delictiva en Iztapalapa. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
-              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcW9jYVh3MFBYaU9FRkRTbllCYktWMmZBSmJJajJLX2NvblpxZGVHMWtoVWwtcHR4QVU5bGlRRENOZlJWU25JVHBsTi1JcWJBX3BkWmtqYmF4QUstc0ZYakpqTEFGb2FacV95RzF4TWNxM183a05sQWwydjI2bmNPcEQtTWxZZWdqdWZQa3c5SENWRktic1VwV2pIVExwTjR2V1gtNXlhVlJhdy1DNDJoTHpQUkFWZnN3SG02LThBSGZZa0Y2SDZCeVB0eVhQZTZCTTRsaG5B?oc=5",
-              "source": "N+",
-              "date": "2026-12-02",
-              "published_at": "2026-12-02T15:44:30Z",
-              "category": "Seguridad",
-              "borough": "Iztapalapa",
-              "location": "Iztapalapa (mencionada en el titular)",
-              "local_url": "/noticias/?id=337f30fe0434f297f059&mes=2026-12",
-              "brief": {
-                "lead": "De acuerdo con N+, el titular publicado es: «Así Fue Asalto a Transporte Público en Iztapalapa: Disparan y Dejan Herida a Adolescente». Una nota de N+ comunica un caso relacionado con una detención o una presunta conducta delictiva en Iztapalapa. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
-                "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
-                "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-              }
-            }
-          ],
-          "brief": {
-            "lead": "De acuerdo con N+, el titular publicado es: «Así Fue Asalto a Transporte Público en Iztapalapa: Disparan y Dejan Herida a Adolescente». Una nota de N+ comunica un caso relacionado con una detención o una presunta conducta delictiva en Iztapalapa. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
-            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
-            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
           }
         }
       ]
@@ -10034,8 +10176,38 @@
     },
     {
       "name": "Milpa Alta",
-      "count": 99,
+      "count": 100,
       "articles": [
+        {
+          "title": "Milpa Alta tendrá nuevo apoyo para productores de nopal",
+          "description": "De acuerdo con laoctava.com, el titular publicado es: «Milpa Alta tendrá nuevo apoyo para productores de nopal». La información publicada por laoctava.com aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbTM4TFhLc0E1N3R3ZlQ1OUVJZC1EV3FMOVhubl9XcWp0eHZWLTB6RmN6NExUVS1NSXNWeGNMOTlCazZ5NzlhLVVfUW1MVVpsRzFrV0Mxamd2WHNnUXF6czc2aHZHMG9hNXpBYS1Kc3M1R3kyb2xMYjZON3RfSUU2WTBTRE5mVEIxSUx3b2tSWQ?oc=5",
+          "source": "laoctava.com",
+          "date": "2026-12-06",
+          "published_at": "2026-12-07T02:00:02Z",
+          "category": "CDMX",
+          "borough": "Milpa Alta",
+          "location": "Milpa Alta (mencionada en el titular)",
+          "local_url": "/noticias/?id=15e76979b5c2bf3422f9&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con laoctava.com, el titular publicado es: «Milpa Alta tendrá nuevo apoyo para productores de nopal». La información publicada por laoctava.com aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "alcaldia_milpa-alta",
+            "kind": "representativa",
+            "url": "/assets/alcaldias/milpa-alta.jpg",
+            "category": "CDMX",
+            "borough": "Milpa Alta",
+            "topic": "Villa Milpa Alta y su entorno rural",
+            "author": "Comisión Mexicana de Filmaciones from México D. F., México",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Villa_Milpa_Alta%2C_Ciudad_de_M%C3%A9xico_%2832886264042%29.jpg"
+          }
+        },
         {
           "title": "Cablebús Línea 6 a Milpa Alta: consulta en los pueblos, estaciones, costo y horario",
           "description": "De acuerdo con Maya Comunicación, el titular publicado es: «Cablebús Línea 6 a Milpa Alta: consulta en los pueblos, estaciones, costo y horario». La información publicada por Maya Comunicación aborda un asunto que este portal clasifica como Movilidad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -10087,16 +10259,19 @@
             "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
           },
           "photo": {
-            "id": "alcaldia_milpa-alta",
+            "id": "commons_75454523",
             "kind": "representativa",
-            "url": "/assets/alcaldias/milpa-alta.jpg",
-            "category": "CDMX",
-            "borough": "Milpa Alta",
-            "topic": "Villa Milpa Alta y su entorno rural",
-            "author": "Comisión Mexicana de Filmaciones from México D. F., México",
-            "license": "CC BY-SA 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Villa_Milpa_Alta%2C_Ciudad_de_M%C3%A9xico_%2832886264042%29.jpg"
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Milpa_Alta_-_Stock_IMG_1782_%2824888450243%29.jpg/960px-Milpa_Alta_-_Stock_IMG_1782_%2824888450243%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "Alcaldías",
+            "borough": "",
+            "topic": "Milpa Alta - Stock IMG 1782 (24888450243)",
+            "keywords": [
+              "Milpa Alta CDMX"
+            ],
+            "author": "Gobierno CDMX",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Milpa_Alta_-_Stock_IMG_1782_(24888450243).jpg"
           },
           "alternate_versions": [
             {
@@ -10106,6 +10281,36 @@
               "source": "El Sol de México",
               "date": "2026-12-06",
               "published_at": "2026-12-06T16:07:30Z",
+              "category": "CDMX",
+              "borough": "Milpa Alta",
+              "location": "Milpa Alta (mencionada en el titular)",
+              "local_url": "/noticias/?id=96e55dbab4fd1e257caf&mes=2026-12",
+              "brief": {
+                "lead": "De acuerdo con El Sol de México, el titular publicado es: «Destaca Clara Brugada inversión de 3 mil 900 millones de pesos y 45 obras públicas para Milpa Alta». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+                "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+                "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+              },
+              "photo": {
+                "id": "alcaldia_milpa-alta",
+                "kind": "representativa",
+                "url": "/assets/alcaldias/milpa-alta.jpg",
+                "category": "CDMX",
+                "borough": "Milpa Alta",
+                "topic": "Villa Milpa Alta y su entorno rural",
+                "author": "Comisión Mexicana de Filmaciones from México D. F., México",
+                "license": "CC BY-SA 2.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Villa_Milpa_Alta%2C_Ciudad_de_M%C3%A9xico_%2832886264042%29.jpg"
+              }
+            },
+            {
+              "title": "Destaca Clara Brugada inversión de 3 mil 900 millones de pesos y 45 obras públicas para Milpa Alta",
+              "description": "De acuerdo con El Sol de México, el titular publicado es: «Destaca Clara Brugada inversión de 3 mil 900 millones de pesos y 45 obras públicas para Milpa Alta». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcXMtSzdqbkFoR1ZKdC1lcjFFTjg3OXVyeEppc2c5TWZ3bHdja0FKWG82Y1JRSVltSnE1SkRTTTcyVjQ2eUswaXA3MnJ6bzB5cnBSNEV2NHNMTmJkSlRFbzZEZEQ4d0xoZ25YS3pnZHNaQ0Z5WDBhTlllbl8tRk92XzhLSUhuU2twSWJJdnZ4bTBqNmFVTVZSSi1BS0JINGtOaTJoY0FEM1F4Q1BwTVJWa0ZUbG1OWEJOakZteF9FdFNlNVJ2TkxoaFZLbXZjQ3dnMVZDOHRHWnl3X2RYTmQ0?oc=5",
+              "source": "El Sol de México",
+              "date": "2026-12-06",
+              "published_at": "2026-12-06T16:11:46Z",
               "category": "CDMX",
               "borough": "Milpa Alta",
               "location": "Milpa Alta (mencionada en el titular)",
@@ -10886,39 +11091,6 @@
             "license": "CC BY-SA 2.0",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
             "source": "https://commons.wikimedia.org/wiki/File:Villa_Milpa_Alta%2C_Ciudad_de_M%C3%A9xico_%2832886264042%29.jpg"
-          }
-        },
-        {
-          "title": "Los pueblos de Milpa Alta con más denuncias: robos y otros delitos",
-          "description": "De acuerdo con Capital CDMX, el titular publicado es: «Los pueblos de Milpa Alta con más denuncias: robos y otros delitos». La información publicada por Capital CDMX aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYWExsSHZvemdORm0zZlhISWRObFA2cnIyeGllcGVuV0V0V2JoMWZxa1lLVXptWDJQS3pUNVRrN19uZ2w5Ymd1Wm5lZjRsWEpacjFTVmtqOF95S2d4NjUxcU9LczlGTmxrbWFF?oc=5",
-          "source": "Capital CDMX",
-          "date": "2026-11-16",
-          "published_at": "2026-11-16T23:32:16Z",
-          "category": "Seguridad",
-          "borough": "Milpa Alta",
-          "location": "Milpa Alta (mencionada en el titular)",
-          "local_url": "/noticias/?id=894ef82fab147cfdadb8&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con Capital CDMX, el titular publicado es: «Los pueblos de Milpa Alta con más denuncias: robos y otros delitos». La información publicada por Capital CDMX aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
-            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "seguridad",
-            "kind": "representativa",
-            "url": "/assets/fotos/seguridad.jpg",
-            "category": "Seguridad",
-            "borough": "",
-            "topic": "Patrulla de Ciudad de México",
-            "keywords": [
-              "Seguridad"
-            ],
-            "author": "RainerRowe",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.es",
-            "source": "https://commons.wikimedia.org/wiki/File:Patrulla_cdmx.jpg"
           }
         }
       ]
@@ -11811,27 +11983,6 @@
           "borough": "Tlalpan",
           "location": "Tlalpan (mencionada en el titular)",
           "local_url": "/noticias/?id=1a9f1cd654151e5fcc53&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con El Sol de México, el titular publicado es: «Árboles de Navidad en CDMX: conoce el bosque de Tlalpan donde puedes elegir y cortar el tuyo». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "commons_35624632",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Animales_Bosque_de_Tlalpan_07.JPG/960px-Animales_Bosque_de_Tlalpan_07.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "category": "Alcaldías",
-            "borough": "",
-            "topic": "Animales Bosque de Tlalpan 07",
-            "keywords": [
-              "Tlalpan Ciudad de México"
-            ],
-            "author": "Inakiherrasti",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Animales_Bosque_de_Tlalpan_07.JPG"
-          },
           "alternate_versions": [
             {
               "title": "Árboles de Navidad en CDMX: conoce el bosque de Tlalpan donde puedes elegir y cortar el tuyo",
@@ -11866,7 +12017,28 @@
                 "source": "https://commons.wikimedia.org/wiki/File:Animales_Bosque_de_Tlalpan_07.JPG"
               }
             }
-          ]
+          ],
+          "brief": {
+            "lead": "De acuerdo con El Sol de México, el titular publicado es: «Árboles de Navidad en CDMX: conoce el bosque de Tlalpan donde puedes elegir y cortar el tuyo». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_35624632",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Animales_Bosque_de_Tlalpan_07.JPG/960px-Animales_Bosque_de_Tlalpan_07.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "Alcaldías",
+            "borough": "",
+            "topic": "Animales Bosque de Tlalpan 07",
+            "keywords": [
+              "Tlalpan Ciudad de México"
+            ],
+            "author": "Inakiherrasti",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Animales_Bosque_de_Tlalpan_07.JPG"
+          }
         },
         {
           "title": "Anuncia Brugada 4 nuevas Utopías y 42 consultorios gratuitos en Tlalpan",
@@ -12673,8 +12845,79 @@
     },
     {
       "name": "Venustiano Carranza",
-      "count": 94,
+      "count": 96,
       "articles": [
+        {
+          "title": "Tráiler Atropella a Peatón en Calzada de la Viga, en Venustiano Carranza, CDMX",
+          "description": "De acuerdo con N+, el titular publicado es: «Tráiler Atropella a Peatón en Calzada de la Viga, en Venustiano Carranza, CDMX». De acuerdo con N+, se informa de un hecho vial relacionado con vehículos en Venustiano Carranza. El encabezado no permite determinar por sí solo si hubo personas lesionadas o fallecidas. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeUZNNDJEVzZocVRrbmVuWm8yalhKOGNDVVlGczZmU2Z2aFFPbXlkOGpzQnBFMEhOSWduZ3ZocjZlLWxhWXlSV2pEQWxEdGNidFRZUW1HZm5xRzRqLWlocVl6MFFnYkdoMHNPU1VtMUpFVHpZUFQ5czVNTUUzZzRxQ0F5d0lmMEIyMWE2MC0zX2dGRlRITFNmNTJxSWNhM0VvbVFQMDNNaTZjODRDaERVMllWWm1DSnRuV3p6bXB1bDZnSFNwaVZYNEltZ2lXcjJyYXZZWVFLVjdsTzJIeGc?oc=5",
+          "source": "N+",
+          "date": "2026-12-06",
+          "published_at": "2026-12-06T23:56:56Z",
+          "category": "Movilidad",
+          "borough": "Venustiano Carranza",
+          "location": "Venustiano Carranza (mencionada en el titular)",
+          "local_url": "/noticias/?id=83929fe3e24ead10f145&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con N+, el titular publicado es: «Tráiler Atropella a Peatón en Calzada de la Viga, en Venustiano Carranza, CDMX». De acuerdo con N+, se informa de un hecho vial relacionado con vehículos en Venustiano Carranza. El encabezado no permite determinar por sí solo si hubo personas lesionadas o fallecidas. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
+            "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
+            "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "contexto_autopista_mexico_queretaro_2008",
+            "kind": "representativa",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Carretera5701.jpg?utm_campaign=index&utm_content=thumbnail_unscaled&utm_source=commons.wikimedia.org",
+            "category": "Movilidad",
+            "borough": "",
+            "topic": "Autopista México–Querétaro en San Juan del Río (2008); archivo, no del km 55 ni del accidente del 14/11/2026.",
+            "keywords": [
+              "autopista México-Querétaro",
+              "carretera 57",
+              "tránsito carretero",
+              "vialidad",
+              "San Juan del Río",
+              "Querétaro"
+            ],
+            "author": "Sir hooky71",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Carretera5701.jpg"
+          }
+        },
+        {
+          "title": "Capturan en la alcaldía Venustiano Carranza a un colombiano con más de 300 dosis de droga",
+          "description": "De acuerdo con Infobae, el titular publicado es: «Capturan en la alcaldía Venustiano Carranza a un colombiano con más de 300 dosis de droga». La información publicada por Infobae aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaFdROGFqbGFTbzF1c0dSZkFrWTVVQ3BianFBNjFRV2lpZG9iaGVBWXlMdnBGZU1YWUVLOVNQd1IxN290TXZ5RGlaRmdVaFhUeUpuZm9KS0YxRmVNWi1sZ3l6Ym5QaE9tQUhNRnBNYkduSHhYcGp2N19qaHZFWTRDUmxvNndEYXNBdHpTVE5GRHJRMkRvb2w2TkRWV2k4VldSZUtPUF8tWTRTWkNPbWUwR2RBZWdZMXNPQmJ0YnV6cE9OTmFKNEJMVHc3clXSAecBQVVfeXFMT2FZMUVma1dDRkxhcmNMaTVJa3UtSllHQnpnanFhR0Zsa2RFZ0N0d1d6ekxmaGU5QWxSbThqVGN5WjNFMXlfS0NiTW43QzFzNjc2ZmU2U3FWWWlBLXRFWDV5SE9zNWF3VXFnX1VydkxsajJPekxnMHEzcGhETXFqSHFvek5aTzBkdkhUbWRoMjdLRzRwWEhPVjRrZ3FfMDVjMUpueXhRQ1FkbURBT3FjLTN5OXVfMzZtdC1FdlM0RzdCV01NNFQyejFCang1SE11dDRZaDFYYTVzblRySm9vbWZGUjYwRVRJ?oc=5",
+          "source": "Infobae",
+          "date": "2026-12-06",
+          "published_at": "2026-12-06T23:14:00Z",
+          "category": "Seguridad",
+          "borough": "Venustiano Carranza",
+          "location": "Venustiano Carranza (mencionada en el titular)",
+          "local_url": "/noticias/?id=0cdb13fe3a546ea83612&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con Infobae, el titular publicado es: «Capturan en la alcaldía Venustiano Carranza a un colombiano con más de 300 dosis de droga». La información publicada por Infobae aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "seguridad",
+            "kind": "representativa",
+            "url": "/assets/fotos/seguridad.jpg",
+            "category": "Seguridad",
+            "borough": "",
+            "topic": "Patrulla de Ciudad de México",
+            "keywords": [
+              "Seguridad"
+            ],
+            "author": "RainerRowe",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.es",
+            "source": "https://commons.wikimedia.org/wiki/File:Patrulla_cdmx.jpg"
+          }
+        },
         {
           "title": "Sofocan Incendio en Departamento de Congreso de la Unión, en Venustiano Carranza, CDMX",
           "description": "De acuerdo con N+, el titular publicado es: «Sofocan Incendio en Departamento de Congreso de la Unión, en Venustiano Carranza, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -13458,42 +13701,6 @@
             "lead": "De acuerdo con Grupo Animal, el titular publicado es: «Fallece motociclista tras caer en socavón en Venustiano Carranza, CDMX; fiscalía abre investigación». La información publicada por Grupo Animal aborda un asunto que este portal clasifica como Movilidad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
             "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
             "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          }
-        },
-        {
-          "title": "Parchan Socavón en Eje 3 Oriente Tras Muerte de Motociclista en Venustiano Carranza, CDMX",
-          "description": "De acuerdo con N+, el titular publicado es: «Parchan Socavón en Eje 3 Oriente Tras Muerte de Motociclista en Venustiano Carranza, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYlVxYnRkaWhnWFQ3ZmxMRjlFUHF5VG4zMTdoVnRTNG5hNExzV0pBb2dLZ0ZKaDVfQnI3NVdkNllkQ1JhdjVzMzdmTDhzYzZHWkp3aktxTmFkZjdBQTR5NzZmeGtlbUhVWTBmTFZQSk9KOTNsYmo5Vk4wdzFkeDYyMjZVY05TQkp6VER3MnlHbGxuZjFmTE04UjhjZk1sWHd2ci1UQTQwN3lnNkE5RFhGdUNyX3NjWV9NV0pZRy1BeDg0eUVtOWo5UVRiQjhlNE1FVjNfNTlNbDVWb0xNMDJfVS1KOEdXU2NmZGFsdXE5SnI3cmNfcW8xaw?oc=5",
-          "source": "N+",
-          "date": "2026-11-19",
-          "published_at": "2026-11-20T01:31:00Z",
-          "category": "CDMX",
-          "borough": "Venustiano Carranza",
-          "location": "Venustiano Carranza (mencionada en el titular)",
-          "local_url": "/noticias/?id=e5b04494ef2a3e1eb01d&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con N+, el titular publicado es: «Parchan Socavón en Eje 3 Oriente Tras Muerte de Motociclista en Venustiano Carranza, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          }
-        },
-        {
-          "title": "Marina detecta dos armas de fuego en el equipaje de un pasajero y lo detienen en el AICM",
-          "description": "De acuerdo con Reporte Indigo, el titular publicado es: «Marina detecta dos armas de fuego en el equipaje de un pasajero y lo detienen en el AICM». Una nota de Reporte Indigo comunica un caso relacionado con una detención o una presunta conducta delictiva en Venustiano Carranza. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVV9oNDlsaGFsLU1WcTh3Wll5a1VTS1N4TENCTHBpcTRNd1p4dEVTY2xlamNUdlZ5MEcwMko4Uk1xeExtcnV5SUJ1Z1B3SmhOdnJmcnZQbTlFc002U29aVXphVnVhMjdGamlWeFVWOTdjejJnMVhMRmd2TXFxbmNnUV82d0RNOFlYVWFHbk5JbkNicGE3blM0NkpiMENHaGpZZ3JHcFFST0tPREdUNFVKbVEzLVhjV0tlekkwS0k4dXFvajgyLWxLb3ZaR1o2SF9FeXJDeTdZcTgzdw?oc=5",
-          "source": "Reporte Indigo",
-          "date": "2026-11-19",
-          "published_at": "2026-11-20T00:04:03Z",
-          "category": "Seguridad",
-          "borough": "Venustiano Carranza",
-          "location": "Aeropuerto Internacional de la Ciudad de México (AICM), Venustiano Carranza",
-          "local_url": "/noticias/?id=9ae8725bd622cee1fd3c&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con Reporte Indigo, el titular publicado es: «Marina detecta dos armas de fuego en el equipaje de un pasajero y lo detienen en el AICM». Una nota de Reporte Indigo comunica un caso relacionado con una detención o una presunta conducta delictiva en Venustiano Carranza. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
-            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
-            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
             "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
           }
         }
