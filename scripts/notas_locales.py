@@ -3739,6 +3739,7 @@ STRICT_PHOTO_TOPICS = (
 )
 
 def _photo_score(article, photo):
+    # No conservar fotos institucionales o de fauna para riñas, ni fotos urbanas genéricas para alertas ambientales.
     """Puntúa relación real con el título; nunca declara un hecho verificado."""
     raw_headline=str(article.get("title") or "")
     headline=_photo_fold(raw_headline)
@@ -3752,6 +3753,12 @@ def _photo_score(article, photo):
     topic=re.sub(r"\bno\b[^;.)]*", "", topic)
     keywords=_photo_fold(" ".join(str(x) for x in photo.get("keywords",[])))
     context=topic+" "+keywords
+    if re.search(r"\briña\b", headline) and "graduacion de la policia" in context:
+        return -10000
+    if re.search(r"\b(?:alerta|contingencia) ambiental\b|\bozono\b", headline) and "catedral metropolitana" in context:
+        return -10000
+    if re.search(r"\b(?:salud|espacios? publicos?|utopias?|transporte)\b", headline) and "animales bosque de tlalpan" in context:
+        return -10000
     # La primera infancia y la educación inicial requieren contexto de un CENDI;
     # no usar registros hidráulicos ni aulas de educación media como sustitutos.
     early_childhood_story = bool(re.search(
