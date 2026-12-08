@@ -450,6 +450,9 @@ def category_by_headline(title, feed_category, source=""):
     # Correcciones editoriales: salud, espacios públicos, UTOPÍAS y transporte no son Metro.
     if re.search(r"\b(?:salud|espacios? publicos?|utopias?|transporte)\b", normalized) and re.search(r"\btlalpan\b", normalized):
         return "Gobierno"
+    # Repartidores y entregas por aplicación son movilidad, aunque el RSS los marque como CDMX.
+    if re.search(r"\b(?:repartidor(?:es|as)?|entregas? por aplicacion|motociclistas? repartidores?)\b", normalized):
+        return "Movilidad"
     # Alertas por ozono/contingencia son Medio Ambiente, no Cultura ni CDMX genérico.
     if re.search(r"\b(?:alerta|contingencia) ambiental\b|\bozono\b", normalized):
         return "Medio Ambiente"
