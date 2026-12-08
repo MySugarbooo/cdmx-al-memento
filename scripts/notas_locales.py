@@ -4078,6 +4078,16 @@ def _photo_score(article, photo):
         r"\b(?:policias?|patrullas?|seguridad|fiscalia|investigacion penal|operativo policial)\b",
         context,
     ))
+    # En relatos de amenazas o vecinos armados contra repartidores, una patrulla
+    # vecinal es contexto de seguridad válido; no debe quedar penalizada por las
+    # reglas generales de tráfico o protesta.
+    delivery_threat_story = bool(re.search(
+        r"\b(?:repartidor(?:es|as)?|conductores? de aplicacion)\b", headline
+    ) and re.search(r"\b(?:amenaz\w*|vecino armado|arma|ataques? armados?)\b", headline))
+    if delivery_threat_story and delivery_security_photo and not re.search(
+        r"\b(?:graduacion|ceremonia|desfile|semaforo|transito|trafico)\b", context
+    ):
+        return 100
     # En ataques o amenazas a repartidores puede usarse contexto policial;
     # en bloqueos o protestas se exige una imagen de repartidores.
     if delivery_story and not delivery_photo and not (
