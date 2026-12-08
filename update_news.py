@@ -447,6 +447,12 @@ def category_by_headline(title, feed_category, source=""):
         return "Movilidad"
     if is_debate_ruta_maiz_topilejo({"title": title, "source": source}):
         return "Movilidad"
+    # Correcciones editoriales: salud, espacios públicos, UTOPÍAS y transporte no son Metro.
+    if re.search(r"\b(?:salud|espacios? publicos?|utopias?|transporte)\b", normalized) and re.search(r"\btlalpan\b", normalized):
+        return "Gobierno"
+    # Alertas por ozono/contingencia son Medio Ambiente, no Cultura ni CDMX genérico.
+    if re.search(r"\b(?:alerta|contingencia) ambiental\b|\bozono\b", normalized):
+        return "Medio Ambiente"
     # El desabasto y el tandeo son servicios públicos; no deben quedar como CDMX genérico.
     if re.search(r"\b(?:carecen de agua|falta de agua|sin agua|tandeo|desabasto de agua|corte de agua|suspension de agua)\b", normalized):
         return "Servicios"
