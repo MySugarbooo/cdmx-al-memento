@@ -450,6 +450,13 @@ def category_by_headline(title, feed_category, source=""):
     # Correcciones editoriales: salud, espacios públicos, UTOPÍAS y transporte no son Metro.
     if re.search(r"\b(?:salud|espacios? publicos?|utopias?|transporte)\b", normalized) and re.search(r"\btlalpan\b", normalized):
         return "Gobierno"
+    # Los ataques armados, amenazas o agresiones contra repartidores son Seguridad,
+    # aunque el titular también mencione repartidores o movilidad.
+    if (
+        re.search(r"\b(?:repartidor(?:es|as)?|entregas? por aplicacion|motociclistas? repartidores?)\b", normalized)
+        and re.search(r"\b(?:ataques? armados?|arma|armado|amenaz\w*|vandaliz\w*|asalto|agresion|homicidio|balacera|vecino armado)\b", normalized)
+    ):
+        return "Seguridad"
     # Repartidores y entregas por aplicación son movilidad, aunque el RSS los marque como CDMX.
     if re.search(r"\b(?:repartidor(?:es|as)?|entregas? por aplicacion|motociclistas? repartidores?)\b", normalized):
         return "Movilidad"
