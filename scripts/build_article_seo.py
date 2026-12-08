@@ -996,6 +996,11 @@ def apply_editorial_record_overrides(records):
                     if photo.get(key) != value:
                         photo[key] = value
                         changed = True
+            # La foto temática de repartidores solo puede acompañar notas de
+            # movilidad; no permite conservar una etiqueta RSS genérica.
+            if photo.get("id") == "contexto_repartidores_motocicleta_cdmx" and item.get("category") == "CDMX":
+                item["category"] = "Movilidad"
+                changed = True
         if changed:
             changed_records += 1
     return changed_records
