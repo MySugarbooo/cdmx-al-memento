@@ -3753,7 +3753,16 @@ def _photo_score(article, photo):
     topic=re.sub(r"\bno\b[^;.)]*", "", topic)
     keywords=_photo_fold(" ".join(str(x) for x in photo.get("keywords",[])))
     context=topic+" "+keywords
-    if re.search(r"\briña\b", headline) and "graduacion" in context and "policia" in context:
+    if re.search(r"\b(?:rina|riña)\b", headline) and "graduacion" in context and "policia" in context:
+        return -10000
+    # No usar fotos de compra/entrega de patrullas como evidencia contextual de una
+    # agresión entre repartidores y vecinos; sí se permiten patrullas vecinales
+    # cuando el contexto de la imagen corresponde a seguridad comunitaria.
+    if (
+        re.search(r"\b(?:amenazas? con pistola|destrozos|vecinos? armados?)\b", headline)
+        and re.search(r"\b(?:adquisicion|compra|entrega|licitacion)\b", context)
+        and re.search(r"\b(?:patrullas?|policias?)\b", context)
+    ):
         return -10000
     if re.search(r"\b(?:alerta|contingencia) ambiental\b|\bozono\b", headline) and "catedral metropolitana" in context:
         return -10000
