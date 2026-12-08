@@ -3760,7 +3760,7 @@ def _photo_score(article, photo):
     # cuando el contexto de la imagen corresponde a seguridad comunitaria.
     if (
         re.search(r"\b(?:amenazas? con pistola|destrozos|vecinos? armados?)\b", headline)
-        and re.search(r"\b(?:adquisicion|compra|entrega|licitacion)\b", context)
+        and re.search(r"\b(?:adquisicion|compra|entrega|licitacion|nuevas? patrullas?)\b", context)
         and re.search(r"\b(?:patrullas?|policias?)\b", context)
     ):
         return -10000
