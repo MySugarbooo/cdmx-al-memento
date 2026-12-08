@@ -3753,7 +3753,7 @@ def _photo_score(article, photo):
     topic=re.sub(r"\bno\b[^;.)]*", "", topic)
     keywords=_photo_fold(" ".join(str(x) for x in photo.get("keywords",[])))
     context=topic+" "+keywords
-    if re.search(r"\briña\b", headline) and "graduacion de la policia" in context:
+    if re.search(r"\briña\b", headline) and "graduacion" in context and "policia" in context:
         return -10000
     if re.search(r"\b(?:alerta|contingencia) ambiental\b|\bozono\b", headline) and "catedral metropolitana" in context:
         return -10000
