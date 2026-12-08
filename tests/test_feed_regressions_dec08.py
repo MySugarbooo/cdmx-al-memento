@@ -13,6 +13,7 @@ class FeedRegressionTests(unittest.TestCase):
         self.assertLess(_photo_score({"title":"Captan Riña entre Comerciantes y Policía en Calles del Centro de CDMX"}, {"topic":"Graduación de la Policía de la Ciudad de México"}), 0)
         self.assertLess(_photo_score({"title":"Activan de nuevo alerta ambiental por ozono en Ciudad de México"}, {"topic":"Catedral Metropolitana y Sagrario, Ciudad de México"}), 0)
         self.assertLess(_photo_score({"title":"LLEGA A TLALPAN MÁS SALUD Y ESPACIOS PÚBLICOS, UTOPÍAS Y TRANSPORTE"}, {"topic":"Animales Bosque de Tlalpan 09"}), 0)
+        self.assertLess(_photo_score({"title":"Captan Riña entre Comerciantes y Policía en Calles del Centro de CDMX"}, {"topic":"Graduación de la Policía de la Ciudad de México -i---i- (36372132204)"}), 0)
 
 if __name__ == "__main__":
     unittest.main()
