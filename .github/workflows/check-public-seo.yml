@@ -49,8 +49,16 @@ jobs:
           import json, urllib.request
           from pathlib import Path
           local = json.loads(Path('news.json').read_text(encoding='utf-8'))
-          with urllib.request.urlopen('https://cdmx-al-memento.pages.dev/news.json', timeout=25) as resp:
-              public = json.load(resp)
+          import subprocess, tempfile
+          with tempfile.NamedTemporaryFile() as tmp:
+              subprocess.run([
+                  'curl', '--fail', '--silent', '--show-error', '--location',
+                  '--max-time', '25', '--retry', '2', '--retry-delay', '3',
+                  '--user-agent', 'Mozilla/5.0 (compatible; CDMXALMementoCheck/1.0)',
+                  '--output', tmp.name,
+                  'https://cdmx-al-memento.pages.dev/news.json'
+              ], check=True)
+              public = json.loads(Path(tmp.name).read_text(encoding='utf-8'))
           local_updated = local.get('updated')
           public_updated = public.get('updated')
           local_count = len(local.get('articles', []))
