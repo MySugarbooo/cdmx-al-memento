@@ -40,3 +40,23 @@ jobs:
             echo "::endgroup::"
           done
           exit "${failed}"
+
+      - name: Compare public news feed with repository
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json, urllib.request
+          from pathlib import Path
+          local = json.loads(Path('news.json').read_text(encoding='utf-8'))
+          with urllib.request.urlopen('https://cdmx-al-memento.pages.dev/news.json', timeout=25) as resp:
+              public = json.load(resp)
+          local_updated = local.get('updated')
+          public_updated = public.get('updated')
+          local_count = len(local.get('articles', []))
+          public_count = len(public.get('articles', []))
+          print(f'Local news.json: updated={local_updated!r}, articles={local_count}')
+          print(f'Public news.json: updated={public_updated!r}, articles={public_count}')
+          if local_updated != public_updated or local_count != public_count:
+              raise SystemExit('Public deployment is stale: /news.json does not match repository news.json')
+          PY
