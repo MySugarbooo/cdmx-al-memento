@@ -808,9 +808,6 @@ class EditorialArchiveSyncTests(unittest.TestCase):
         self.assertEqual(catalog_by_id["contexto_uam_cuajimalpa_educacion_superior_2017"]["license"], "CC BY-SA 4.0")
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
     def test_security_story_does_not_use_unrelated_mobility_photo(self):
         root = Path(__file__).resolve().parents[1]
@@ -819,3 +816,7 @@ if __name__ == "__main__":
         self.assertEqual(item.get("category"), "Seguridad")
         self.assertNotEqual(item.get("photo", {}).get("category"), "Movilidad")
         self.assertNotIn("contexto_repartidores_motocicleta_cdmx", item.get("photo", {}).get("id", ""))
+
+if __name__ == "__main__":
+    unittest.main()
+
