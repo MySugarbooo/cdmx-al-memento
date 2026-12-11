@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-10 10:33 UTC",
+  "updated": "2026-12-11 03:50 UTC",
   "retention_days": 365,
   "months": [
     {
       "month": "2026-12",
       "url": "/archivo/2026-12.json",
-      "count": 991
+      "count": 1051
     },
     {
       "month": "2026-11",
@@ -16,11 +16,6 @@
       "month": "2026-10",
       "url": "/archivo/2026-10.json",
       "count": 4878
-    },
-    {
-      "month": "2025-12",
-      "url": "/archivo/2025-12.json",
-      "count": 1
     }
   ]
 }
