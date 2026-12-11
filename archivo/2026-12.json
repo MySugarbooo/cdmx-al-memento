@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-11 04:57 UTC",
+  "updated": "2026-12-11 05:14 UTC",
   "articles": [
     {
       "title": "Clima: las temperaturas que predominarán este 11 de diciembre en Ciudad de México",
@@ -18,6 +18,36 @@
         "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
         "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
         "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+      }
+    },
+    {
+      "title": "Adulta mayor es hallada sin vida dentro de una cisterna casi llena en la colonia El Manto, Iztapalapa",
+      "description": "De acuerdo con Telediario, el titular publicado es: «Adulta mayor es hallada sin vida dentro de una cisterna casi llena en la colonia El Manto, Iztapalapa». La información publicada por Telediario aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR213eHptZThVZW8tX2F5Y1hBMjV5VkZ6Y180Um1GLW42TGlsMEdfV29sUTU0bEVPWDV5aEs5T1hBRHpEYzhrYTBUTDNOalJkQjdpbmQ1SjluSngxZUp5MWIyTUpIQ0UyTEZmZ1BsNlFCNGFlaEVHdFVsYXVFS0U2bzFGN19Qc1dqRTlMRFR4RTgtOWFqUWxFSjZCOWtJUdIBngFBVV95cUxOd0lmRHhHZjFyanlUSEdQcG9TZ29LLXc5RHBUeThpNXFMZUh5ZXB3SUs1T3lsaXlJQ1hNMGJQRkEwOTc3R0wxUTlaSExnTVdFUDk2UlVNakZjZUdSVERkQzc4VkpFWGVRZVp2YkNpdjRDVmV1MFR5M2VMY3ZJTEVtSkdSOGI0SHdFeXNBRmhGRFN4VGRUa0t6QzV1LU5uQQ?oc=5",
+      "source": "Telediario",
+      "date": "2026-12-10",
+      "published_at": "2026-12-11T04:00:00Z",
+      "category": "CDMX",
+      "borough": "Iztapalapa",
+      "location": "Iztapalapa (mencionada en el titular)",
+      "local_url": "/noticias/?id=db032d0f7342f392f452&mes=2026-12",
+      "brief": {
+        "lead": "De acuerdo con Telediario, el titular publicado es: «Adulta mayor es hallada sin vida dentro de una cisterna casi llena en la colonia El Manto, Iztapalapa». La información publicada por Telediario aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+        "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+        "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+        "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+      },
+      "photo": {
+        "id": "alcaldia_iztapalapa",
+        "kind": "representativa",
+        "url": "/assets/alcaldias/iztapalapa.jpg",
+        "category": "CDMX",
+        "borough": "Iztapalapa",
+        "topic": "Vista de Iztapalapa desde el Cerro de la Estrella",
+        "author": "Secretaría de Cultura Ciudad de México from México",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:MX_MM_MUSEO_CERRO_DE_LA_ESTRELLA_%2849522225751%29.jpg"
       }
     },
     {
@@ -437,17 +467,52 @@
         "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
       },
       "photo": {
-        "id": "alcaldia_iztapalapa",
+        "id": "commons_20284563",
         "kind": "representativa",
-        "url": "/assets/alcaldias/iztapalapa.jpg",
-        "category": "CDMX",
-        "borough": "Iztapalapa",
-        "topic": "Vista de Iztapalapa desde el Cerro de la Estrella",
-        "author": "Secretaría de Cultura Ciudad de México from México",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "source": "https://commons.wikimedia.org/wiki/File:MX_MM_MUSEO_CERRO_DE_LA_ESTRELLA_%2849522225751%29.jpg"
-      }
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Metro_Iztapalapa_02.jpg/960px-Metro_Iztapalapa_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "category": "Alcaldías",
+        "borough": "",
+        "topic": "Metro Iztapalapa 02",
+        "keywords": [
+          "Iztapalapa Ciudad de México"
+        ],
+        "author": "GAED",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Metro_Iztapalapa_02.jpg"
+      },
+      "alternate_versions": [
+        {
+          "title": "Hallan a Adulta Mayor Sin Vida Dentro de Una Cisterna en Iztapalapa, CDMX",
+          "description": "De acuerdo con N+, el titular publicado es: «Hallan a Adulta Mayor Sin Vida Dentro de Una Cisterna en Iztapalapa, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNUFOZ21Pb2hmRHhvNmwtdjNIczJzVE52bHhIVjdJeUxEX1VKdFBPVktfZ2VYOXg1bDVLcTJPSTRDWEZjZk1hY2ZlMVQ5Mm4xeUd2VWJuMGtjaHJEbEx1Y045MGZBRHdMMy1EYWZ0OGZYTVhFR0tIakJnRm5hdmR6aUwtWFNQVjlybVVDaGpyeER2X2tpU2t6RTRVNHlnZzg2dS1zTWR5YTMwa19femZJTlUzQmU0Wko5SE9RV25nblFiT2JuN3NjNGprUXVvX2RncnJzVmNCTFFFanJBRC0yaXlYeWRHN2d0S21qWV8xVzJaT1V4cHpv?oc=5",
+          "source": "N+",
+          "date": "2026-12-10",
+          "published_at": "2026-12-11T02:27:00Z",
+          "category": "CDMX",
+          "borough": "Iztapalapa",
+          "location": "Iztapalapa (mencionada en el titular)",
+          "local_url": "/noticias/?id=fc10fc33963050c5e6d5&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con N+, el titular publicado es: «Hallan a Adulta Mayor Sin Vida Dentro de Una Cisterna en Iztapalapa, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "alcaldia_iztapalapa",
+            "kind": "representativa",
+            "url": "/assets/alcaldias/iztapalapa.jpg",
+            "category": "CDMX",
+            "borough": "Iztapalapa",
+            "topic": "Vista de Iztapalapa desde el Cerro de la Estrella",
+            "author": "Secretaría de Cultura Ciudad de México from México",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:MX_MM_MUSEO_CERRO_DE_LA_ESTRELLA_%2849522225751%29.jpg"
+          }
+        }
+      ]
     },
     {
       "title": "Activa CDMX el operativo 'Conduce Sin Alcohol Navideño 2026-2027'",
@@ -1953,6 +2018,39 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "source": "https://commons.wikimedia.org/wiki/File:L%C3%ADnea_2_del_Metro_de_la_Ciudad_de_M%C3%A9xico_-_Palanca_de_emergencia_-_13.jpg"
+      }
+    },
+    {
+      "title": "Hallan a mujer de 80 años sin vida dentro de una cisterna en Iztapalapa",
+      "description": "De acuerdo con PostaMx, el titular publicado es: «Hallan a mujer de 80 años sin vida dentro de una cisterna en Iztapalapa». La información publicada por PostaMx aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVGpielZYVmlDblotOE9QS01RZHllQUVMZnc1UUNCZWd3YXdydWNtZ0ZNTUFCbUhBamJ5NnVjLUFsblVsdkNhcEF6ekVBeGMtNV9EeGlGR21UZ2toeEFncXJCTjdLcndLU2QzaWVmczdZcnVVNGRMMGdrSVR1SDNmZXZMbE1GcEdTYTU3V1NFeTd1cVNsLWpDaUl5VXp0amVvWmJseENEMUdfWV84eDNCNNIBtgFBVV95cUxOQ21xMVIyeC1kRzFYa1JIZ25jTmZEN3dzSXZNdDNuSXlDSTlJMGx3WEladU5QRTlXZmQzd0lCSWhWUm1YV2NrMWhTTlduc1NTLXBqMUY0NEdTRi1MRDhxdk80S3RZaU5QVy1tbk5EbXQwbkFLdFhfOGNSNjUtMUFLdDdNM2pnR213Rm54aEFUcENZV2tlcGY5SHA1QkJPdHc4SFpRVFhJRHdCb3hDaEtFaktKS2E2QQ?oc=5",
+      "source": "PostaMx",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T21:52:55Z",
+      "category": "CDMX",
+      "borough": "Iztapalapa",
+      "location": "Iztapalapa (mencionada en el titular)",
+      "local_url": "/noticias/?id=2f24883b34155b1c4cbd&mes=2026-12",
+      "brief": {
+        "lead": "De acuerdo con PostaMx, el titular publicado es: «Hallan a mujer de 80 años sin vida dentro de una cisterna en Iztapalapa». La información publicada por PostaMx aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+        "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+        "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+        "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+      },
+      "photo": {
+        "id": "commons_183134543",
+        "kind": "representativa",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Z%C3%B3calo_de_la_Ciudad_de_M%C3%A9xico_en_c.1930.jpg/960px-Z%C3%B3calo_de_la_Ciudad_de_M%C3%A9xico_en_c.1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "category": "CDMX",
+        "borough": "",
+        "topic": "Zócalo de la Ciudad de México en c.1930",
+        "keywords": [
+          "Zócalo Ciudad de México"
+        ],
+        "author": "Jerryacutedoggy",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Z%C3%B3calo_de_la_Ciudad_de_M%C3%A9xico_en_c.1930.jpg"
       }
     },
     {
