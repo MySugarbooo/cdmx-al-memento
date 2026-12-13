@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13 16:57 UTC",
+  "updated": "2026-12-13 19:57 UTC",
   "boroughs": [
     {
       "name": "La Magdalena Contreras",
@@ -997,27 +997,6 @@
           "borough": "Álvaro Obregón",
           "location": "Álvaro Obregón (mencionada en el titular)",
           "local_url": "/noticias/?id=859a8e8c73a7e7312cbe&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con N+, el titular publicado es: «Captan Robo de Motocicleta en la Colonia Canutillo, Alcaldía Álvaro Obregón, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
-            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "archivo_seguridad_005",
-            "kind": "representativa",
-            "url": "/assets/fotos/archivo_seguridad_005.jpg",
-            "category": "Seguridad",
-            "borough": "",
-            "topic": "Jeep policia cdmx",
-            "keywords": [
-              "Seguridad"
-            ],
-            "author": "Gobierno de la Ciudad de México",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Jeep_policia_cdmx.jpg"
-          },
           "alternate_versions": [
             {
               "title": "Captan Robo de Motocicleta en la Colonia Canutillo, Alcaldía Álvaro Obregón, CDMX",
@@ -1052,7 +1031,28 @@
                 "source": "https://commons.wikimedia.org/wiki/File:Patrulla_vecinal.jpg"
               }
             }
-          ]
+          ],
+          "brief": {
+            "lead": "De acuerdo con N+, el titular publicado es: «Captan Robo de Motocicleta en la Colonia Canutillo, Alcaldía Álvaro Obregón, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "archivo_seguridad_005",
+            "kind": "representativa",
+            "url": "/assets/fotos/archivo_seguridad_005.jpg",
+            "category": "Seguridad",
+            "borough": "",
+            "topic": "Jeep policia cdmx",
+            "keywords": [
+              "Seguridad"
+            ],
+            "author": "Gobierno de la Ciudad de México",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Jeep_policia_cdmx.jpg"
+          }
         },
         {
           "title": "Javier López Casarín buscará la reelección en la alcaldía Álvaro Obregón",
@@ -1847,8 +1847,38 @@
     },
     {
       "name": "Azcapotzalco",
-      "count": 265,
+      "count": 266,
       "articles": [
+        {
+          "title": "Ofrece Morena a Nancy Núñez oportunidad para la reelección en Azcapotzalco",
+          "description": "De acuerdo con El Momento Nacional, el titular publicado es: «Ofrece Morena a Nancy Núñez oportunidad para la reelección en Azcapotzalco». La información publicada por El Momento Nacional aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcWtPSGtCbFFuZmVpVFZkRmMwa1V6NFh0T0F2d0gzZ016ZDhyVzJBRU9rcW1EMHk5ZDhFaUtkR05NQkhqcHAwdXFsRU9DQ0NTWDVJT1lTVWhGUmdjRmFfN0JZdlY4MjBrd0ZPdUxmMi1XMWtSUGdFMWw5WUdma2dVYXpDMGcxVWtQUGx2SUJCMHBGN25kOFg4eXhidWU?oc=5",
+          "source": "El Momento Nacional",
+          "date": "2026-12-13",
+          "published_at": "2026-12-13T18:37:58Z",
+          "category": "CDMX",
+          "borough": "Azcapotzalco",
+          "location": "Azcapotzalco (mencionada en el titular)",
+          "local_url": "/noticias/?id=00a14c4355ca49be8079&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con El Momento Nacional, el titular publicado es: «Ofrece Morena a Nancy Núñez oportunidad para la reelección en Azcapotzalco». La información publicada por El Momento Nacional aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "alcaldia_azcapotzalco",
+            "kind": "representativa",
+            "url": "/assets/alcaldias/azcapotzalco.jpg",
+            "category": "CDMX",
+            "borough": "Azcapotzalco",
+            "topic": "Parroquia de Santa Catarina, Azcapotzalco",
+            "author": "Ivan alcantara",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:PARROQUIA_DE_SANTA_CATARINA_%28AZCAPOTZALCO%29.jpg"
+          }
+        },
         {
           "title": "Blanca Karen, fue asesinada en Azcapotzalco mientras intentaba escapar de su casa; familiares piden justicia",
           "description": "De acuerdo con Telediario, el titular publicado es: «Blanca Karen, fue asesinada en Azcapotzalco mientras intentaba escapar de su casa; familiares piden justicia». La información publicada por Telediario aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -1867,20 +1897,55 @@
             "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
           },
           "photo": {
-            "id": "archivo_seguridad_002",
+            "id": "seguridad",
             "kind": "representativa",
-            "url": "/assets/fotos/archivo_seguridad_002.jpg",
+            "url": "/assets/fotos/seguridad.jpg",
             "category": "Seguridad",
             "borough": "",
-            "topic": "Patrulla vecinal",
+            "topic": "Patrulla de Ciudad de México",
             "keywords": [
               "Seguridad"
             ],
-            "author": "Daniel Yonka",
+            "author": "RainerRowe",
             "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Patrulla_vecinal.jpg"
-          }
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.es",
+            "source": "https://commons.wikimedia.org/wiki/File:Patrulla_cdmx.jpg"
+          },
+          "alternate_versions": [
+            {
+              "title": "Blanca Karen, fue asesinada en Azcapotzalco mientras intentaba escapar de su casa; familiares piden justicia",
+              "description": "De acuerdo con Telediario, el titular publicado es: «Blanca Karen, fue asesinada en Azcapotzalco mientras intentaba escapar de su casa; familiares piden justicia». La información publicada por Telediario aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNE9SSjJES0dOaGMxcEpDWUYwS3FFWHVKaWpROWpCQVk2QmM5eGNXTDYzYnRvVWpnZXM3RXBVaDJHOWtCS2Uwa1RwUm9yS2FBQzhxa05jLWstUzA5elpNTzNsc3h4TUFCeFpoTzM2QmNHaEVvRWczZVBHUUExejNVU0NmOHJlTjNIRnh2X0sxNU1WQzVPTEJVTVpVWVpMaGZlclBQNNIBpAFBVV95cUxPaVVRNHA3MGYwLXN1X2tUNS1aVnhuRldVcWZqNUx6UTBUWll2T2w1ZzFKUmVxYlowSFZCLURWQWlHM0pqem1kUFpRaE9taEhPbENESHZTMERzSWw1Y1FWY0RYVDBiQVlXbXhkVFNPeV9Ga3hsTXg3VG5wcFBLTU10WmtoM2tiMmYyUUN3WUdsbWZ1YW5FcHYya0s4Sjd2X1FuQzlqWg?oc=5",
+              "source": "Telediario",
+              "date": "2026-12-13",
+              "published_at": "2026-12-13T15:55:00Z",
+              "category": "Seguridad",
+              "borough": "Azcapotzalco",
+              "location": "Azcapotzalco (mencionada en el titular)",
+              "local_url": "/noticias/?id=c5ebda468b63dc8a884f&mes=2026-12",
+              "brief": {
+                "lead": "De acuerdo con Telediario, el titular publicado es: «Blanca Karen, fue asesinada en Azcapotzalco mientras intentaba escapar de su casa; familiares piden justicia». La información publicada por Telediario aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+                "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+                "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+              },
+              "photo": {
+                "id": "archivo_seguridad_002",
+                "kind": "representativa",
+                "url": "/assets/fotos/archivo_seguridad_002.jpg",
+                "category": "Seguridad",
+                "borough": "",
+                "topic": "Patrulla vecinal",
+                "keywords": [
+                  "Seguridad"
+                ],
+                "author": "Daniel Yonka",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Patrulla_vecinal.jpg"
+              }
+            }
+          ]
         },
         {
           "title": "Azcapotzalco trabajará “en unidad”: Nancy Núñez recibe coordinación de Morena",
@@ -1923,24 +1988,6 @@
           "borough": "Azcapotzalco",
           "location": "Azcapotzalco (mencionada en el titular)",
           "local_url": "/noticias/?id=7143b6fcbdf91e9b43b9&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con El Heraldo de México, el titular publicado es: «Nancy Núñez coordinará los comités de transformación de Morena para Azcapotzalco». La información publicada por El Heraldo de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "alcaldia_azcapotzalco",
-            "kind": "representativa",
-            "url": "/assets/alcaldias/azcapotzalco.jpg",
-            "category": "CDMX",
-            "borough": "Azcapotzalco",
-            "topic": "Parroquia de Santa Catarina, Azcapotzalco",
-            "author": "Ivan alcantara",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-            "source": "https://commons.wikimedia.org/wiki/File:PARROQUIA_DE_SANTA_CATARINA_%28AZCAPOTZALCO%29.jpg"
-          },
           "alternate_versions": [
             {
               "title": "Nancy Núñez coordinará los comités de transformación de Morena para Azcapotzalco",
@@ -1975,7 +2022,25 @@
                 "source": "https://commons.wikimedia.org/wiki/File:Avenida_Azcapotzalco.JPG"
               }
             }
-          ]
+          ],
+          "brief": {
+            "lead": "De acuerdo con El Heraldo de México, el titular publicado es: «Nancy Núñez coordinará los comités de transformación de Morena para Azcapotzalco». La información publicada por El Heraldo de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "alcaldia_azcapotzalco",
+            "kind": "representativa",
+            "url": "/assets/alcaldias/azcapotzalco.jpg",
+            "category": "CDMX",
+            "borough": "Azcapotzalco",
+            "topic": "Parroquia de Santa Catarina, Azcapotzalco",
+            "author": "Ivan alcantara",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:PARROQUIA_DE_SANTA_CATARINA_%28AZCAPOTZALCO%29.jpg"
+          }
         },
         {
           "title": "Nancy Núñez encabezará a Morena en Azcapotzalco rumbo a 2027",
@@ -2749,39 +2814,6 @@
             "license": "CC0",
             "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
             "source": "https://commons.wikimedia.org/wiki/File:Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_3018_(44612361952).jpg"
-          }
-        },
-        {
-          "title": "VIDEO//Fuerte incendio en bodega de Azcapotzalco levanta densa columna de humo visible en CDMX",
-          "description": "De acuerdo con Grupo Marmor, el titular publicado es: «VIDEO//Fuerte incendio en bodega de Azcapotzalco levanta densa columna de humo visible en CDMX». La información publicada por Grupo Marmor aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORVdmYll3WHk3aWIwWHgyc25adlRISHNTUXRhcTc5dHZxQU9PZEljVFdqTk4wbnJnODViX2I1d2NBOG9LX0xRSmZkeFNRcTNLaVdIa2o2VnQ4NGF0NDVMcnJuYkdzUC1tYTFCX21KMHpRbGpyTzZIWHVJUGhweXFKVTJiRzM1QTk0TXdQako3Z1UxT203YnZYb1BDbEZQWmRKMy1WdGtNNzdwS3dycWNORzBYOUNSOHV3SlJSX3AyMml3X2pPNzRqMGRWOHk?oc=5",
-          "source": "Grupo Marmor",
-          "date": "2026-12-09",
-          "published_at": "2026-12-09T23:26:09Z",
-          "category": "Seguridad",
-          "borough": "Azcapotzalco",
-          "location": "Azcapotzalco (mencionada en el titular)",
-          "local_url": "/noticias/?id=5ad54d6539757f7faefa&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con Grupo Marmor, el titular publicado es: «VIDEO//Fuerte incendio en bodega de Azcapotzalco levanta densa columna de humo visible en CDMX». La información publicada por Grupo Marmor aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
-            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "commons_75139350",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_3073_%2844661911521%29.jpg/960px-Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_3073_%2844661911521%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "category": "Seguridad",
-            "borough": "",
-            "topic": "Equipo de trabajo de los Bomberos CDMX IMG 3073 (44661911521)",
-            "keywords": [
-              "Bomberos Ciudad de México"
-            ],
-            "author": "Gobierno CDMX",
-            "license": "CC0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "https://commons.wikimedia.org/wiki/File:Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_3073_(44661911521).jpg"
           }
         }
       ]
@@ -11660,8 +11692,41 @@
     },
     {
       "name": "Tlalpan",
-      "count": 323,
+      "count": 324,
       "articles": [
+        {
+          "title": "Persecución Termina en Balacera en Calzada de Tlalpan, CDMX, ¿Qué Pasó?",
+          "description": "De acuerdo con N+, el titular publicado es: «Persecución Termina en Balacera en Calzada de Tlalpan, CDMX, ¿Qué Pasó?». La información publicada por N+ aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYnoyREREZVlFSHJhM2JCc1RYakpqY19RSExNbWF1anQ2LUdnZG5MdjVmWmVZSXgxM1I1SzdqOVk5Z1ZFOW93SHdXUUVjc1ZLd0ZXZm9KaTc2SkVzMjRaRlJENjVNcHZ3RHYtb1RlOG90YmdyMnlBVW5acWpXZmlsM3lRazNzWFhtekJXMEdnU2xNa2N5Yk9ZTEdhYlpHUUJLR1NRT2g4c0xwN1RZamVLY1pPcGMwY2t5ZTRQckNoU1Baa0RuU1VqclJIekdkWk54VTZTMHExZENqZw?oc=5",
+          "source": "N+",
+          "date": "2026-12-13",
+          "published_at": "2026-12-13T19:39:36Z",
+          "category": "Seguridad",
+          "borough": "Tlalpan",
+          "location": "Tlalpan (mencionada en el titular)",
+          "local_url": "/noticias/?id=1d67cd7dec0ce428aff0&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con N+, el titular publicado es: «Persecución Termina en Balacera en Calzada de Tlalpan, CDMX, ¿Qué Pasó?». La información publicada por N+ aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "archivo_seguridad_002",
+            "kind": "representativa",
+            "url": "/assets/fotos/archivo_seguridad_002.jpg",
+            "category": "Seguridad",
+            "borough": "",
+            "topic": "Patrulla vecinal",
+            "keywords": [
+              "Seguridad"
+            ],
+            "author": "Daniel Yonka",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Patrulla_vecinal.jpg"
+          }
+        },
         {
           "title": "Gaby Osorio encabezará la Defensa de la Transformación y la Soberanía Nacional en Tlalpan tras aventajar ampliamente en encuesta interna",
           "description": "De acuerdo con Diario Basta!, el titular publicado es: «Gaby Osorio encabezará la Defensa de la Transformación y la Soberanía Nacional en Tlalpan tras aventajar ampliamente en encuesta interna». La información publicada por Diario Basta! aborda un asunto que este portal clasifica como Gobierno. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -12650,68 +12715,6 @@
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
             "source": "https://commons.wikimedia.org/wiki/File:Animales_Bosque_de_Tlalpan_07.JPG"
           }
-        },
-        {
-          "title": "Anuncia Brugada 4 nuevas Utopías y 42 consultorios gratuitos en Tlalpan",
-          "description": "De acuerdo con Quadratín México, el titular publicado es: «Anuncia Brugada 4 nuevas Utopías y 42 consultorios gratuitos en Tlalpan». La información publicada por Quadratín México aborda un asunto que este portal clasifica como Gobierno. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM3llRnFPbzFmQ1BpUUpNc2FBZ2RCa2ViSEI5WjlHa1UxOUwteTY1M3ZaYnoxaF9jZmVsRXhKc09UU1lpTndzMy1tLVVab05OUzhiYUtDWHkzT1hjbjI1NG8yNHpDZ0NNSzFIMDBmWFBpYXUxdl9kYUdwOU5TV1U1VzRUZDBxTmRqSTBTc09KSXlOWmw3VEF6NDlvV1lPenVSSEJzZkxOZw?oc=5",
-          "source": "Quadratín México",
-          "date": "2026-12-05",
-          "published_at": "2026-12-06T03:12:00Z",
-          "category": "Gobierno",
-          "borough": "Tlalpan",
-          "location": "Tlalpan (mencionada en el titular)",
-          "local_url": "/noticias/?id=fb2a9bae2de6d8599a55&mes=2026-12",
-          "alternate_versions": [
-            {
-              "title": "Anuncia Brugada 4 nuevas Utopías y 42 consultorios gratuitos en Tlalpan",
-              "description": "De acuerdo con Quadratín México, el titular publicado es: «Anuncia Brugada 4 nuevas Utopías y 42 consultorios gratuitos en Tlalpan». La información publicada por Quadratín México aborda un asunto que este portal clasifica como Gobierno. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM3llRnFPbzFmQ1BpUUpNc2FBZ2RCa2ViSEI5WjlHa1UxOUwteTY1M3ZaYnoxaF9jZmVsRXhKc09UU1lpTndzMy1tLVVab05OUzhiYUtDWHkzT1hjbjI1NG8yNHpDZ0NNSzFIMDBmWFBpYXUxdl9kYUdwOU5TV1U1VzRUZDBxTmRqSTBTc09KSXlOWmw3VEF6NDlvV1lPenVSSEJzZkxOZw?oc=5",
-              "source": "Quadratín México",
-              "date": "2026-12-05",
-              "published_at": "2026-12-06T03:12:00Z",
-              "category": "Gobierno",
-              "borough": "Tlalpan",
-              "location": "Tlalpan (mencionada en el titular)",
-              "local_url": "/noticias/?id=fb2a9bae2de6d8599a55&mes=2026-12",
-              "brief": {
-                "lead": "De acuerdo con Quadratín México, el titular publicado es: «Anuncia Brugada 4 nuevas Utopías y 42 consultorios gratuitos en Tlalpan». La información publicada por Quadratín México aborda un asunto que este portal clasifica como Gobierno. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-                "context": "Las decisiones administrativas pueden influir en servicios, trámites y derechos; conviene conocer sus condiciones y a quiénes afectan.",
-                "pending": "Es indispensable consultar los acuerdos, comunicados o documentos oficiales antes de dar una medida por vigente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-              },
-              "photo": {
-                "id": "alcaldia_tlalpan",
-                "kind": "representativa",
-                "url": "/assets/alcaldias/tlalpan.jpg",
-                "category": "CDMX",
-                "borough": "Tlalpan",
-                "topic": "Quiosco de la plaza principal de Tlalpan",
-                "author": "farid estrada",
-                "license": "CC BY-SA 3.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Kiosko_plaza_de_la_constitucion%2C_tlapan.JPG"
-              }
-            }
-          ],
-          "brief": {
-            "lead": "De acuerdo con Quadratín México, el titular publicado es: «Anuncia Brugada 4 nuevas Utopías y 42 consultorios gratuitos en Tlalpan». La información publicada por Quadratín México aborda un asunto que este portal clasifica como Gobierno. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Las decisiones administrativas pueden influir en servicios, trámites y derechos; conviene conocer sus condiciones y a quiénes afectan.",
-            "pending": "Es indispensable consultar los acuerdos, comunicados o documentos oficiales antes de dar una medida por vigente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "alcaldia_tlalpan",
-            "kind": "representativa",
-            "url": "/assets/alcaldias/tlalpan.jpg",
-            "category": "CDMX",
-            "borough": "Tlalpan",
-            "topic": "Quiosco de la plaza principal de Tlalpan",
-            "author": "farid estrada",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Kiosko_plaza_de_la_constitucion%2C_tlapan.JPG"
-          }
         }
       ]
     },
@@ -13465,8 +13468,41 @@
     },
     {
       "name": "Xochimilco",
-      "count": 261,
+      "count": 262,
       "articles": [
+        {
+          "title": "Productores de Xochimilco cultivan más de 2 millones de Nochebuenas en CDMX",
+          "description": "De acuerdo con El Sol de México, el titular publicado es: «Productores de Xochimilco cultivan más de 2 millones de Nochebuenas en CDMX». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdmRva2h4ZVlQYUVEZFpUYkRnUjFIM1psckNDNndlTEZOWWVjYWpRTFNlbjloMmNzWVI0b0s3dTh4UWhHU1FjYXpqSHpYRVU1ekxIMVVaZmh0N29neHRGZ1M5dWZ5c1dqQjk0T0NTRXRyOExsMlBGNGxFTVkxUlUtTlRweDRIdWVnck1nV0NBaTd1Ty1GTUY5VWxoY2JoblptVzBCd0ZRdUNtb2lSNDdXWGVkV2lxWHVyQmc5RVJuY2I?oc=5",
+          "source": "El Sol de México",
+          "date": "2026-12-13",
+          "published_at": "2026-12-13T17:17:38Z",
+          "category": "CDMX",
+          "borough": "Xochimilco",
+          "location": "Xochimilco (mencionada en el titular)",
+          "local_url": "/noticias/?id=b7fc9bc5a778e02eb7c2&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con El Sol de México, el titular publicado es: «Productores de Xochimilco cultivan más de 2 millones de Nochebuenas en CDMX». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_99791802",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Paseo_en_trajinera_-_Xochimilco%2C_Ciudad_de_M%C3%A9xico.jpg/960px-Paseo_en_trajinera_-_Xochimilco%2C_Ciudad_de_M%C3%A9xico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "CDMX",
+            "borough": "",
+            "topic": "Paseo en trajinera - Xochimilco, Ciudad de México",
+            "keywords": [
+              "CDMX"
+            ],
+            "author": "Juan Carlos Fonseca Mata",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Paseo_en_trajinera_-_Xochimilco,_Ciudad_de_M%C3%A9xico.jpg"
+          }
+        },
         {
           "title": "¡Terror a bordo! Así se vivió una experiencia de leyendas y misterio en las trajineras de Xochimilco",
           "description": "De acuerdo con Chilango, el titular publicado es: «¡Terror a bordo! Así se vivió una experiencia de leyendas y misterio en las trajineras de Xochimilco». La información publicada por Chilango aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -14299,36 +14335,6 @@
             "license": "CC BY-SA 4.0",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
             "source": "https://commons.wikimedia.org/wiki/File:Coloridas_trajineras_en_Xochimilco,_Ciudad_de_M%C3%A9xico.jpg"
-          }
-        },
-        {
-          "title": "Ya hay nochebuenas en CDMX: Xochimilco alcanza producción histórica de más de 2 millones de la flor",
-          "description": "De acuerdo con El Sol de México, el titular publicado es: «Ya hay nochebuenas en CDMX: Xochimilco alcanza producción histórica de más de 2 millones de la flor». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVlFENENzTWQyaU1yNHBaX0pSZ201YVVjWGlUdHREUmhySEFwTmdHV3pWSEZYd0tPRkJDWmJSTGRYWEVnV2FGcTNic19PS2l4UXBvWUJFQ2ZlVVFOdHF3UnFQVWZ6WG0yOHBJYXZxT3Y2N1I1dlkwX2FqWW5nV2Nja28tdHk1Wlc1SmlmUGJPUGdoOXlHdC0yNFpHbmlZNTM2VzRyNnJRRGo0ci16RWFnaVNUT1hhU25kSUFvNnZNZC0?oc=5",
-          "source": "El Sol de México",
-          "date": "2026-11-28",
-          "published_at": "2026-11-28T08:55:30Z",
-          "category": "CDMX",
-          "borough": "Xochimilco",
-          "location": "Xochimilco (mencionada en el titular)",
-          "local_url": "/noticias/?id=00a7c678dbfbec556cf0&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con El Sol de México, el titular publicado es: «Ya hay nochebuenas en CDMX: Xochimilco alcanza producción histórica de más de 2 millones de la flor». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "alcaldia_xochimilco",
-            "kind": "representativa",
-            "url": "/assets/alcaldias/xochimilco.jpg",
-            "category": "CDMX",
-            "borough": "Xochimilco",
-            "topic": "Trajineras y canales de Xochimilco",
-            "author": "Xbauerx",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Trajineras_de_Xochimilco.jpg"
           }
         }
       ]
