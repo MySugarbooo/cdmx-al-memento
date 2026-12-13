@@ -186,6 +186,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Crear respaldo antes de cualquier cambio automático
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          backup_branch="backup/auto-news-${GITHUB_RUN_ID}"
+          git push origin "HEAD:refs/heads/${backup_branch}"
+          echo "Respaldo creado en ${backup_branch}"
       - name: Evitar actualizaciones programadas duplicadas
         id: schedule_guard
         run: python scripts/news_schedule_guard.py
