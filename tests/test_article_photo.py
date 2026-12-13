@@ -812,7 +812,7 @@ class EditorialArchiveSyncTests(unittest.TestCase):
     def test_security_story_does_not_use_unrelated_mobility_photo(self):
         root = Path(__file__).resolve().parents[1]
         feed = json.loads((root / "news.json").read_text(encoding="utf-8"))
-        item = next(item for item in feed["articles"] if item.get("local_url") == "/noticias/?id=859a8e8c73a7e7312cbe&mes=2026-12")
+        item = next(item for item in feed["articles"] if item.get("local_url") == "/noticias/?id=c5ebda468b63dc8a884f&mes=2026-12")
         self.assertEqual(item.get("category"), "Seguridad")
         self.assertNotEqual(item.get("photo", {}).get("category"), "Movilidad")
         self.assertNotIn("contexto_repartidores_motocicleta_cdmx", item.get("photo", {}).get("id", ""))
