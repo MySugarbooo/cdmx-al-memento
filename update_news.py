@@ -441,6 +441,10 @@ def category_by_headline(title, feed_category, source=""):
     """Corrige etiquetas RSS evidentes sin inventar ubicaciones o hechos."""
     normalized = fold(title)
     normalized_source = fold(source)
+    # Las iniciativas y controversias sobre regulación de rentas/vivienda son Gobierno,
+    # no Seguridad, aunque el RSS las haya incluido en un canal de seguridad.
+    if re.search(r"\b(?:ley de rentas|rentas justas|regular las rentas|regulacion de rentas|topar los alquileres|control de alquileres)\b", normalized):
+        return "Gobierno"
     if (re.search(r"\bafectaciones viales\b", normalized) and re.search(r"\b(?:protestas|rodadas|eventos masivos)\b", normalized)):
         return "Movilidad"
     if is_diario_morelos_mexico_acapulco_traffic({"title": title, "source": source}):
