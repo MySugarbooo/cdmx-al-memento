@@ -445,6 +445,10 @@ def category_by_headline(title, feed_category, source=""):
     # no Seguridad, aunque el RSS las haya incluido en un canal de seguridad.
     if re.search(r"\b(?:ley de rentas|rentas justas|regular las rentas|regulacion de rentas|topar los alquileres|control de alquileres)\b", normalized):
         return "Gobierno"
+    # El asunto central de un presupuesto o gasto público es gestión de Gobierno,
+    # aunque el titular mencione seguridad o movilidad como destino de los recursos.
+    if re.search(r"\b(?:presupuesto|presupuestal|paquete economico|gasto publico)\b", normalized):
+        return "Gobierno"
     if (re.search(r"\bafectaciones viales\b", normalized) and re.search(r"\b(?:protestas|rodadas|eventos masivos)\b", normalized)):
         return "Movilidad"
     if is_diario_morelos_mexico_acapulco_traffic({"title": title, "source": source}):
