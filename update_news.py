@@ -1990,9 +1990,10 @@ def build_homepage_feed(candidates):
             # una excepción no gráfica, como el reporte estadístico de denuncias.
             article.pop("sensitive_media", None)
         if not isinstance(photo, dict):
+            # Las noticias sensibles sin fotografía admisible permanecen en la
+            # hemeroteca, pero no se publican en el feed visible hasta contar
+            # con una imagen pertinente y acreditada.
             article.pop("photo", None)
-            if title_sensitive:
-                visible.append(article)
             continue
         photo_url = str(photo.get("url") or "")
         documented = (
