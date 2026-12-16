@@ -5357,3 +5357,24 @@ class RafaelCastroBasketballPhotoRegressionTests(unittest.TestCase):
         self.assertNotIn("Karol G", belinda_photo.get("topic", ""))
         self.assertNotIn("concierto", belinda_photo.get("topic", "").casefold())
 
+
+
+class IztapalapaPatrolPhotoCaptionRegressionTests(unittest.TestCase):
+    def test_archival_patrol_photo_caption_matches_iztapalapa_story_and_keeps_attribution(self):
+        catalog = json.loads(
+            (REPO_ROOT / "assets/fotos/contexto-tematico.json").read_text(encoding="utf-8")
+        )
+        photo = next(
+            item for item in catalog["photos"]
+            if item.get("id") == "contexto_patrullas_iztapalapa_denuncias"
+        )
+        self.assertIn("Iztapalapa", photo["topic"])
+        self.assertIn("agresión reportada en Iztapalapa", photo["topic"])
+        self.assertNotIn("Tlalpan", photo["topic"])
+        self.assertEqual(photo["kind"], "representativa")
+        self.assertEqual(photo["author"], "Gobierno de la Ciudad de México")
+        self.assertEqual(photo["license"], "CC BY 4.0")
+        self.assertEqual(
+            photo["source"],
+            "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_entrega_patrullas_Iztapalapa_02.jpg",
+        )
