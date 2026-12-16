@@ -447,7 +447,7 @@ def category_by_headline(title, feed_category, source=""):
         return "Gobierno"
     # El asunto central de un presupuesto o gasto público es gestión de Gobierno,
     # aunque el titular mencione seguridad o movilidad como destino de los recursos.
-    if re.search(r"\b(?:presupuesto|presupuestal|paquete economico|gasto publico)\b", normalized):
+    if re.search(r"\b(?:presupuesto|presupuestal|paquete economico|gasto publico)\b|\ba donde ira el dinero\b", normalized):
         return "Gobierno"
     if (re.search(r"\bafectaciones viales\b", normalized) and re.search(r"\b(?:protestas|rodadas|eventos masivos)\b", normalized)):
         return "Movilidad"
