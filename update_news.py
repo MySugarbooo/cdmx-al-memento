@@ -2006,13 +2006,9 @@ def build_homepage_feed(candidates):
         # decide si una noticia sin foto debe permanecer visible en portada.
         if sensitive and not documented:
             article.pop("photo", None)
-            if title_sensitive:
-                visible.append(article)
             continue
         if contextual and _photo_score(article, photo) < 0:
             article.pop("photo", None)
-            if title_sensitive:
-                visible.append(article)
             continue
         trusted_url = (
             photo_url.startswith("/assets/fotos/")
@@ -2030,8 +2026,6 @@ def build_homepage_feed(candidates):
         )
         if not valid_photo:
             article.pop("photo", None)
-            if title_sensitive:
-                visible.append(article)
             continue
         visible.append(article)
         used_photos.add(photo_url)
