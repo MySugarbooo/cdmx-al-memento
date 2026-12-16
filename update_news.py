@@ -1990,9 +1990,10 @@ def build_homepage_feed(candidates):
             # una excepción no gráfica, como el reporte estadístico de denuncias.
             article.pop("sensitive_media", None)
         if not isinstance(photo, dict):
+            # Las noticias sensibles sin fotografía admisible permanecen en la
+            # hemeroteca, pero no se publican en el feed visible hasta contar
+            # con una imagen pertinente y acreditada.
             article.pop("photo", None)
-            if title_sensitive:
-                visible.append(article)
             continue
         photo_url = str(photo.get("url") or "")
         documented = (
@@ -2005,13 +2006,9 @@ def build_homepage_feed(candidates):
         # decide si una noticia sin foto debe permanecer visible en portada.
         if sensitive and not documented:
             article.pop("photo", None)
-            if title_sensitive:
-                visible.append(article)
             continue
         if contextual and _photo_score(article, photo) < 0:
             article.pop("photo", None)
-            if title_sensitive:
-                visible.append(article)
             continue
         trusted_url = (
             photo_url.startswith("/assets/fotos/")
@@ -2029,8 +2026,6 @@ def build_homepage_feed(candidates):
         )
         if not valid_photo:
             article.pop("photo", None)
-            if title_sensitive:
-                visible.append(article)
             continue
         visible.append(article)
         used_photos.add(photo_url)

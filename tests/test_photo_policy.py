@@ -146,7 +146,7 @@ class NewsPhotoPolicyTests(unittest.TestCase):
             ARTICLE, title="Rescatan perros en un refugio de Tlalpan"
         )))
 
-    def test_homepage_feed_keeps_no_photo_stories_and_verified_event_images(self):
+    def test_homepage_feed_excludes_stories_without_admissible_photos(self):
         sensitive = dict(
             ARTICLE,
             title="Detienen a acusado de maltrato animal en Tlalpan",
@@ -188,8 +188,8 @@ class NewsPhotoPolicyTests(unittest.TestCase):
         with patch.object(update_news, "dedupe_homepage_events", side_effect=lambda items: items):
             feed = update_news.build_homepage_feed([sensitive, music, curated, verified])
 
-        self.assertEqual(len(feed), 2)
-        self.assertIn(sensitive, feed)
+        self.assertEqual(len(feed), 1)
+        self.assertNotIn(sensitive, feed)
         self.assertNotIn("photo", sensitive)
         self.assertNotIn(music, feed)
         self.assertNotIn("photo", music)
