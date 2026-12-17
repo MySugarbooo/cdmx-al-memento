@@ -3769,7 +3769,7 @@ def _photo_score(article, photo):
     if re.search(r"\b(?:salud|espacios? publicos?|utopias?|transporte)\b", headline) and "animales bosque de tlalpan" in context:
         return -10000
     # Una caída de monopatín es un suceso vial; fauna del Bosque de Tlalpan solo coincide por topónimo.
-    if re.search(r"\\b(?:monopatin|patin electrico|scooter)\\b", headline) and "animales bosque de tlalpan" in context:
+    if re.search(r"\b(?:monopatin|patin electrico|scooter)\b", headline) and "animales bosque de tlalpan" in context:
         return -10000
     # El CAR del Atlante es un centro de entrenamiento deportivo; la fauna del
     # Bosque de Tlalpan solo coincide por alcaldía y no representa la clausura.
