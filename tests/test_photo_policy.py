@@ -250,6 +250,49 @@ class NewsPhotoPolicyTests(unittest.TestCase):
         self.assertEqual(animal_article["photo"]["kind"], "hecho")
         self.assertTrue(animal_article["photo"]["verified"])
 
+    def test_atlante_closure_does_not_use_tlalpan_forest_animals(self):
+        article = dict(
+            ARTICLE,
+            title="Colocan Sellos de Clausura en CAR del Atlante en Tlalpan, CDMX",
+            category="CDMX",
+            borough="Tlalpan",
+        )
+        animals = dict(
+            context_photo("animales_bosque_tlalpan"),
+            topic="Animales Bosque de Tlalpan 06",
+            category="Alcaldías",
+            keywords=["Tlalpan Ciudad de México"],
+        )
+        sports = dict(
+            context_photo("entrenamiento_futbol"),
+            topic="Entrenamiento de futbol en cancha deportiva",
+            category="Cultura",
+            keywords=["futbol", "entrenamiento"],
+        )
+        self.assertLess(photos._photo_score(article, animals), 0)
+        self.assertGreaterEqual(photos._photo_score(article, sports), 0)
+
+    def test_indrive_story_does_not_use_patrol_procurement_photo(self):
+        article = dict(
+            ARTICLE,
+            title="Viajes por app en la Ciudad de México con inDrive: qué revisar antes del viaje",
+            category="Seguridad",
+        )
+        patrols = dict(
+            context_photo("patrullas_cuajimalpa"),
+            topic="Nuevas patrullas para Cuajimalpa 01",
+            category="Seguridad",
+            keywords=["Secretaría de Seguridad Ciudadana", "patrullas"],
+        )
+        app_vehicle = dict(
+            context_photo("indrive_vehicle"),
+            topic="Vehículo de plataforma de transporte por aplicación",
+            category="Seguridad",
+            keywords=["inDrive", "autos de plataforma"],
+        )
+        self.assertLess(photos._photo_score(article, patrols), 0)
+        self.assertGreaterEqual(photos._photo_score(article, app_vehicle), 0)
+
     def test_context_photo_matches_exact_metro_line_not_another_line(self):
         article = dict(ARTICLE, title="Usuarios del Metro caminan por la Línea 12", category="Metro")
         line_two = dict(context_photo("linea_2"), topic="Metro Línea 2 CDMX", category="Metro")
