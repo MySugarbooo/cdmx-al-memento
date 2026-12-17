@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 23:56 UTC",
+  "updated": "2026-12-17 01:10 UTC",
   "boroughs": [
     {
       "name": "La Magdalena Contreras",
@@ -50,27 +50,6 @@
           "borough": "La Magdalena Contreras",
           "location": "La Magdalena Contreras (mencionada en el titular)",
           "local_url": "/noticias/?id=caa7ab0d09e12a1fd23a&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con El Sol de México, el titular publicado es: «Pista de hielo gratis en La Magdalena Contreras: fechas, horarios y requisitos de la Villa Navideña». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "commons_109733607",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/MX_NS_LA_MAGDALENA_CONTRERAS_09.jpg/960px-MX_NS_LA_MAGDALENA_CONTRERAS_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "category": "Alcaldías",
-            "borough": "",
-            "topic": "MX NS LA MAGDALENA CONTRERAS 09",
-            "keywords": [
-              "Magdalena Contreras Ciudad de México"
-            ],
-            "author": "Secretaría de Cultura CDMX",
-            "license": "CC BY 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-            "source": "https://commons.wikimedia.org/wiki/File:MX_NS_LA_MAGDALENA_CONTRERAS_09.jpg"
-          },
           "alternate_versions": [
             {
               "title": "Pista de hielo gratis en La Magdalena Contreras: fechas, horarios y requisitos de la Villa Navideña",
@@ -105,7 +84,28 @@
                 "source": "https://commons.wikimedia.org/wiki/File:MX_NS_LA_MAGDALENA_CONTRERAS_09.jpg"
               }
             }
-          ]
+          ],
+          "brief": {
+            "lead": "De acuerdo con El Sol de México, el titular publicado es: «Pista de hielo gratis en La Magdalena Contreras: fechas, horarios y requisitos de la Villa Navideña». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_109733607",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/MX_NS_LA_MAGDALENA_CONTRERAS_09.jpg/960px-MX_NS_LA_MAGDALENA_CONTRERAS_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "Alcaldías",
+            "borough": "",
+            "topic": "MX NS LA MAGDALENA CONTRERAS 09",
+            "keywords": [
+              "Magdalena Contreras Ciudad de México"
+            ],
+            "author": "Secretaría de Cultura CDMX",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:MX_NS_LA_MAGDALENA_CONTRERAS_09.jpg"
+          }
         },
         {
           "title": "Pista de hielo gratis en Magdalena Contreras: horarios y requisitos",
@@ -1923,8 +1923,41 @@
     },
     {
       "name": "Azcapotzalco",
-      "count": 271,
+      "count": 272,
       "articles": [
+        {
+          "title": "Video | Así Roban Autopartes en la Colonia Clavería, Alcaldía Azcapotzalco, CDMX",
+          "description": "De acuerdo con N+, el titular publicado es: «Video | Así Roban Autopartes en la Colonia Clavería, Alcaldía Azcapotzalco, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLThrSTBUUTZya0l1TlJrQXFaa3lRaEtKd3lILTlyVk9mTTMxd3pSYnJsbGdES1EwTGU3YlJFYU4zdUI2M0xabk1CX21WLTdFVUpHNkZ6YlgzWU1LeHZqVG53WVZJZWg2T1Vidm5zeUZBeUctU0REbFZJZFZ5bHlYdHdfQ0Zfb0tmVGdkcXc3VDJ2d1BzalJvMUFlQkxXOU9YOTg0aHF2V1YzMm9YY2x2b28zWTVpYXhVUGtjNXZXNXhGYzZETXBZ?oc=5",
+          "source": "N+",
+          "date": "2026-12-16",
+          "published_at": "2026-12-17T00:47:08Z",
+          "category": "Seguridad",
+          "borough": "Azcapotzalco",
+          "location": "Azcapotzalco (mencionada en el titular)",
+          "local_url": "/noticias/?id=de9d1ad533265ab604f7&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con N+, el titular publicado es: «Video | Así Roban Autopartes en la Colonia Clavería, Alcaldía Azcapotzalco, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "archivo_seguridad_002",
+            "kind": "representativa",
+            "url": "/assets/fotos/archivo_seguridad_002.jpg",
+            "category": "Seguridad",
+            "borough": "",
+            "topic": "Patrulla vecinal",
+            "keywords": [
+              "Seguridad"
+            ],
+            "author": "Daniel Yonka",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Patrulla_vecinal.jpg"
+          }
+        },
         {
           "title": "3230: En la alcaldía Azcapotzalco, efectivos de la SSC detuvieron a un hombre en posesión de más de 40 dosis de aparente cocaína",
           "description": "De acuerdo con Secretaría de Seguridad Ciudadana de la CDMX, el titular publicado es: «3230: En la alcaldía Azcapotzalco, efectivos de la SSC detuvieron a un hombre en posesión de más de 40 dosis de aparente cocaína». La información publicada por Secretaría de Seguridad Ciudadana de la CDMX aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -2868,39 +2901,6 @@
             "license": "CC0",
             "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
             "source": "https://commons.wikimedia.org/wiki/File:Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_2987_(29724105797).jpg"
-          }
-        },
-        {
-          "title": "Incendio en Azcapotzalco consume seis vehículos en plena contingencia ambiental",
-          "description": "De acuerdo con 24-horas, el titular publicado es: «Incendio en Azcapotzalco consume seis vehículos en plena contingencia ambiental». La información publicada por 24-horas aborda un asunto que este portal clasifica como Medio Ambiente. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdkx6WUNoeXM4LVBueHNzTjJrWGg1dzVrdHhWUUx5UjQxOEQzeUVhcFhyRlV3QmNHSnE4VHhxZWtLZXI4azdES3lqUnkwUWdTaEtMTDJRc1VBYXJUWTNZZER5cjlvbTRyN1laTXJMVVBtQU1UWUJ1eXp5emJGb0JidDhiVU51UW1uSG1iWWw1TEt1VmxrdjY5ZWNYaktkNWVFNDRwdW5IVzE?oc=5",
-          "source": "24-horas",
-          "date": "2026-12-09",
-          "published_at": "2026-12-10T03:12:39Z",
-          "category": "Medio Ambiente",
-          "borough": "Azcapotzalco",
-          "location": "Azcapotzalco (mencionada en el titular)",
-          "local_url": "/noticias/?id=d4bd50c780d42c61cace&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con 24-horas, el titular publicado es: «Incendio en Azcapotzalco consume seis vehículos en plena contingencia ambiental». La información publicada por 24-horas aborda un asunto que este portal clasifica como Medio Ambiente. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "commons_75139319",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_2978_%2829724102917%29.jpg/960px-Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_2978_%2829724102917%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "category": "Seguridad",
-            "borough": "",
-            "topic": "Equipo de trabajo de los Bomberos CDMX IMG 2978 (29724102917)",
-            "keywords": [
-              "Bomberos Ciudad de México"
-            ],
-            "author": "Gobierno CDMX",
-            "license": "CC0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "https://commons.wikimedia.org/wiki/File:Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_2978_(29724102917).jpg"
           }
         }
       ]
@@ -8151,8 +8151,38 @@
     },
     {
       "name": "Iztapalapa",
-      "count": 386,
+      "count": 387,
       "articles": [
+        {
+          "title": "UAM destina 404 millones a 7 proyectos pese al paro en Iztapalapa",
+          "description": "De acuerdo con MILENIO, el titular publicado es: «UAM destina 404 millones a 7 proyectos pese al paro en Iztapalapa». La información publicada por MILENIO aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSng3Z3ZNR0hVWnhvUHFmTXpzNXo5SlpEVU9CWVRGQlR1a01HX3dPUnlLZGdrc2ZubkhOYXg3RWppN092NEdmOVBkZlZCWlpzMzlGZjhUUVFHenlBQmpndkFPbzA3Zk1JLXlvb1M1cDFTT2tmZ29VRlFRNnF0ZzVLMHFyb2E4WUJMMHl5bEpLcGMtaHF6b3VhTkxkQlNBaWfSAZ8BQVVfeXFMUEFjbDFkWWhUY2ZUU3NEOEpxRlJkeGlaaEVZa1F0ZElZSlZnaEc4aVNvbWlGY1V4bjExbVNySV96SVJadXlwZFBNNEFtX2NKQnRMV1NfUE5PSEltU08ybnhNeEViMWhCeXNGZDlrWnBmLXdsTnEzS184aTd0MmEzS25fNWMyT3Rkd2xhY3RYTkZRb2R4aGdLdXp0bzhXQjlz?oc=5",
+          "source": "MILENIO",
+          "date": "2026-12-16",
+          "published_at": "2026-12-17T00:49:56Z",
+          "category": "CDMX",
+          "borough": "Iztapalapa",
+          "location": "Iztapalapa (mencionada en el titular)",
+          "local_url": "/noticias/?id=5606acc65e60d0bcb778&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con MILENIO, el titular publicado es: «UAM destina 404 millones a 7 proyectos pese al paro en Iztapalapa». La información publicada por MILENIO aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "alcaldia_iztapalapa",
+            "kind": "representativa",
+            "url": "/assets/alcaldias/iztapalapa.jpg",
+            "category": "CDMX",
+            "borough": "Iztapalapa",
+            "topic": "Vista de Iztapalapa desde el Cerro de la Estrella",
+            "author": "Secretaría de Cultura Ciudad de México from México",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:MX_MM_MUSEO_CERRO_DE_LA_ESTRELLA_%2849522225751%29.jpg"
+          }
+        },
         {
           "title": "Localizan a Adulto Mayor sin Vida dentro de Departamento en Juan Escutia, Iztapalapa, CDMX",
           "description": "De acuerdo con N+, el titular publicado es: «Localizan a Adulto Mayor sin Vida dentro de Departamento en Juan Escutia, Iztapalapa, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -8171,17 +8201,52 @@
             "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
           },
           "photo": {
-            "id": "alcaldia_iztapalapa",
+            "id": "commons_20284563",
             "kind": "representativa",
-            "url": "/assets/alcaldias/iztapalapa.jpg",
-            "category": "CDMX",
-            "borough": "Iztapalapa",
-            "topic": "Vista de Iztapalapa desde el Cerro de la Estrella",
-            "author": "Secretaría de Cultura Ciudad de México from México",
-            "license": "CC BY 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-            "source": "https://commons.wikimedia.org/wiki/File:MX_MM_MUSEO_CERRO_DE_LA_ESTRELLA_%2849522225751%29.jpg"
-          }
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Metro_Iztapalapa_02.jpg/960px-Metro_Iztapalapa_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "Alcaldías",
+            "borough": "",
+            "topic": "Metro Iztapalapa 02",
+            "keywords": [
+              "Iztapalapa Ciudad de México"
+            ],
+            "author": "GAED",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Metro_Iztapalapa_02.jpg"
+          },
+          "alternate_versions": [
+            {
+              "title": "Localizan a Adulto Mayor sin Vida dentro de Departamento en Juan Escutia, Iztapalapa, CDMX",
+              "description": "De acuerdo con N+, el titular publicado es: «Localizan a Adulto Mayor sin Vida dentro de Departamento en Juan Escutia, Iztapalapa, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNEZFQ2VCbk9GSlZ2bkxPRWMwYnVzM2xING83YUt4WjdLSzZfOG1NZTlpTzBnZnJDOXNoV1hJeThKZkxBbXg1QW1aX0U5a3FQZUFaVjlQNWN6TUJJbkI5c3NvcnhrSVVubVZzaFo3aUR1QnlYZEZ1V1ZjRzFVelVwMjgxTkRELWRtdGpVVU1zVXFHbmFOWGJMY3NCTWpEa1JkbEctQWhaUkJ0QmJoREw1R3J2MGhoUS1yY19XZkc1OWU5WnZRX0tVbFlxR1d1Y0Q5em1xSWpxc192RWJvUFc4?oc=5",
+              "source": "N+",
+              "date": "2026-12-16",
+              "published_at": "2026-12-16T22:31:41Z",
+              "category": "CDMX",
+              "borough": "Iztapalapa",
+              "location": "Iztapalapa (mencionada en el titular)",
+              "local_url": "/noticias/?id=8bb46dfea9d03277fa37&mes=2026-12",
+              "brief": {
+                "lead": "De acuerdo con N+, el titular publicado es: «Localizan a Adulto Mayor sin Vida dentro de Departamento en Juan Escutia, Iztapalapa, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+                "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+                "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+              },
+              "photo": {
+                "id": "alcaldia_iztapalapa",
+                "kind": "representativa",
+                "url": "/assets/alcaldias/iztapalapa.jpg",
+                "category": "CDMX",
+                "borough": "Iztapalapa",
+                "topic": "Vista de Iztapalapa desde el Cerro de la Estrella",
+                "author": "Secretaría de Cultura Ciudad de México from México",
+                "license": "CC BY 2.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:MX_MM_MUSEO_CERRO_DE_LA_ESTRELLA_%2849522225751%29.jpg"
+              }
+            }
+          ]
         },
         {
           "title": "Congreso aprueba 59,904 mdp para presupuesto de alcaldías en CDMX en 2027; Iztapalapa lidera asignación",
@@ -8275,27 +8340,6 @@
           "borough": "Iztapalapa",
           "location": "Iztapalapa (mencionada en el titular)",
           "local_url": "/noticias/?id=c09325581135ea5051f4&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con Capital CDMX, el titular publicado es: «Iztapalapa declara 2027 como el Año del Fuego Nuevo y adopta principios de inclusión». La información publicada por Capital CDMX aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "commons_20284563",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Metro_Iztapalapa_02.jpg/960px-Metro_Iztapalapa_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "category": "Alcaldías",
-            "borough": "",
-            "topic": "Metro Iztapalapa 02",
-            "keywords": [
-              "Iztapalapa Ciudad de México"
-            ],
-            "author": "GAED",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Metro_Iztapalapa_02.jpg"
-          },
           "alternate_versions": [
             {
               "title": "Iztapalapa declara 2027 como el Año del Fuego Nuevo y adopta principios de inclusión",
@@ -8327,7 +8371,28 @@
                 "source": "https://commons.wikimedia.org/wiki/File:MX_MM_MUSEO_CERRO_DE_LA_ESTRELLA_%2849522225751%29.jpg"
               }
             }
-          ]
+          ],
+          "brief": {
+            "lead": "De acuerdo con Capital CDMX, el titular publicado es: «Iztapalapa declara 2027 como el Año del Fuego Nuevo y adopta principios de inclusión». La información publicada por Capital CDMX aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_20284563",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Metro_Iztapalapa_02.jpg/960px-Metro_Iztapalapa_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "Alcaldías",
+            "borough": "",
+            "topic": "Metro Iztapalapa 02",
+            "keywords": [
+              "Iztapalapa Ciudad de México"
+            ],
+            "author": "GAED",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Metro_Iztapalapa_02.jpg"
+          }
         },
         {
           "title": "Intento de Asalto a Tráiler Deja Chofer Grave en Iztapalapa, CDMX",
@@ -9101,42 +9166,6 @@
             "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
             "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
             "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          }
-        },
-        {
-          "title": "Aseguran 10 Toneladas de Autopartes tras Cateos en Iztapalapa, CDMX; Hay un Detenido",
-          "description": "De acuerdo con N+, el titular publicado es: «Aseguran 10 Toneladas de Autopartes tras Cateos en Iztapalapa, CDMX; Hay un Detenido». La información publicada por N+ aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRjFmMWR6SVpWMHlVWXBZUXJwTUUxMXRJYU5DMzFsaXVpbVVpWkhhX2paS2o1dENab2gwU1ZLQ2dZV2pUTnFqN1RtX2R6ZzFsbVowVktOVTJHOHVLRkJFa0cwMjhoS21QOGR3UFFSRkJxcFJXWk1seUdFNHFxcDk1UkNxOG94ajNDUjFLQm04enVsRmxZeUM1c1RkQmRzVFBmZEd3Nkl4Ry1lT09jQjBNcHkxOFlvTUlEa1BmRHFPNTVIOGJUZlpEN0ZTWU9hc1VPLW5rRFJsVGZXYUl0U2ZZN1l3?oc=5",
-          "source": "N+",
-          "date": "2026-12-11",
-          "published_at": "2026-12-11T15:13:16Z",
-          "category": "Seguridad",
-          "borough": "Iztapalapa",
-          "location": "Iztapalapa (mencionada en el titular)",
-          "local_url": "/noticias/?id=79d5f42f0c4d75c5b1ac&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con N+, el titular publicado es: «Aseguran 10 Toneladas de Autopartes tras Cateos en Iztapalapa, CDMX; Hay un Detenido». La información publicada por N+ aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
-            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "contexto_patrullas_iztapalapa_denuncias",
-            "kind": "representativa",
-            "url": "/assets/fotos/archivo_seguridad_011.jpg",
-            "category": "Seguridad",
-            "borough": "",
-            "topic": "Patrullas en Iztapalapa, foto de archivo; representa seguridad pública, no documenta el secuestro reportado en Tlalpan.",
-            "keywords": [
-              "Iztapalapa",
-              "patrullas",
-              "seguridad",
-              "denuncias"
-            ],
-            "author": "Gobierno de la Ciudad de México",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_entrega_patrullas_Iztapalapa_02.jpg"
           }
         }
       ]
@@ -10052,8 +10081,38 @@
     },
     {
       "name": "Milpa Alta",
-      "count": 108,
+      "count": 109,
       "articles": [
+        {
+          "title": "Las carreteras de los pueblos originarios de CDMX serán renovadas: Clara Brugada arranca obras en Milpa Alta",
+          "description": "De acuerdo con Tus Buenas Noticias, el titular publicado es: «Las carreteras de los pueblos originarios de CDMX serán renovadas: Clara Brugada arranca obras en Milpa Alta». La información publicada por Tus Buenas Noticias aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0dQb3BKTkhhdWF5UnlYODlIelB5ZTNRQlppNzd0TGkybmRfRGVmLTZDNWxPU1ZZZGwxQlB5c1ZPSF9uVmlnSkJmaWdUNnItS2FjWUxYd25GeTdBV1VsNWtqVjQxck9xLU9YZ0J2b3dvWGV4WkJWWVBUaVRfT3VrTDd0ODMzSlVYTkcwc0tFSUtMdi1GREx3M1FoTjk0dVNFVTlXQW5UalRpOHpIZVNoQXc3bnhXSzQzRzhjdU9fcFpqdnfSAcgBQVVfeXFMTzhscVdPNWZ1ZldoQjc2aFo4UmV6Y3FaM2dHcHlBcHUxVElpY2xPZDFMTHh5dXNOVGNMbE5nRUZZeXZBbVFtZW05M0tldlhsN2NVMVk4Rk9SMGZvNzVQb19ZZkpCRzdGdk5DLVdiU01NZnA1Sml0VS1NdGFQVWFTbHF1bUFPWXJzNTZjcXBBcG4ySjhNNUZQWjYyZFhMN3R3WVFBb3dLY3dRbG5BYmxHMWtEUlVFU3dIOVY5WklZX1c0R3hDUGlMaEg?oc=5",
+          "source": "Tus Buenas Noticias",
+          "date": "2026-12-16",
+          "published_at": "2026-12-16T21:15:00Z",
+          "category": "CDMX",
+          "borough": "Milpa Alta",
+          "location": "Milpa Alta (mencionada en el titular)",
+          "local_url": "/noticias/?id=ab50f7b70bf5eb90fe6e&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con Tus Buenas Noticias, el titular publicado es: «Las carreteras de los pueblos originarios de CDMX serán renovadas: Clara Brugada arranca obras en Milpa Alta». La información publicada por Tus Buenas Noticias aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "alcaldia_milpa-alta",
+            "kind": "representativa",
+            "url": "/assets/alcaldias/milpa-alta.jpg",
+            "category": "CDMX",
+            "borough": "Milpa Alta",
+            "topic": "Villa Milpa Alta y su entorno rural",
+            "author": "Comisión Mexicana de Filmaciones from México D. F., México",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Villa_Milpa_Alta%2C_Ciudad_de_M%C3%A9xico_%2832886264042%29.jpg"
+          }
+        },
         {
           "title": "CBM ARRANCA REPAVIMENTACIÓN DE 81 KILÓMETROS DE CAMINOS EN PUEBLOS ORIGINARIOS; BENEFICIARÁ A MILPA ALTA Y OTRAS TRES ALCALDÍAS",
           "description": "De acuerdo con CDMX, el titular publicado es: «CBM ARRANCA REPAVIMENTACIÓN DE 81 KILÓMETROS DE CAMINOS EN PUEBLOS ORIGINARIOS; BENEFICIARÁ A MILPA ALTA Y OTRAS TRES ALCALDÍAS». La información publicada por CDMX aborda un asunto que este portal clasifica como Gobierno. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -11030,24 +11089,6 @@
             "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
             "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
           }
-        },
-        {
-          "title": "Comuneros impiden desalojo en Villa Milpa Alta; tocaron campanas y quemaron llantas",
-          "description": "De acuerdo con López-Dóriga Digital, el titular publicado es: «Comuneros impiden desalojo en Villa Milpa Alta; tocaron campanas y quemaron llantas». La información publicada por López-Dóriga Digital aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdzNvSlRMTHRTTmQ4X2Y4WUNRMEl1alYtNU45VDJ0OE5iUk5naWo3VzVnY2VfZ3Z4TUd1Rk9hQmI3QWROeUlsY3RMcGFOdmVEZWZaMjd4LUlXbXF3Q3RWQlROZ1VMMU1ReHpHOWNhT3ItUGdpc2FMY1FaYzdibWdlRmtjMWJrUV9YLXY0ek52eDhtdUQ3eHV4a1RjeWlhU1loOE11NW5aWWF1MGtUTWxvOA?oc=5",
-          "source": "López-Dóriga Digital",
-          "date": "2026-11-26",
-          "published_at": "2026-11-26T13:33:33Z",
-          "category": "CDMX",
-          "borough": "Milpa Alta",
-          "location": "Milpa Alta (mencionada en el titular)",
-          "local_url": "/noticias/?id=b4d5b15dda42ed887c56&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con López-Dóriga Digital, el titular publicado es: «Comuneros impiden desalojo en Villa Milpa Alta; tocaron campanas y quemaron llantas». La información publicada por López-Dóriga Digital aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          }
         }
       ]
     },
@@ -11142,27 +11183,6 @@
           "borough": "Tláhuac",
           "location": "Tláhuac (mencionada en el titular)",
           "local_url": "/noticias/?id=c9e726ac8b114639e898&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con El Momento Nacional, el titular publicado es: «precio kilo de romeritos Central de Abasto CDMX Tláhuac Navidad 2026». La información publicada por El Momento Nacional aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "commons_74605841",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/MEX_ED_OBRA_DE_CACHETITO_%2820110558808%29.jpg/960px-MEX_ED_OBRA_DE_CACHETITO_%2820110558808%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "category": "Servicios",
-            "borough": "",
-            "topic": "MEX ED OBRA DE CACHETITO (20110558808)",
-            "keywords": [
-              "Obras públicas Ciudad de México"
-            ],
-            "author": "Secretaría de Cultura Ciudad de México from México",
-            "license": "CC BY-SA 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-            "source": "https://commons.wikimedia.org/wiki/File:MEX_ED_OBRA_DE_CACHETITO_(20110558808).jpg"
-          },
           "alternate_versions": [
             {
               "title": "precio kilo de romeritos Central de Abasto CDMX Tláhuac Navidad 2026",
@@ -11202,7 +11222,28 @@
                 "source": "https://commons.wikimedia.org/wiki/File:Tl%C3%A1huac-Plaza_central.JPG"
               }
             }
-          ]
+          ],
+          "brief": {
+            "lead": "De acuerdo con El Momento Nacional, el titular publicado es: «precio kilo de romeritos Central de Abasto CDMX Tláhuac Navidad 2026». La información publicada por El Momento Nacional aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_74605841",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/MEX_ED_OBRA_DE_CACHETITO_%2820110558808%29.jpg/960px-MEX_ED_OBRA_DE_CACHETITO_%2820110558808%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "Servicios",
+            "borough": "",
+            "topic": "MEX ED OBRA DE CACHETITO (20110558808)",
+            "keywords": [
+              "Obras públicas Ciudad de México"
+            ],
+            "author": "Secretaría de Cultura Ciudad de México from México",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:MEX_ED_OBRA_DE_CACHETITO_(20110558808).jpg"
+          }
         },
         {
           "title": "Bloquen Avenida Tláhuac por Desaparición de Ámbar Sophia Yamileth Cantero Saavedra, CDMX",
@@ -13027,21 +13068,41 @@
         },
         {
           "title": "Metro CDMX realizará trabajos de modernización y seguridad en Pantitlán con la Terminal 2 del AICM",
-          "description": "De acuerdo con La Silla Rota, el titular publicado es: «Metro CDMX realizará trabajos de modernización y seguridad en Pantitlán con la Terminal 2 del AICM». La información publicada por La Silla Rota aborda un asunto que este portal clasifica como Metro. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "description": "De acuerdo con La Silla Rota, el titular publicado es: «Metro CDMX realizará trabajos de modernización y seguridad en Pantitlán con la Terminal 2 del AICM». La información publicada por La Silla Rota aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYXJCVE5SUlFDMm1FVlRrZ3NKcks3ampIZHJrUWZCVzdxQ0pYOVZKRTdza0MxQmlUN0lReDVIVHVCbU12LWJaRFJCY1RHbXB2c092Zk95eFRHSFRZZU4wak0ta2x3b1lmVnhXYW5VczNQcERsUVhXd2xOckpwSmJDTUJtVFE3ZWFwbDc4S1B1djlocWF3Q0FWVzExamdHRVZaVkNyMUNld1FvbTJKaE1DUS1yVlJqVEhnREdsT0Vfc2I?oc=5",
           "source": "La Silla Rota",
           "date": "2026-12-16",
           "published_at": "2026-12-16T23:42:32Z",
-          "category": "Metro",
+          "category": "Seguridad",
           "borough": "Venustiano Carranza",
           "location": "Aeropuerto Internacional de la Ciudad de México (AICM), Venustiano Carranza",
           "local_url": "/noticias/?id=239353dc0a0c5217a5f2&mes=2026-12",
           "brief": {
-            "lead": "De acuerdo con La Silla Rota, el titular publicado es: «Metro CDMX realizará trabajos de modernización y seguridad en Pantitlán con la Terminal 2 del AICM». La información publicada por La Silla Rota aborda un asunto que este portal clasifica como Metro. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Los cambios en este sistema pueden afectar los horarios, las conexiones y la planeación de los viajes cotidianos.",
-            "pending": "El estado operativo, las estaciones y las alternativas de traslado deben comprobarse en los avisos actuales del Metro. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "lead": "De acuerdo con La Silla Rota, el titular publicado es: «Metro CDMX realizará trabajos de modernización y seguridad en Pantitlán con la Terminal 2 del AICM». La información publicada por La Silla Rota aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
             "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          }
+          },
+          "alternate_versions": [
+            {
+              "title": "Metro CDMX realizará trabajos de modernización y seguridad en Pantitlán con la Terminal 2 del AICM",
+              "description": "De acuerdo con La Silla Rota, el titular publicado es: «Metro CDMX realizará trabajos de modernización y seguridad en Pantitlán con la Terminal 2 del AICM». La información publicada por La Silla Rota aborda un asunto que este portal clasifica como Metro. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYXJCVE5SUlFDMm1FVlRrZ3NKcks3ampIZHJrUWZCVzdxQ0pYOVZKRTdza0MxQmlUN0lReDVIVHVCbU12LWJaRFJCY1RHbXB2c092Zk95eFRHSFRZZU4wak0ta2x3b1lmVnhXYW5VczNQcERsUVhXd2xOckpwSmJDTUJtVFE3ZWFwbDc4S1B1djlocWF3Q0FWVzExamdHRVZaVkNyMUNld1FvbTJKaE1DUS1yVlJqVEhnREdsT0Vfc2I?oc=5",
+              "source": "La Silla Rota",
+              "date": "2026-12-16",
+              "published_at": "2026-12-16T23:42:32Z",
+              "category": "Metro",
+              "borough": "Venustiano Carranza",
+              "location": "Aeropuerto Internacional de la Ciudad de México (AICM), Venustiano Carranza",
+              "local_url": "/noticias/?id=239353dc0a0c5217a5f2&mes=2026-12",
+              "brief": {
+                "lead": "De acuerdo con La Silla Rota, el titular publicado es: «Metro CDMX realizará trabajos de modernización y seguridad en Pantitlán con la Terminal 2 del AICM». La información publicada por La Silla Rota aborda un asunto que este portal clasifica como Metro. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+                "context": "Los cambios en este sistema pueden afectar los horarios, las conexiones y la planeación de los viajes cotidianos.",
+                "pending": "El estado operativo, las estaciones y las alternativas de traslado deben comprobarse en los avisos actuales del Metro. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+              }
+            }
+          ]
         },
         {
           "title": "Metro remodela estación Pantitlán para construir un parque y reforzar seguridad con la Terminal 2 del AICM",
