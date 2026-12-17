@@ -826,6 +826,11 @@ class EditorialArchiveSyncTests(unittest.TestCase):
             self.assertNotEqual(item.get("photo", {}).get("category"), "Movilidad")
             self.assertNotIn("contexto_repartidores_motocicleta_cdmx", item.get("photo", {}).get("id", ""))
 
+    def test_eje_central_blockage_is_classified_as_mobility(self):
+        from update_news import category_by_headline
+        title = "¿Sigue Bloqueo en Eje Central Hoy? Revisa Dónde Hay Cierres en CDMX"
+        self.assertEqual(category_by_headline(title, "Seguridad", "N+"), "Movilidad")
+
 if __name__ == "__main__":
     unittest.main()
 
