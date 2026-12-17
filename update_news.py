@@ -441,6 +441,9 @@ def category_by_headline(title, feed_category, source=""):
     """Corrige etiquetas RSS evidentes sin inventar ubicaciones o hechos."""
     normalized = fold(title)
     normalized_source = fold(source)
+    # Los bloqueos y cierres en Eje Central son incidencias de movilidad, no seguridad.
+    if re.search(r"\b(?:bloqueos?|cierres?)\b", normalized) and re.search(r"\beje central\b", normalized):
+        return "Movilidad"
     # Las iniciativas y controversias sobre regulación de rentas/vivienda son Gobierno,
     # no Seguridad, aunque el RSS las haya incluido en un canal de seguridad.
     if re.search(r"\b(?:ley de rentas|rentas justas|regular las rentas|regulacion de rentas|topar los alquileres|control de alquileres)\b", normalized):
