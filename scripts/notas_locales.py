@@ -3768,6 +3768,13 @@ def _photo_score(article, photo):
         return -10000
     if re.search(r"\b(?:salud|espacios? publicos?|utopias?|transporte)\b", headline) and "animales bosque de tlalpan" in context:
         return -10000
+    # Los bloqueos viales en CDMX no deben ilustrarse con una autopista ubicada en Guerrero.
+    if (
+        re.search(r"\b(?:bloqueos?|cierres? viales?|afectaciones? viales?)\b", headline)
+        and re.search(r"\b(?:estudiantes? de la uam|uam)\b", headline)
+        and re.search(r"\b(?:autopista del sol|mexico acapulco|guerrero)\b", context)
+    ):
+        return -10000
     # Una caída de monopatín es un suceso vial; fauna del Bosque de Tlalpan solo coincide por topónimo.
     if re.search(r"\b(?:monopatin|patin electrico|scooter)\b", headline) and "animales bosque de tlalpan" in context:
         return -10000
