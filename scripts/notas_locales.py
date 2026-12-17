@@ -3778,8 +3778,10 @@ def _photo_score(article, photo):
         r"\b(?:atlante|futbol|cancha|entrenamiento|centro deportivo|instalaciones deportivas)\b",
         context,
     ))
-    if atlante_training_story and not atlante_training_photo:
-        return -10000
+    if atlante_training_story:
+        # Un contexto deportivo genérico es admisible como imagen representativa;
+        # fauna que solo coincide por alcaldía queda expresamente descartada.
+        return 5000 if atlante_training_photo else -10000
     # La primera infancia y la educación inicial requieren contexto de un CENDI;
     # no usar registros hidráulicos ni aulas de educación media como sustitutos.
     early_childhood_story = bool(re.search(
