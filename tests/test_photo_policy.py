@@ -272,6 +272,27 @@ class NewsPhotoPolicyTests(unittest.TestCase):
         self.assertLess(photos._photo_score(article, animals), 0)
         self.assertGreaterEqual(photos._photo_score(article, sports), 0)
 
+    def test_atlante_closure_headline_rejects_unrelated_downtown_photo(self):
+        article = dict(
+            ARTICLE,
+            title="Gobierno de la CDMX explica las razones para clausurar las instalaciones del Atlante",
+            category="Seguridad",
+        )
+        downtown = dict(
+            context_photo("calle_madero"),
+            topic="Calle Francisco I. Madero de la Ciudad de México, con el Palacio Nacional al fondo",
+            category="CDMX",
+            keywords=["Centro Histórico", "Ciudad de México"],
+        )
+        sports = dict(
+            context_photo("entrenamiento_futbol"),
+            topic="Entrenamiento de futbol en cancha deportiva",
+            category="CDMX",
+            keywords=["futbol", "entrenamiento", "cancha"],
+        )
+        self.assertLess(photos._photo_score(article, downtown), 0)
+        self.assertGreaterEqual(photos._photo_score(article, sports), 0)
+
     def test_indrive_story_does_not_use_patrol_procurement_photo(self):
         article = dict(
             ARTICLE,
