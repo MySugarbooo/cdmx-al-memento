@@ -887,5 +887,20 @@ class NewsPhotoPolicyTests(unittest.TestCase):
         self.assertEqual(article["photo"]["kind"], "representativa")
         self.assertEqual(stats["assigned"], 1)
 
+    def test_tlalpan_monopatin_fatality_rejects_forest_animals_photo(self):
+        article = dict(
+            ARTICLE,
+            title="Muere hombre al caer de su monopatín en Tlalpan",
+            category="Seguridad",
+            borough="Tlalpan",
+        )
+        animals = dict(
+            context_photo("animales_bosque_tlalpan"),
+            topic="Animales Bosque de Tlalpan 08",
+            category="Alcaldías",
+            keywords=["Tlalpan Ciudad de México"],
+        )
+        self.assertLess(photos._photo_score(article, animals), 0)
+
 if __name__ == "__main__":
     unittest.main()
