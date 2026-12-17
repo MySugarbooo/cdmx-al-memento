@@ -266,7 +266,7 @@ class NewsPhotoPolicyTests(unittest.TestCase):
         sports = dict(
             context_photo("entrenamiento_futbol"),
             topic="Entrenamiento de futbol en cancha deportiva",
-            category="Cultura",
+            category="CDMX",
             keywords=["futbol", "entrenamiento"],
         )
         self.assertLess(photos._photo_score(article, animals), 0)
