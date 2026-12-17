@@ -456,6 +456,28 @@ class NewsPhotoPolicyTests(unittest.TestCase):
         self.assertEqual(article["photo"]["kind"], "representativa")
         self.assertEqual(stats["assigned"], 1)
 
+    def test_cdmx_uam_blockades_reject_guerrero_autopista_photo(self):
+        article = dict(
+            ARTICLE,
+            title="Bloqueos de estudiantes de la UAM colapsan calles de CDMX hoy",
+            category="Movilidad",
+        )
+        guerrero = dict(
+            context_photo("autopista_sol"),
+            topic="Paisaje de la Autopista del Sol en Guerrero",
+            category="Movilidad",
+            keywords=["carretera", "tráfico", "Guerrero", "México-Acapulco"],
+        )
+        cdmx_traffic = dict(
+            context_photo("trafico_cdmx"),
+            topic="Tráfico vehicular en una avenida de Ciudad de México",
+            category="Movilidad",
+            keywords=["tráfico", "avenidas", "CDMX"],
+        )
+
+        self.assertLess(photos._photo_score(article, guerrero), 0)
+        self.assertGreaterEqual(photos._photo_score(article, cdmx_traffic), 0)
+
     def test_subject_outranks_generic_category_or_unrelated_picture(self):
         examples = (
             ("Desfile de Catrinas en el Zócalo de CDMX", "Cultura",
