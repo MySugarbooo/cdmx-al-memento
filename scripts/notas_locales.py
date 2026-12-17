@@ -3544,7 +3544,7 @@ STRICT_PHOTO_TOPICS = (
      r"\b(?:perritos?|perros?|mascotas?|caninos?|animales?|veterinaria)\b"),
     (r"\b(?:ejecutan|ejecutad\w*|ejecucion|matan|balazos|asesinan|homicidio|condenad[oa]s?|condenan|prision|delitos? contra)\b",
      r"\b(?:fiscalia|justicia|tribunal|juzgado|penitenciario|prision|ministerio publico|investigacion penal|policias?|patrullas?|operativo policial)\b"),
-    (r"\b(?:carecen de agua|sin agua|falta de agua|suspension de agua|corte de agua|desabasto de agua|tandeo)\b",
+    (r"\b(?:baja presion de agua|carecen de agua|sin agua|falta de agua|suspension de agua|corte de agua|desabasto de agua|tandeo)\b",
      r"\b(?:agua potable|tuberias?|acueducto|pozo|abastecimiento|red hidraulica|cisterna|pipas?|grifos?|suministro de agua)\b"),
     (r"\b(?:fallece motociclista|muere motociclista|motociclistas? fallecidos?)\b",
      r"\b(?:motos?|motocicletas?|carretera|vialidad|trafico|transito|vehicular)\b"),
