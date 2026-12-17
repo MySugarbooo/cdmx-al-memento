@@ -3771,7 +3771,7 @@ def _photo_score(article, photo):
     # El CAR del Atlante es un centro de entrenamiento deportivo; la fauna del
     # Bosque de Tlalpan solo coincide por alcaldía y no representa la clausura.
     atlante_training_story = bool(re.search(
-        r"\b(?:car del atlante|centro de alto rendimiento del atlante|atlante.{0,40}centro de alto rendimiento)\b",
+        r"\b(?:car del atlante|centro de alto rendimiento del atlante|atlante.{0,60}centro de alto rendimiento|clausur.{0,60}atlante|atlante.{0,60}clausur)\b",
         headline,
     ))
     atlante_training_photo = bool(re.search(
