@@ -3768,6 +3768,18 @@ def _photo_score(article, photo):
         return -10000
     if re.search(r"\b(?:salud|espacios? publicos?|utopias?|transporte)\b", headline) and "animales bosque de tlalpan" in context:
         return -10000
+    # El CAR del Atlante es un centro de entrenamiento deportivo; la fauna del
+    # Bosque de Tlalpan solo coincide por alcaldía y no representa la clausura.
+    atlante_training_story = bool(re.search(
+        r"\b(?:car del atlante|centro de alto rendimiento del atlante|atlante.{0,40}centro de alto rendimiento)\b",
+        headline,
+    ))
+    atlante_training_photo = bool(re.search(
+        r"\b(?:atlante|futbol|cancha|entrenamiento|centro deportivo|instalaciones deportivas)\b",
+        context,
+    ))
+    if atlante_training_story and not atlante_training_photo:
+        return -10000
     # La primera infancia y la educación inicial requieren contexto de un CENDI;
     # no usar registros hidráulicos ni aulas de educación media como sustitutos.
     early_childhood_story = bool(re.search(
@@ -4640,7 +4652,7 @@ def _photo_score(article, photo):
         return -10000
     # Las notas sobre DiDi/Uber requieren contexto de transporte por aplicación.
     ride_hailing_story = bool(re.search(
-        r"\b(?:didi|uber|plataformas? de transporte|conductores? de aplicacion)\b",
+        r"\b(?:didi|uber|indrive|plataformas? de transporte|conductores? de aplicacion)\b",
         headline,
     ))
     ride_hailing_photo = bool(re.search(
