@@ -57,6 +57,12 @@ class ArticleSeoWorkflowTests(unittest.TestCase):
         self.assertIn('  workflow_dispatch:\n', self.workflow)
         self.assertIn("cron: '23 */3 * * *'", self.workflow)
 
+    def test_news_and_seo_writes_share_main_concurrency_group(self):
+        self.assertIn('group: noticias-cdmx-al-memento-main', self.workflow)
+        self.assertIn('group: noticias-cdmx-al-memento-${{ github.event_name == \'pull_request\' && github.head_ref || \'main\' }}', self.news_workflow)
+        self.assertIn('cancel-in-progress: false', self.workflow)
+        self.assertIn('queue: max', self.news_workflow)
+
     def test_only_main_can_publish_generated_pages(self):
         self.assertIn('branches: [main]', self.workflow)
         self.assertIn("github.ref == 'refs/heads/main'", self.workflow)
