@@ -924,5 +924,28 @@ class NewsPhotoPolicyTests(unittest.TestCase):
         )
         self.assertLess(photos._photo_score(article, animals), 0)
 
+    def test_uam_cuajimalpa_group_of_shock_is_not_misreported_as_road_crash(self):
+        title = "Condena Situam presunta irrupción de grupo de choque en la UAM Cuajimalpa"
+        article = dict(ARTICLE, title=title, source="La Jornada", category="Movilidad")
+        self.assertEqual(update_news.category_by_headline(title, "Movilidad", "La Jornada"), "Seguridad")
+        brief = photos.summarize(article)
+        self.assertIn("presunta irrupción", brief["lead"])
+        self.assertIn("Situam", brief["lead"])
+        self.assertNotIn("hecho vial", brief["lead"])
+        highway = dict(
+            context_photo("mexico_queretaro_highway"),
+            topic="Autopista México–Querétaro en San Juan del Río",
+            category="Movilidad",
+            keywords=["carretera 57", "tránsito"],
+        )
+        patrol = dict(
+            context_photo("cdmx_security_patrol"),
+            topic="Patrulla de la Policía de la Ciudad de México",
+            category="Seguridad",
+            keywords=["policía", "seguridad"],
+        )
+        self.assertLess(photos._photo_score(article, highway), 0)
+        self.assertGreaterEqual(photos._photo_score(article, patrol), 0)
+
 if __name__ == "__main__":
     unittest.main()

@@ -1015,6 +1015,32 @@ def _reported_angle(article):
             "el acceso hacia la capital."
         )
 
+    # "Grupo de choque" en una universidad describe una presunta agresión,
+    # no un accidente vial. No convertir el término "choque" en un siniestro de tránsito.
+    if ("uam" in t and "grupo de choque" in t):
+        return {
+            "lead": (
+                f"{source} informa que el Situam condenó una presunta irrupción de un "
+                "grupo de choque en la UAM Cuajimalpa. El titular identifica una "
+                "denuncia del sindicato, pero no basta para establecer quiénes "
+                "participaron, qué ocurrió exactamente ni si hubo personas lesionadas."
+            ),
+            "context": (
+                "La nota se refiere a un señalamiento de violencia en un espacio "
+                "universitario. La denuncia debe distinguirse de hechos y responsabilidades "
+                "que aún requieren corroboración."
+            ),
+            "pending": (
+                "Se necesita consultar la publicación completa y, cuando estén disponibles, "
+                "los posicionamientos de la UAM y de las autoridades competentes. No se "
+                "añaden cifras, nombres ni circunstancias que el titular no confirma."
+            ),
+            "method": (
+                f"Síntesis editorial basada en el titular y los metadatos de {source}; "
+                "no equivale a lectura del artículo íntegro ni a verificación independiente."
+            ),
+        }
+
     # Accidentes de motos, choques y siniestros: informar incluso si el hecho es
     # grave, sin inventar fallecimientos, lesiones, imágenes o circunstancias.
     if re.search(r"\b(?:accident\w*|choqu\w*|chocar|chocan|chocaron|choco|colisi[oó]n\w*|volcadur\w*|vuelc\w*|"
@@ -2727,8 +2753,18 @@ def summarize(article):
         }
     # Encabezar con el dato específico y comprobable del RSS, no con una
     # explicación genérica que pueda corresponder a otra noticia.
+    angle = _reported_angle(article)
+    # Algunas reglas editoriales específicas devuelven la ficha completa;
+    # conservar sus cuatro campos en vez de concatenar el diccionario como texto.
+    if isinstance(angle, dict):
+        return {
+            "lead": str(angle.get("lead") or ""),
+            "context": str(angle.get("context") or theme["importance"]),
+            "pending": str(angle.get("pending") or theme["verify"]),
+            "method": str(angle.get("method") or method),
+        }
     first=(f"De acuerdo con {source}, el titular publicado es: «{title}». "
-           + _reported_angle(article))
+           + angle)
     context=theme["importance"]
     pending=theme["verify"]+" El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar."
     method="Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
@@ -3753,6 +3789,16 @@ def _photo_score(article, photo):
     topic=re.sub(r"\bno\b[^;.)]*", "", topic)
     keywords=_photo_fold(" ".join(str(x) for x in photo.get("keywords",[])))
     context=topic+" "+keywords
+    # Una denuncia de irrupción de un grupo de choque en la UAM es Seguridad,
+    # no un accidente carretero. Solo admitir contexto universitario o de seguridad.
+    if ("uam" in headline and "grupo de choque" in headline):
+        if re.search(r"\b(?:autopista|carretera|trafico vehicular|periferico|carretera 57)\b", context):
+            return -10000
+        if not re.search(r"\b(?:uam|universidad|universitario|campus|facultad|patrulla|policia|seguridad)\b", context):
+            return -10000
+        # Ya se comprobó que no es una imagen vial y que el contexto es universitario
+        # o de seguridad; conservarla como representativa sin aplicar reglas ajenas.
+        return 5000
     if re.search(r"\b(?:rina|riña)\b", headline) and "graduacion" in context and "policia" in context:
         return -10000
     # No usar fotos de compra/entrega de patrullas como evidencia contextual de una

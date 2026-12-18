@@ -441,6 +441,10 @@ def category_by_headline(title, feed_category, source=""):
     """Corrige etiquetas RSS evidentes sin inventar ubicaciones o hechos."""
     normalized = fold(title)
     normalized_source = fold(source)
+    # Una presunta irrupción de un grupo de choque en la UAM es un asunto de Seguridad;
+    # la palabra "choque" no debe clasificarlo como accidente vial.
+    if re.search(r"\buam\b", normalized) and re.search(r"\bgrupo de choque\b", normalized):
+        return "Seguridad"
     # Los bloqueos y cierres en Eje Central son incidencias de movilidad, no seguridad.
     if re.search(r"\b(?:bloqueos?|cierres?)\b", normalized) and re.search(r"\beje central\b", normalized):
         return "Movilidad"
