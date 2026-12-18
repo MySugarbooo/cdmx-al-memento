@@ -3811,6 +3811,9 @@ def _photo_score(article, photo):
     ))
     if early_childhood_story:
         return 5000 if photo.get("id") == "contexto_cendi_pilares_vc_2019" else -10000
+    # Una imagen de un CENDI no representa noticias sobre la red o ampliación del Metro.
+    if _photo_fold(article.get("category")) == "metro" and photo.get("id") == "contexto_cendi_pilares_vc_2019":
+        return -10000
     if is_reportur_cdmx_yucatan_tourism_story(article):
         return 5000 if photo.get("id") == "contexto_hotel_corporativo_cdmx" else -10000
     if is_aeromexico_montego_bay_route_story(article):
