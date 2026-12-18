@@ -10,7 +10,8 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: article-seo-build
+  # Serialize generated SEO writes with news.yml to prevent concurrent main updates.
+  group: noticias-cdmx-al-memento-main
   cancel-in-progress: false
 jobs:
   build:
