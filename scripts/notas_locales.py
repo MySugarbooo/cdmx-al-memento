@@ -3792,9 +3792,9 @@ def _photo_score(article, photo):
     # Una denuncia de irrupción de un grupo de choque en la UAM es Seguridad,
     # no un accidente carretero. Solo admitir contexto universitario o de seguridad.
     if ("uam" in headline and "grupo de choque" in headline):
-        if re.search(r"\\b(?:autopista|carretera|trafico vehicular|periferico|carretera 57)\\b", context):
+        if re.search(r"\b(?:autopista|carretera|trafico vehicular|periferico|carretera 57)\b", context):
             return -10000
-        if not re.search(r"\\b(?:uam|universidad|universitario|campus|facultad|patrulla|policia|seguridad)\\b", context):
+        if not re.search(r"\b(?:uam|universidad|universitario|campus|facultad|patrulla|policia|seguridad)\b", context):
             return -10000
     if re.search(r"\b(?:rina|riña)\b", headline) and "graduacion" in context and "policia" in context:
         return -10000
