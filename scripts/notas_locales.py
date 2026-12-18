@@ -3753,6 +3753,17 @@ def _photo_score(article, photo):
     topic=re.sub(r"\bno\b[^;.)]*", "", topic)
     keywords=_photo_fold(" ".join(str(x) for x in photo.get("keywords",[])))
     context=topic+" "+keywords
+    # Evita coincidencias geográficas/categóricas que no describen el tema real.
+    # Si no existe una foto contextual pertinente, assign_photos retira la imagen.
+    if re.search(r"\bcirco atayde\b", headline):
+        if not re.search(r"\b(?:circo|acrobata|acrobacia|malabarista|payaso|carpa circense|espectaculo circense)\b", context):
+            return -10000
+    if (
+        re.search(r"\b(?:primera universidad|universidad)\b", headline)
+        and re.search(r"\bxochimilco\b", headline)
+    ):
+        if not re.search(r"\b(?:universidad|campus|facultad|escuela|plantel|aula|edificio educativo|centro educativo)\b", context):
+            return -10000
     if re.search(r"\b(?:rina|riña)\b", headline) and "graduacion" in context and "policia" in context:
         return -10000
     # No usar fotos de compra/entrega de patrullas como evidencia contextual de una

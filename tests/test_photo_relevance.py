@@ -27,6 +27,53 @@ def representative_photo(photo_id, category, topic, keywords):
     }
 
 
+class SpecificStoryPhotoGuardTests(unittest.TestCase):
+    def test_circo_atayde_rejects_unrelated_university_fire_station(self):
+        article = {
+            "title": "Circo Atayde tendrá función gratis en CDMX: cuándo y dónde será",
+            "source": "Infobae",
+            "date": "2026-12-18",
+            "category": "Cultura",
+            "url": "https://example.test/circo-atayde",
+        }
+        unrelated = representative_photo(
+            "fire_station_ciudad_universitaria",
+            "Cultura",
+            "Fire station of Ciudad Universitaria",
+            ["Ciudad Universitaria UNAM Ciudad de México"],
+        )
+        self.assertLess(_photo_score(article, unrelated), 0)
+        article["photo"] = deepcopy(unrelated)
+        with patch.object(photos, "_pool", return_value=[unrelated]), patch.object(
+            photos, "_load", return_value=[]
+        ):
+            assign_photos([article])
+        self.assertNotIn("photo", article)
+
+    def test_xochimilco_university_story_rejects_mariachi_photo(self):
+        article = {
+            "title": "Circe Camacho anuncia inicio de construcción de la primera universidad en Xochimilco para 2027",
+            "source": "El Heraldo de México",
+            "date": "2026-12-18",
+            "category": "CDMX",
+            "borough": "Xochimilco",
+            "url": "https://example.test/universidad-xochimilco",
+        }
+        unrelated = representative_photo(
+            "mariachis_xochimilco",
+            "CDMX",
+            "Mariachis - Xochimilco, Ciudad de México II",
+            ["CDMX"],
+        )
+        self.assertLess(_photo_score(article, unrelated), 0)
+        article["photo"] = deepcopy(unrelated)
+        with patch.object(photos, "_pool", return_value=[unrelated]), patch.object(
+            photos, "_load", return_value=[]
+        ):
+            assign_photos([article])
+        self.assertNotIn("photo", article)
+
+
 class PhotoRelevanceTests(unittest.TestCase):
     def test_magdalena_contreras_sports_parade_rejects_catrinas_and_uses_sports_archive_photo(self):
         article = {
