@@ -3796,6 +3796,9 @@ def _photo_score(article, photo):
             return -10000
         if not re.search(r"\b(?:uam|universidad|universitario|campus|facultad|patrulla|policia|seguridad)\b", context):
             return -10000
+        # Ya se comprobó que no es una imagen vial y que el contexto es universitario
+        # o de seguridad; conservarla como representativa sin aplicar reglas ajenas.
+        return 5000
     if re.search(r"\b(?:rina|riña)\b", headline) and "graduacion" in context and "policia" in context:
         return -10000
     # No usar fotos de compra/entrega de patrullas como evidencia contextual de una
