@@ -2753,8 +2753,18 @@ def summarize(article):
         }
     # Encabezar con el dato específico y comprobable del RSS, no con una
     # explicación genérica que pueda corresponder a otra noticia.
+    angle = _reported_angle(article)
+    # Algunas reglas editoriales específicas devuelven la ficha completa;
+    # conservar sus cuatro campos en vez de concatenar el diccionario como texto.
+    if isinstance(angle, dict):
+        return {
+            "lead": str(angle.get("lead") or ""),
+            "context": str(angle.get("context") or theme["importance"]),
+            "pending": str(angle.get("pending") or theme["verify"]),
+            "method": str(angle.get("method") or method),
+        }
     first=(f"De acuerdo con {source}, el titular publicado es: «{title}». "
-           + _reported_angle(article))
+           + angle)
     context=theme["importance"]
     pending=theme["verify"]+" El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar."
     method="Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
