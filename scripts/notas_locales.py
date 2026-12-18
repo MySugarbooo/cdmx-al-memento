@@ -1017,7 +1017,7 @@ def _reported_angle(article):
 
     # "Grupo de choque" en una universidad describe una presunta agresión,
     # no un accidente vial. No convertir el término "choque" en un siniestro de tránsito.
-    if ("uam" in folded_title and "grupo de choque" in folded_title):
+    if ("uam" in t and "grupo de choque" in t):
         return {
             "lead": (
                 f"{source} informa que el Situam condenó una presunta irrupción de un "
