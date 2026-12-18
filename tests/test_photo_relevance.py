@@ -5425,3 +5425,25 @@ class IztapalapaPatrolPhotoCaptionRegressionTests(unittest.TestCase):
             photo["source"],
             "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_entrega_patrullas_Iztapalapa_02.jpg",
         )
+
+
+class MetroPhotoTopicGuardTests(unittest.TestCase):
+    def test_metro_expansion_story_rejects_early_childhood_cendi_photo(self):
+        article = {
+            "title": "Metro CDMX: el PGD plantea estudiar su ampliación entre 2034 y 2040",
+            "source": "Capital CDMX",
+            "date": "2026-12-18",
+            "category": "Metro",
+            "url": "https://example.test/metro-expansion",
+        }
+        unrelated = representative_photo(
+            "contexto_cendi_pilares_vc_2019", "Educación",
+            "Antiguo CENDI de la Cámara de Diputados", ["educación inicial", "CENDI"],
+        )
+        self.assertLess(_photo_score(article, unrelated), 0)
+        article["photo"] = deepcopy(unrelated)
+        with patch.object(photos, "_pool", return_value=[unrelated]), patch.object(
+            photos, "_load", return_value=[]
+        ):
+            assign_photos([article])
+        self.assertNotIn("photo", article)
