@@ -5447,3 +5447,45 @@ class MetroPhotoTopicGuardTests(unittest.TestCase):
         ):
             assign_photos([article])
         self.assertNotIn("photo", article)
+
+
+class December19EditorialPhotoRegressionTests(unittest.TestCase):
+    def test_new_year_guide_rejects_hostile_architecture_photo(self):
+        article = {"title": "¿Qué hacer en Año Nuevo 2027 en la CDMX? Los mejores lugares para cenar, brindar y bailar"}
+        photo = representative_photo(
+            "contexto_jardinera_arquitectura_hostil_benito_juarez_2023",
+            "CDMX",
+            "Jardinera de arquitectura hostil en Eje 6 y Patriotismo",
+            ["Benito Juárez", "CDMX"],
+        )
+        self.assertLess(_photo_score(article, photo), 0)
+
+    def test_betting_regulation_story_rejects_cendi_photo(self):
+        article = {"title": "Congreso de CDMX avala propuesta para regular casas de apuestas y prevenir la ludopatía en menores de edad"}
+        photo = representative_photo(
+            "contexto_cendi_pilares_vc_2019",
+            "Gobierno",
+            "Antiguo CENDI de la Cámara de Diputados",
+            ["CENDI", "PILARES", "educación"],
+        )
+        self.assertLess(_photo_score(article, photo), 0)
+
+    def test_artificial_snow_story_rejects_cuauhtemoc_bust_photo(self):
+        article = {"title": "Horarios de las nevadas artificiales en CDMX y Edomex"}
+        photo = representative_photo(
+            "commons_114047310",
+            "CDMX",
+            "Busto de Cuauhtémoc en el zócalo de la CDMX",
+            ["Cuauhtémoc", "Zócalo"],
+        )
+        self.assertLess(_photo_score(article, photo), 0)
+
+    def test_uam_student_aggression_story_rejects_traffic_police_photo(self):
+        article = {"title": "UAM pide a Fiscalía de CDMX investigar agresiones contra estudiantes durante protesta en Cuajimalpa"}
+        photo = representative_photo(
+            "commons_48072549",
+            "CDMX",
+            "Policía de tránsito Ciudad de México marcando alto a auto",
+            ["Policía de tránsito", "auto"],
+        )
+        self.assertLess(_photo_score(article, photo), 0)
