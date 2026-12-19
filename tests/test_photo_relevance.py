@@ -5489,3 +5489,23 @@ class December19EditorialPhotoRegressionTests(unittest.TestCase):
             ["Policía de tránsito", "auto"],
         )
         self.assertLess(_photo_score(article, photo), 0)
+
+
+class December19MegamarchaPhotoRegressionTests(unittest.TestCase):
+    def test_megamarcha_story_rejects_ecobici_station_photo(self):
+        article = {
+            "title": "Megamarcha en CDMX este 19 de diciembre: Horario, ruta y calles cerradas",
+            "source": "Mediotiempo",
+            "date": "2026-12-18",
+            "category": "Movilidad",
+        }
+        unrelated = representative_photo(
+            "commons_52939168", "CDMX", "Ecobici Estacion 5 - panoramio", ["Ecobici", "movilidad"],
+        )
+        self.assertLess(_photo_score(article, unrelated), 0)
+        article["photo"] = deepcopy(unrelated)
+        with patch.object(photos, "_pool", return_value=[unrelated]), patch.object(
+            photos, "_load", return_value=[]
+        ):
+            assign_photos([article])
+        self.assertNotIn("photo", article)
