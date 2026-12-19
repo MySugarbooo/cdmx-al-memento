@@ -3825,7 +3825,7 @@ def _photo_score(article, photo):
     if _photo_fold(article.get("category")) == "metro" and photo.get("id") == "contexto_cendi_pilares_vc_2019":
         return -10000
     # Una estación Ecobici no representa una megamarcha ni su ruta de protesta.
-    if re.search(r"\\bmegamarcha\\b", headline) and photo.get("id") == "commons_52939168":
+    if re.search(r"\bmegamarcha\b", headline) and photo.get("id") == "commons_52939168":
         return -10000
     if is_reportur_cdmx_yucatan_tourism_story(article):
         return 5000 if photo.get("id") == "contexto_hotel_corporativo_cdmx" else -10000
