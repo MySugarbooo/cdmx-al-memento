@@ -5492,20 +5492,28 @@ class December19EditorialPhotoRegressionTests(unittest.TestCase):
 
 
 class December19MegamarchaPhotoRegressionTests(unittest.TestCase):
-    def test_megamarcha_story_rejects_ecobici_station_photo(self):
+    def test_megamarcha_story_rejects_any_ecobici_station_photo(self):
         article = {
             "title": "Megamarcha en CDMX este 19 de diciembre: Horario, ruta y calles cerradas",
             "source": "Mediotiempo",
             "date": "2026-12-18",
             "category": "Movilidad",
         }
-        unrelated = representative_photo(
-            "commons_52939168", "CDMX", "Ecobici Estacion 5 - panoramio", ["Ecobici", "movilidad"],
-        )
-        self.assertLess(_photo_score(article, unrelated), 0)
-        article["photo"] = deepcopy(unrelated)
-        with patch.object(photos, "_pool", return_value=[unrelated]), patch.object(
-            photos, "_load", return_value=[]
+        # Incluye la foto original y la segunda estación que terminó asignada
+        # tras la primera exclusión; la regla debe cubrir el tema, no solo un ID.
+        for photo_id, station in (
+            ("commons_52939168", "Ecobici Estacion 5 - panoramio"),
+            ("commons_52912569", "Ecobici Estacion 15 - panoramio"),
         ):
-            assign_photos([article])
-        self.assertNotIn("photo", article)
+            with self.subTest(photo_id=photo_id):
+                unrelated = representative_photo(
+                    photo_id, "CDMX", station, ["ECOBICI Ciudad de México", "movilidad"],
+                )
+                self.assertLess(_photo_score(article, unrelated), 0)
+                candidate = dict(article)
+                candidate["photo"] = deepcopy(unrelated)
+                with patch.object(photos, "_pool", return_value=[unrelated]), patch.object(
+                    photos, "_load", return_value=[]
+                ):
+                    assign_photos([candidate])
+                self.assertNotIn("photo", candidate)
