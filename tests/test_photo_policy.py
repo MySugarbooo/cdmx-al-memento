@@ -926,3 +926,27 @@ class NewsPhotoPolicyTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class WaterSupplyPhotoRelevanceTests(unittest.TestCase):
+    def test_low_pressure_water_story_rejects_unrelated_carnival_photo(self):
+        article = dict(
+            ARTICLE,
+            title="San Pedro Xalpa, en Azcapotzalco, tendrá baja presión de agua hasta el 21 de diciembre: así puedes pedir pipa gratis",
+            category="CDMX",
+            borough="Azcapotzalco",
+        )
+        carnival = dict(
+            context_photo("commons_88470086"),
+            topic="Carnaval de Azcapotzalco, Ciudad de México - Marzo 2020 IX",
+            category="Alcaldías",
+            keywords=["Azcapotzalco", "carnaval", "fiesta"],
+        )
+        water_supply = dict(
+            context_photo("water_supply_context"),
+            topic="Pipa de agua potable y abastecimiento en una colonia",
+            category="Servicios",
+            keywords=["agua potable", "suministro de agua", "pipas", "red hidráulica"],
+        )
+        self.assertLess(photos._photo_score(article, carnival), 0)
+        self.assertGreaterEqual(photos._photo_score(article, water_supply), 0)
