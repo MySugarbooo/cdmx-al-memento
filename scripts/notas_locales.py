@@ -3755,6 +3755,16 @@ def _photo_score(article, photo):
     context=topic+" "+keywords
     # Evita coincidencias geográficas/categóricas que no describen el tema real.
     # Si no existe una foto contextual pertinente, assign_photos retira la imagen.
+    # Correcciones editoriales del feed del 19/12/2026: no reutilizar fotos
+    # cuyo tema documentado contradice claramente el titular.
+    if "que hacer en ano nuevo" in headline and photo.get("id") == "contexto_jardinera_arquitectura_hostil_benito_juarez_2023":
+        return -10000
+    if "casas de apuestas" in headline and photo.get("id") == "contexto_cendi_pilares_vc_2019":
+        return -10000
+    if "nevadas artificiales" in headline and photo.get("id") == "commons_114047310":
+        return -10000
+    if "uam" in headline and "agresiones contra estudiantes" in headline and photo.get("id") == "commons_48072549":
+        return -10000
     if re.search(r"\bcirco atayde\b", headline):
         if not re.search(r"\b(?:circo|acrobata|acrobacia|malabarista|payaso|carpa circense|espectaculo circense)\b", context):
             return -10000
