@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_at": "2026-12-19T00:14:42Z",
+  "checked_at": "2026-12-19T23:39:23Z",
   "source": "Wikimedia Commons · fotografías contextuales con licencia libre",
   "note": "Fecha de subida a Commons, NO fecha verificada de captura ni fotografía del suceso.",
   "photos": [
@@ -17,6 +17,20 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "uploaded_at": "2026-09-05",
       "captured_at": "2026-08-25"
+    },
+    {
+      "id": "reciente_1c07ee54730ab7bb",
+      "reviewed_location": false,
+      "category": "CDMX",
+      "topic": "Mexico City LRVs with ajolote (salamander) graphics at Tasqueña station, 2026",
+      "file": "Mexico City LRVs with ajolote (salamander) graphics at Tasqueña station, 2026.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Mexico_City_LRVs_with_ajolote_%28salamander%29_graphics_at_Tasque%C3%B1a_station%2C_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Mexico_City_LRVs_with_ajolote_(salamander)_graphics_at_Tasque%C3%B1a_station,_2026.jpg",
+      "author": "B.jars",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "uploaded_at": "2026-12-19",
+      "captured_at": null
     },
     {
       "id": "reciente_804968a923fefbd5",
@@ -61,20 +75,6 @@
       "captured_at": "2026-08-16"
     },
     {
-      "id": "reciente_d7ca52e3a60b4bf9",
-      "reviewed_location": false,
-      "category": "Metro",
-      "topic": "Estación Copilco, metro CDMX 802",
-      "file": "Estación Copilco, metro CDMX 802.jpg",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Estaci%C3%B3n_Copilco%2C_metro_CDMX_802.jpg/1280px-Estaci%C3%B3n_Copilco%2C_metro_CDMX_802.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "source": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_Copilco,_metro_CDMX_802.jpg",
-      "author": "Juan Carlos Fonseca Mata",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "uploaded_at": "2026-11-15",
-      "captured_at": "2026-11-13"
-    },
-    {
       "id": "reciente_2ddd98d3699be715",
       "reviewed_location": false,
       "category": "Movilidad",
@@ -103,6 +103,20 @@
       "captured_at": "2026-06-27"
     },
     {
+      "id": "reciente_d7ca52e3a60b4bf9",
+      "reviewed_location": false,
+      "category": "Metro",
+      "topic": "Estación Copilco, metro CDMX 802",
+      "file": "Estación Copilco, metro CDMX 802.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Estaci%C3%B3n_Copilco%2C_metro_CDMX_802.jpg/1280px-Estaci%C3%B3n_Copilco%2C_metro_CDMX_802.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_Copilco,_metro_CDMX_802.jpg",
+      "author": "Juan Carlos Fonseca Mata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "uploaded_at": "2026-11-15",
+      "captured_at": "2026-11-13"
+    },
+    {
       "id": "reciente_a467cc12ff2c7688",
       "reviewed_location": false,
       "category": "CDMX",
@@ -129,20 +143,6 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "uploaded_at": "2026-11-28",
       "captured_at": "2026-11-02"
-    },
-    {
-      "id": "reciente_bedc691ebb8cbff2",
-      "reviewed_location": false,
-      "category": "CDMX",
-      "topic": "Compañía Nacional de Teatro CDMX 02",
-      "file": "Compañía Nacional de Teatro CDMX 02.jpg",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Compa%C3%B1%C3%ADa_Nacional_de_Teatro_CDMX_02.jpg/1280px-Compa%C3%B1%C3%ADa_Nacional_de_Teatro_CDMX_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "source": "https://commons.wikimedia.org/wiki/File:Compa%C3%B1%C3%ADa_Nacional_de_Teatro_CDMX_02.jpg",
-      "author": "Moscow Mule",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "uploaded_at": "2026-11-27",
-      "captured_at": "2026-11-27"
     }
   ]
 }
