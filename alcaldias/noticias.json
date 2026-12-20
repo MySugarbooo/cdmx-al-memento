@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 08:22 UTC",
+  "updated": "2026-12-20 14:41 UTC",
   "boroughs": [
     {
       "name": "La Magdalena Contreras",
@@ -1021,32 +1021,6 @@
           "borough": "Álvaro Obregón",
           "location": "Álvaro Obregón (mencionada en el titular)",
           "local_url": "/noticias/?id=9a56eafd108ab4166f81&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con N+, el titular publicado es: «Volcadura de Camión Provoca Afectaciones Viales en Álvaro Obregón, CDMX». De acuerdo con N+, se informa de un hecho vial relacionado con personas o vehículos involucrados en Álvaro Obregón. El encabezado no permite determinar por sí solo si hubo personas lesionadas o fallecidas. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
-            "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
-            "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "contexto_autopista_sol_mexico_acapulco",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg/960px-Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg",
-            "category": "Movilidad",
-            "borough": "",
-            "topic": "Paisaje de la Autopista del Sol en Guerrero (archivo 2008); no muestra el tráfico ni los puntos afectados.",
-            "keywords": [
-              "Autopista del Sol",
-              "México-Acapulco",
-              "carretera",
-              "Guerrero",
-              "Río Mezcala",
-              "tráfico"
-            ],
-            "author": "jc_castaneda",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "source": "https://commons.wikimedia.org/wiki/File:Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg"
-          },
           "alternate_versions": [
             {
               "title": "Volcadura de Camión Provoca Afectaciones Viales en Álvaro Obregón, CDMX",
@@ -1086,7 +1060,33 @@
                 "source": "https://commons.wikimedia.org/wiki/File:Eje_Central_CDMX.jpg"
               }
             }
-          ]
+          ],
+          "brief": {
+            "lead": "De acuerdo con N+, el titular publicado es: «Volcadura de Camión Provoca Afectaciones Viales en Álvaro Obregón, CDMX». De acuerdo con N+, se informa de un hecho vial relacionado con personas o vehículos involucrados en Álvaro Obregón. El encabezado no permite determinar por sí solo si hubo personas lesionadas o fallecidas. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
+            "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
+            "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "contexto_autopista_sol_mexico_acapulco",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg/960px-Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg",
+            "category": "Movilidad",
+            "borough": "",
+            "topic": "Paisaje de la Autopista del Sol en Guerrero (archivo 2008); no muestra el tráfico ni los puntos afectados.",
+            "keywords": [
+              "Autopista del Sol",
+              "México-Acapulco",
+              "carretera",
+              "Guerrero",
+              "Río Mezcala",
+              "tráfico"
+            ],
+            "author": "jc_castaneda",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg"
+          }
         },
         {
           "title": "Detienen en Álvaro Obregón a 3 venezolanos vinculados al robo de casas con el método de ‘La Patrona’",
@@ -7937,27 +7937,6 @@
           "borough": "Iztapalapa",
           "location": "Iztapalapa (mencionada en el titular)",
           "local_url": "/noticias/?id=293939f5cb3b3468be42&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con Sociedad Noticias, el titular publicado es: «Detienen a dos hombres armados en Iztapalapa; tenían antecedentes de ingresos al Sistema Penitenciario». Una nota de Sociedad Noticias comunica un caso relacionado con una detención o una presunta conducta delictiva en Iztapalapa. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
-            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
-            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "seguridad",
-            "kind": "representativa",
-            "url": "/assets/fotos/seguridad.jpg",
-            "category": "Seguridad",
-            "borough": "",
-            "topic": "Patrulla de Ciudad de México",
-            "keywords": [
-              "Seguridad"
-            ],
-            "author": "RainerRowe",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.es",
-            "source": "https://commons.wikimedia.org/wiki/File:Patrulla_cdmx.jpg"
-          },
           "alternate_versions": [
             {
               "title": "Detienen a dos hombres armados en Iztapalapa; tenían antecedentes de ingresos al Sistema Penitenciario",
@@ -7995,7 +7974,28 @@
                 "source": "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_entrega_patrullas_Iztapalapa_02.jpg"
               }
             }
-          ]
+          ],
+          "brief": {
+            "lead": "De acuerdo con Sociedad Noticias, el titular publicado es: «Detienen a dos hombres armados en Iztapalapa; tenían antecedentes de ingresos al Sistema Penitenciario». Una nota de Sociedad Noticias comunica un caso relacionado con una detención o una presunta conducta delictiva en Iztapalapa. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "seguridad",
+            "kind": "representativa",
+            "url": "/assets/fotos/seguridad.jpg",
+            "category": "Seguridad",
+            "borough": "",
+            "topic": "Patrulla de Ciudad de México",
+            "keywords": [
+              "Seguridad"
+            ],
+            "author": "RainerRowe",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.es",
+            "source": "https://commons.wikimedia.org/wiki/File:Patrulla_cdmx.jpg"
+          }
         },
         {
           "title": "Alavez llama a mujeres de Iztapalapa a romper roles machistas y fortalecer su autonomía",
@@ -11820,6 +11820,44 @@
       "count": 364,
       "articles": [
         {
+          "title": "Mujer muere atropellada por camioneta de redilas en Tlalpan; conductor es detenido",
+          "description": "De acuerdo con El Sol de México, el titular publicado es: «Mujer muere atropellada por camioneta de redilas en Tlalpan; conductor es detenido». De acuerdo con El Sol de México, se informa de un hecho vial relacionado con vehículos en Tlalpan. El propio titular señala un fallecimiento, sin que esta ficha agregue cifras ni identidades. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZUJ5djBUZ1lvaU15Q2RkMXF2dURTZVMyQWJWbm5Fcl9UY3pYTC1tZlJnNVhYUTRKQXljRm9xZzdFdU1tRV9fcW13YVlXekp3dUszeGdYdTJxMlJGNDlPU013YXBJaHlQRGd5UXk2WUlzN21aODg3M3VoXzFfbERCWkw2TGhHbzgtOGI2cUYzTmJWNmlPMDVmVkpybjlndlNtU1dfUzhyVDY4UHhVd1lyMHE1QlBJRk5ZaThRdVVPcnA4RS1pX21iQg?oc=5",
+          "source": "El Sol de México",
+          "date": "2026-12-19",
+          "published_at": "2026-12-20T05:10:46Z",
+          "category": "Movilidad",
+          "borough": "Tlalpan",
+          "location": "Tlalpan (mencionada en el titular)",
+          "local_url": "/noticias/?id=ce95b1a80cb923c6f329&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con El Sol de México, el titular publicado es: «Mujer muere atropellada por camioneta de redilas en Tlalpan; conductor es detenido». De acuerdo con El Sol de México, se informa de un hecho vial relacionado con vehículos en Tlalpan. El propio titular señala un fallecimiento, sin que esta ficha agregue cifras ni identidades. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
+            "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
+            "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "alternate_versions": [
+            {
+              "title": "Mujer muere atropellada por camioneta de redilas en Tlalpan; conductor es detenido",
+              "description": "De acuerdo con El Sol de México, el titular publicado es: «Mujer muere atropellada por camioneta de redilas en Tlalpan; conductor es detenido». De acuerdo con El Sol de México, se informa de un hecho vial relacionado con vehículos en Tlalpan. El propio titular señala un fallecimiento, sin que esta ficha agregue cifras ni identidades. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZUJ5djBUZ1lvaU15Q2RkMXF2dURTZVMyQWJWbm5Fcl9UY3pYTC1tZlJnNVhYUTRKQXljRm9xZzdFdU1tRV9fcW13YVlXekp3dUszeGdYdTJxMlJGNDlPU013YXBJaHlQRGd5UXk2WUlzN21aODg3M3VoXzFfbERCWkw2TGhHbzgtOGI2cUYzTmJWNmlPMDVmVkpybjlndlNtU1dfUzhyVDY4UHhVd1lyMHE1QlBJRk5ZaThRdVVPcnA4RS1pX21iQg?oc=5",
+              "source": "El Sol de México",
+              "date": "2026-12-19",
+              "published_at": "2026-12-20T03:00:00Z",
+              "category": "Movilidad",
+              "borough": "Tlalpan",
+              "location": "Tlalpan (mencionada en el titular)",
+              "local_url": "/noticias/?id=ce95b1a80cb923c6f329&mes=2026-12",
+              "brief": {
+                "lead": "De acuerdo con El Sol de México, el titular publicado es: «Mujer muere atropellada por camioneta de redilas en Tlalpan; conductor es detenido». De acuerdo con El Sol de México, se informa de un hecho vial relacionado con vehículos en Tlalpan. El propio titular señala un fallecimiento, sin que esta ficha agregue cifras ni identidades. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
+                "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
+                "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+              }
+            }
+          ]
+        },
+        {
           "title": "Clima en Tlalpan: domingo 20 de diciembre de 2026 con ambiente fresco y nubes dispersas",
           "description": "De acuerdo con El Heraldo de México, el titular publicado es: «Clima en Tlalpan: domingo 20 de diciembre de 2026 con ambiente fresco y nubes dispersas». El pronóstico recogido por El Heraldo de México se refiere a condiciones meteorológicas en Tlalpan. Se trata de una previsión, no de una constatación de lluvia en cada calle. Las condiciones pueden variar según la hora y la colonia.",
           "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOanBsY25POG5EdnFybUQ2cXhUMWJZYlNjUjN1aHoyQVNodlNuR2F5eS1Hc19YN1JFdjZJaXBMN0NESnBiZERRSmZwejN0dzhBcnZkWDAzZTdCZDhacDBfcjVhdlIxc1NyTm1adkx2NUVuSFZMRVlaNU1QVGRKcTZtak5Nc2h6N09QUnhqaDdGYk12bTcwTXZtU1dVcncxOVJWZXRsODlOUUg5U2R2eVNFQlJxMVVSTVlFNnRzQ3BGQmV3Y2VuY2RQcEV0ZU82Y1Z3OWxadm11UkZuRm9icXJIenM0S2NEMGZfeW9wNFpfVmtMeVJNWjU0VU5JZjdVRDBXQkUwTHFiTWhxUFJWMk42WmF6a0FWS2Zzb2NGckgzNA?oc=5",
@@ -11898,24 +11936,6 @@
               }
             }
           ]
-        },
-        {
-          "title": "Mujer muere atropellada por camioneta de redilas en Tlalpan; conductor es detenido",
-          "description": "De acuerdo con El Sol de México, el titular publicado es: «Mujer muere atropellada por camioneta de redilas en Tlalpan; conductor es detenido». De acuerdo con El Sol de México, se informa de un hecho vial relacionado con vehículos en Tlalpan. El propio titular señala un fallecimiento, sin que esta ficha agregue cifras ni identidades. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZUJ5djBUZ1lvaU15Q2RkMXF2dURTZVMyQWJWbm5Fcl9UY3pYTC1tZlJnNVhYUTRKQXljRm9xZzdFdU1tRV9fcW13YVlXekp3dUszeGdYdTJxMlJGNDlPU013YXBJaHlQRGd5UXk2WUlzN21aODg3M3VoXzFfbERCWkw2TGhHbzgtOGI2cUYzTmJWNmlPMDVmVkpybjlndlNtU1dfUzhyVDY4UHhVd1lyMHE1QlBJRk5ZaThRdVVPcnA4RS1pX21iQg?oc=5",
-          "source": "El Sol de México",
-          "date": "2026-12-19",
-          "published_at": "2026-12-20T03:00:00Z",
-          "category": "Movilidad",
-          "borough": "Tlalpan",
-          "location": "Tlalpan (mencionada en el titular)",
-          "local_url": "/noticias/?id=ce95b1a80cb923c6f329&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con El Sol de México, el titular publicado es: «Mujer muere atropellada por camioneta de redilas en Tlalpan; conductor es detenido». De acuerdo con El Sol de México, se informa de un hecho vial relacionado con vehículos en Tlalpan. El propio titular señala un fallecimiento, sin que esta ficha agregue cifras ni identidades. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
-            "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
-            "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          }
         },
         {
           "title": "Fuga de Agua Genera Movilización de Personal Especializado en Tlalpan, CDMX",
