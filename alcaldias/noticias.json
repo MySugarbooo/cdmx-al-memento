@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 17:09 UTC",
+  "updated": "2026-12-21 23:40 UTC",
   "boroughs": [
     {
       "name": "La Magdalena Contreras",
@@ -901,8 +901,41 @@
     },
     {
       "name": "Álvaro Obregón",
-      "count": 141,
+      "count": 142,
       "articles": [
+        {
+          "title": "Estaba tomando en la calle y soltó balazos: detienen a un hombre con arma y droga en Álvaro Obregón, CdMx",
+          "description": "De acuerdo con Milenio, el titular publicado es: «Estaba tomando en la calle y soltó balazos: detienen a un hombre con arma y droga en Álvaro Obregón, CdMx». Una nota de Milenio comunica un caso relacionado con una detención o una presunta conducta delictiva en Álvaro Obregón. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUkJKWmJFUlJWY0cxM3ZQeTlxajdEUE15cFFZVjZicjBoOEN0c3RqQjVMelpJSUhwMS1RZGI4aHYtNGFsYmNIMl9QWE5wZGRQZzVCMV9yQ3BvaGRmdmFSbElsQ2x3QXFrLWZGQzd1dTJUWjExd2lmZTN5Sm5QbWp4ZzBkYnN0aEXSAYcBQVVfeXFMT1JjMmNMd2o1c2g0TXlLTUw2UEdUdXN5Z1FLaGd4TTJSUGZIMEJPbDN4LTBLVkdDcjNTUm5mNVNlcWFLVlg4bkxrajlad0NtRFNHd2lHekpYTWdlaUFFdDlsRG1TU0g0a0prMkpHcGtOR0MyckZOYk1ZMXVCRUpjdHB1d2tTdnBZ?oc=5",
+          "source": "Milenio",
+          "date": "2026-12-21",
+          "published_at": "2026-12-21T20:10:00Z",
+          "category": "Seguridad",
+          "borough": "Álvaro Obregón",
+          "location": "Álvaro Obregón (mencionada en el titular)",
+          "local_url": "/noticias/?id=9f954cbe90c62037f0a9&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con Milenio, el titular publicado es: «Estaba tomando en la calle y soltó balazos: detienen a un hombre con arma y droga en Álvaro Obregón, CdMx». Una nota de Milenio comunica un caso relacionado con una detención o una presunta conducta delictiva en Álvaro Obregón. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "archivo_seguridad_002",
+            "kind": "representativa",
+            "url": "/assets/fotos/archivo_seguridad_002.jpg",
+            "category": "Seguridad",
+            "borough": "",
+            "topic": "Patrulla vecinal",
+            "keywords": [
+              "Seguridad"
+            ],
+            "author": "Daniel Yonka",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Patrulla_vecinal.jpg"
+          }
+        },
         {
           "title": "Robo de Medidor Provoca Fuga de Gas en Álvaro Obregón, CDMX",
           "description": "De acuerdo con N+, el titular publicado es: «Robo de Medidor Provoca Fuga de Gas en Álvaro Obregón, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -1710,46 +1743,76 @@
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
             "source": "https://commons.wikimedia.org/wiki/File:Fuente_de_cantera_gris,_Regina_Escandon,_23.sep.15._San_%C3%81ngel,_Del._%C3%81lvaro_Obreg%C3%B3n_01000_Ciudad_de_M%C3%A9xico.JPG"
           }
-        },
-        {
-          "title": "Hallan cuerpo de hombre dentro de registro en bajo puente de Periférico, en Álvaro Obregón",
-          "description": "De acuerdo con Diario de México, el titular publicado es: «Hallan cuerpo de hombre dentro de registro en bajo puente de Periférico, en Álvaro Obregón». La información publicada por Diario de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNnBzZElTRDlrbWtwdWNjREVHUFNYVjVTVkZqWUhWQkppZ2liZUh4Q0Q2allId1FxU2llX0dUOTZBQ0RLX0piQjlDNkF2NkR5enp5dk5JczNzRUoyVDk3OTRuTzVKTXNnYy1VM3lpMG1QNmtTZVNlN2xsTUx4SXFEVzV4T2duNkxhcjJPSW53NHVNVjBscUsxdHdlYW0wTXJuWDhmdS1LUjk1QXlrMjJPMjJ2RmdQY0NsOUdEQUx30gHDAUFVX3lxTE5ReDdjNS1FWmtYRFNtT2JtY0x4ZnFnMmw0Z3B0ZENfelJRTlhzQWQ3Sno4Ny1mTFhweUFrelF5UXltUVJhbV8tbmZoU0F5SXBJUFRobmtrRkIza0R0U2NHTkJ4ODlRX2RLcHI2aW10X1pFVmt2bDFUUU1jRVVMOXVoZGczZ1ZpZUhSSkpjMjJEQmYtY0p2bko5QlBSZTZXVmNDWTlXb2xJa1pZSnNSVkJHVXJici05eTFwWGUtM3dad1JQVQ?oc=5",
-          "source": "Diario de México",
-          "date": "2026-12-15",
-          "published_at": "2026-12-15T23:27:39Z",
-          "category": "CDMX",
-          "borough": "Álvaro Obregón",
-          "location": "Álvaro Obregón (mencionada en el titular)",
-          "local_url": "/noticias/?id=4e0daae4f3435cab61a1&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con Diario de México, el titular publicado es: «Hallan cuerpo de hombre dentro de registro en bajo puente de Periférico, en Álvaro Obregón». La información publicada por Diario de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "commons_51892793",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Estatua_de_Cantinflas_en_%C3%81lvaro_Obreg%C3%B3n%2C_Ciudad_de_M%C3%A9xico.jpg/960px-Estatua_de_Cantinflas_en_%C3%81lvaro_Obreg%C3%B3n%2C_Ciudad_de_M%C3%A9xico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "category": "Alcaldías",
-            "borough": "",
-            "topic": "Estatua de Cantinflas en Álvaro Obregón, Ciudad de México",
-            "keywords": [
-              "Álvaro Obregón Ciudad de México"
-            ],
-            "author": "LEG95",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Estatua_de_Cantinflas_en_%C3%81lvaro_Obreg%C3%B3n,_Ciudad_de_M%C3%A9xico.jpg"
-          }
         }
       ]
     },
     {
       "name": "Azcapotzalco",
-      "count": 286,
+      "count": 288,
       "articles": [
+        {
+          "title": "¿Vives o transitas por Azcapotzalco? Cámaras leerán rostros y placas y guardarán videos hasta 30 días",
+          "description": "De acuerdo con El Sol de México, el titular publicado es: «¿Vives o transitas por Azcapotzalco? Cámaras leerán rostros y placas y guardarán videos hasta 30 días». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOLWxnOEFCSEI4XzJBa3owSTVCWXZvV3lPM0JINFFBS2Z1bDR0QmRKSW03WHlhSmhCXzlWSnlnMTREeHhOWkl1akZtUnhVZzBPX1pKczFRRlR6VVVMNkpKRlRvcm1fNXJwRDZ5bk80YkZpOTFia0FaWC1NX3NYQVVCWTRIc19kY1N6MjJzQ3ZXeG1DRXZ6LTd3bW5nSjNEcDgtUEdGS05nTHV0NTZoZTdpOEhMYmlodlBGNVp2ZHFWcGlQX2V2MmJGV29nV1pjWGdNQnV3bXlhYWo4c0tlSUdISk83eWlLR3ctVFE?oc=5",
+          "source": "El Sol de México",
+          "date": "2026-12-21",
+          "published_at": "2026-12-21T23:02:43Z",
+          "category": "CDMX",
+          "borough": "Azcapotzalco",
+          "location": "Azcapotzalco (mencionada en el titular)",
+          "local_url": "/noticias/?id=62c008207706fcf82725&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con El Sol de México, el titular publicado es: «¿Vives o transitas por Azcapotzalco? Cámaras leerán rostros y placas y guardarán videos hasta 30 días». La información publicada por El Sol de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "alcaldia_azcapotzalco",
+            "kind": "representativa",
+            "url": "/assets/alcaldias/azcapotzalco.jpg",
+            "category": "CDMX",
+            "borough": "Azcapotzalco",
+            "topic": "Parroquia de Santa Catarina, Azcapotzalco",
+            "author": "Ivan alcantara",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:PARROQUIA_DE_SANTA_CATARINA_%28AZCAPOTZALCO%29.jpg"
+          }
+        },
+        {
+          "title": "¡Azcapotzalco se blinda con tecnología! Nancy Núñez moderniza centro de monitoreo con cámaras de reconocimient",
+          "description": "De acuerdo con MILENIO, el titular publicado es: «¡Azcapotzalco se blinda con tecnología! Nancy Núñez moderniza centro de monitoreo con cámaras de reconocimient». La información publicada por MILENIO aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONXNWc2JCUTRBMW1tWFdKQjVqSkRFS2t1MENhNHM0VUlxZUpNUUplcFNCaTJKVEVyeFUwTjhWb1ZTRmJsWk02VWptYkZqQUNZdGlNMmdkT2gzc0JSOVR1bUxBMWJJNDdZZFRPOTlnUzJUV2N2cHpPRjZVLWhkZTNWZnNLeGcwNGNpMzMzTndiTTM1Z01V0gGUAUFVX3lxTFBmb2xFSHotT2NsZHRqUXVaSjBiTnlFRDFvalJYYWFPNkQzc19aSFpaRDNDN0hmYW5KaUdKeFhuRW5pSDRBTGJfa3hJWE80ckdkQ3U4UEdGbEgwbmZaaFZ3VE9JNVluV1FMbnJWeEVnR245b3p3Y21maWY2MVE5dWhCekdoYXh1Nnl3VGlaanRwV2VoRVI?oc=5",
+          "source": "MILENIO",
+          "date": "2026-12-21",
+          "published_at": "2026-12-21T19:58:00Z",
+          "category": "Seguridad",
+          "borough": "Azcapotzalco",
+          "location": "Azcapotzalco (mencionada en el titular)",
+          "local_url": "/noticias/?id=b85754ee72ed54360e65&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con MILENIO, el titular publicado es: «¡Azcapotzalco se blinda con tecnología! Nancy Núñez moderniza centro de monitoreo con cámaras de reconocimient». La información publicada por MILENIO aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_109432967",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/MX_TV_CASA_DE_LA_CULTURA_AZCAPOTZALCO_-_4.jpg/960px-MX_TV_CASA_DE_LA_CULTURA_AZCAPOTZALCO_-_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "Alcaldías",
+            "borough": "",
+            "topic": "MX TV CASA DE LA CULTURA AZCAPOTZALCO - 4",
+            "keywords": [
+              "Azcapotzalco Ciudad de México"
+            ],
+            "author": "Secretaría de Cultura CDMX",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:MX_TV_CASA_DE_LA_CULTURA_AZCAPOTZALCO_-_4.jpg"
+          }
+        },
         {
           "title": "Familias de Azcapotzalco viven entre grietas y sin certeza sobre sus viviendas",
           "description": "De acuerdo con La Silla Rota, el titular publicado es: «Familias de Azcapotzalco viven entre grietas y sin certeza sobre sus viviendas». La información publicada por La Silla Rota aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -2498,108 +2561,46 @@
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.es",
             "source": "https://commons.wikimedia.org/wiki/File:Patrulla_cdmx.jpg"
           }
-        },
-        {
-          "title": "Azcapotzalco trabajará “en unidad”: Nancy Núñez recibe coordinación de Morena",
-          "description": "De acuerdo con PostaMx, el titular publicado es: «Azcapotzalco trabajará “en unidad”: Nancy Núñez recibe coordinación de Morena». La información publicada por PostaMx aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVFl2WjJ2UVVyQ005bGUtVlRlTXRLN1lfRTR2ZGIxb2ZXZDBTNC1IcEJ2Y244dHBTcWVpS2hSZ2dCMnBDeDZBM1FLc0NMWFhLVG9mWlJFX3NQWU1QVUtNODYzd2U4NVlQaEZLelZrZHE2eDBMYV8yd0ktTVl2SER5RklZU2pCb0x3ckprSDFDNFdlN25OWkNFaTRpODNNUElYQlFaNXAzbktHeGx0cG9oWGlTNTDSAboBQVVfeXFMUHRSZ0liVFFudHpDSDJkY2FFOU9idWsxYXZtc0VqLUdicUpXaFJNd2pBOWdHVjBjVUFUYnVReE02SUV2MXpPMDBqdXlhcXBSS29RbUp1RUJRZ3FqLWdFV1A1eU5SdGl5T3dZeTVsV2NOQzB6Z2NyNkZsRF8zbHNFZUVGTGhhLTN5NWhMaGRHbkc3Q2cyWWhHSm5XbHZmR2kzZDhPcnZoT1dJTmZTd0xrVjN1aDBPOXNyNjJ3?oc=5",
-          "source": "PostaMx",
-          "date": "2026-12-12",
-          "published_at": "2026-12-13T03:24:13Z",
-          "category": "CDMX",
-          "borough": "Azcapotzalco",
-          "location": "Azcapotzalco (mencionada en el titular)",
-          "local_url": "/noticias/?id=8fdc9ff799725797e6ef&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con PostaMx, el titular publicado es: «Azcapotzalco trabajará “en unidad”: Nancy Núñez recibe coordinación de Morena». La información publicada por PostaMx aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "alcaldia_azcapotzalco",
-            "kind": "representativa",
-            "url": "/assets/alcaldias/azcapotzalco.jpg",
-            "category": "CDMX",
-            "borough": "Azcapotzalco",
-            "topic": "Parroquia de Santa Catarina, Azcapotzalco",
-            "author": "Ivan alcantara",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-            "source": "https://commons.wikimedia.org/wiki/File:PARROQUIA_DE_SANTA_CATARINA_%28AZCAPOTZALCO%29.jpg"
-          }
-        },
-        {
-          "title": "Nancy Núñez coordinará los comités de transformación de Morena para Azcapotzalco",
-          "description": "De acuerdo con El Heraldo de México, el titular publicado es: «Nancy Núñez coordinará los comités de transformación de Morena para Azcapotzalco». La información publicada por El Heraldo de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMTVmQS0tOEgyTG51QU1oQXVaLTNrQVNOWVZJUkdvT1FGaFBDcWhPbUtncHYwQU5qVTRYVTBrTFlMMFRuMTJ0b0NlR0Q3ckdLOWJTNUctTERLclpMVXdLNEtYSXVwdTNVSWJVN0xkTDRjUkxWQjRfVnlRTmR2NEl4c2tEbmR5WjVDWk1fZy1ibU5LeWxfVnBUUFQ3VVdZb0Y1UjA1RUF4NjhVYVJ6UmdaRWVlRmNBVi00TGNVWnFJYnhfdUh2YTlBT0pQcXJ4c3FVQWFVSS0zUkQ2RVhX?oc=5",
-          "source": "El Heraldo de México",
-          "date": "2026-12-12",
-          "published_at": "2026-12-13T02:47:34Z",
-          "category": "CDMX",
-          "borough": "Azcapotzalco",
-          "location": "Azcapotzalco (mencionada en el titular)",
-          "local_url": "/noticias/?id=7143b6fcbdf91e9b43b9&mes=2026-12",
-          "alternate_versions": [
-            {
-              "title": "Nancy Núñez coordinará los comités de transformación de Morena para Azcapotzalco",
-              "description": "De acuerdo con El Heraldo de México, el titular publicado es: «Nancy Núñez coordinará los comités de transformación de Morena para Azcapotzalco». La información publicada por El Heraldo de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMTVmQS0tOEgyTG51QU1oQXVaLTNrQVNOWVZJUkdvT1FGaFBDcWhPbUtncHYwQU5qVTRYVTBrTFlMMFRuMTJ0b0NlR0Q3ckdLOWJTNUctTERLclpMVXdLNEtYSXVwdTNVSWJVN0xkTDRjUkxWQjRfVnlRTmR2NEl4c2tEbmR5WjVDWk1fZy1ibU5LeWxfVnBUUFQ3VVdZb0Y1UjA1RUF4NjhVYVJ6UmdaRWVlRmNBVi00TGNVWnFJYnhfdUh2YTlBT0pQcXJ4c3FVQWFVSS0zUkQ2RVhX?oc=5",
-              "source": "El Heraldo de México",
-              "date": "2026-12-12",
-              "published_at": "2026-12-13T02:47:34Z",
-              "category": "CDMX",
-              "borough": "Azcapotzalco",
-              "location": "Azcapotzalco (mencionada en el titular)",
-              "local_url": "/noticias/?id=7143b6fcbdf91e9b43b9&mes=2026-12",
-              "brief": {
-                "lead": "De acuerdo con El Heraldo de México, el titular publicado es: «Nancy Núñez coordinará los comités de transformación de Morena para Azcapotzalco». La información publicada por El Heraldo de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-                "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-                "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-                "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-              },
-              "photo": {
-                "id": "commons_13461451",
-                "kind": "representativa",
-                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Avenida_Azcapotzalco.JPG/960px-Avenida_Azcapotzalco.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-                "category": "Alcaldías",
-                "borough": "",
-                "topic": "Avenida Azcapotzalco",
-                "keywords": [
-                  "Azcapotzalco Ciudad de México"
-                ],
-                "author": "ProtoplasmaKid",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Avenida_Azcapotzalco.JPG"
-              }
-            }
-          ],
-          "brief": {
-            "lead": "De acuerdo con El Heraldo de México, el titular publicado es: «Nancy Núñez coordinará los comités de transformación de Morena para Azcapotzalco». La información publicada por El Heraldo de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "alcaldia_azcapotzalco",
-            "kind": "representativa",
-            "url": "/assets/alcaldias/azcapotzalco.jpg",
-            "category": "CDMX",
-            "borough": "Azcapotzalco",
-            "topic": "Parroquia de Santa Catarina, Azcapotzalco",
-            "author": "Ivan alcantara",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-            "source": "https://commons.wikimedia.org/wiki/File:PARROQUIA_DE_SANTA_CATARINA_%28AZCAPOTZALCO%29.jpg"
-          }
         }
       ]
     },
     {
       "name": "Benito Juárez",
-      "count": 125,
+      "count": 126,
       "articles": [
+        {
+          "title": "Incendio en departamento de la alcaldía Benito Juárez moviliza a servicios de emergencia",
+          "description": "De acuerdo con El Universal, el titular publicado es: «Incendio en departamento de la alcaldía Benito Juárez moviliza a servicios de emergencia». La información publicada por El Universal aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM2pQZ1VaZWVBV1hfRG5TT1ZEd3dhU2ZuaFJ3enNZOWlnZW9pTXFPVDMzVEg4TmRBZGhFWHhpUHJLZDkxdXNMYjdaVk5zemJQU1BUd3QyMmxwdmpLWGZyM2Y5Vk5NTmJPOFhrUlI1NmNuQ0hJcHlONWJ0cUNpQmJSZVJySXRKcUx2VWJtOTR6SG8tRWpaVkh6ZGpmT3Jqc25ydl9TUXExNEdtRmhUbXZveERYSFZsQm1pcnZCSXJiTVVBTklablI3bXpyNTFlRU5oU0w1UzFpeXBaRGc3VGllbHBHYkxDMmvSAfsBQVVfeXFMTjRjOHBVYXE0VVVxWnBqV3BGdHBTV0xRSjgyU1oycFMwRlg5ZXBQbTdfYzlJcHBoRXpFaFNLQ29URmg3MzZYSEU3THJBSV9oN2ZxTndZYTgxdHRZdnB5cnUxcHlwQno0VFoxYnJOSkdaSUlETTVhU04yYWlieURWbEhPRjVLOHp6SkJSMGNNcHloSlYzRHVNOTVpeFo1UHAzNXo2X05HRUhuRDFfSndsOW1vSER4cFZZYkdOcDZtRzUtSWF6cGVkZll0U2NZZ1NLVnpsZTZkQmVOdXZFYlN1VWJlNVdZSVluNEdKeTZjcW5MdEZmYXFWcGVhMGM?oc=5",
+          "source": "El Universal",
+          "date": "2026-12-21",
+          "published_at": "2026-12-21T20:03:00Z",
+          "category": "Seguridad",
+          "borough": "Benito Juárez",
+          "location": "Benito Juárez (mencionada en el titular)",
+          "local_url": "/noticias/?id=bcc2f8331662c88062ce&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con El Universal, el titular publicado es: «Incendio en departamento de la alcaldía Benito Juárez moviliza a servicios de emergencia». La información publicada por El Universal aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_75139314",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_2964_%2843752813165%29.jpg/960px-Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_2964_%2843752813165%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "Seguridad",
+            "borough": "",
+            "topic": "Equipo de trabajo de los Bomberos CDMX IMG 2964 (43752813165)",
+            "keywords": [
+              "Bomberos Ciudad de México"
+            ],
+            "author": "Gobierno CDMX",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Equipo_de_trabajo_de_los_Bomberos_CDMX_IMG_2964_(43752813165).jpg"
+          }
+        },
         {
           "title": "VIDEO | Conductora confronta a contingente de zapatistas y madres buscadoras en Benito Juárez",
           "description": "De acuerdo con Periódico Zócalo, el titular publicado es: «VIDEO | Conductora confronta a contingente de zapatistas y madres buscadoras en Benito Juárez». La información publicada por Periódico Zócalo aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -3316,53 +3317,31 @@
             "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
             "source": "https://commons.wikimedia.org/wiki/File:Entrega_de_Patrullas_en_Benito_Ju%C3%A1rez_02.jpg"
           }
-        },
-        {
-          "title": "Invita SEDEMA a reciclar aparatos eléctricos y electrónicos en Benito Juárez",
-          "description": "De acuerdo con Hoja de Ruta Digital, el titular publicado es: «Invita SEDEMA a reciclar aparatos eléctricos y electrónicos en Benito Juárez». La información publicada por Hoja de Ruta Digital aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMlk0RmI3bDd5RTNoQjlGNEhLYjJpT0s4bmEyWGtuVVo0OEM1OVc2dXQxWE4tdm1hTnJDSjl5M19HUzRURTdpR2tLVlk0bWVKSmhoYUllVV9ITWFKNVplaVloUFM5SHBuUFVDV2cxTVg5VG8tNFpuYzYwRVluaWU3ZGtjSE1jR19FOUNia3dYX3MyREFHQjVKM2loZUZrWFY5eUlBbFJTXzZjQQ?oc=5",
-          "source": "Hoja de Ruta Digital",
-          "date": "2026-11-27",
-          "published_at": "2026-11-28T03:04:53Z",
-          "category": "CDMX",
-          "borough": "Benito Juárez",
-          "location": "Benito Juárez (mencionada en el titular)",
-          "local_url": "/noticias/?id=0c467a909e000b76b6f6&mes=2026-11",
-          "brief": {
-            "lead": "De acuerdo con Hoja de Ruta Digital, el titular publicado es: «Invita SEDEMA a reciclar aparatos eléctricos y electrónicos en Benito Juárez». La información publicada por Hoja de Ruta Digital aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "contexto_jardinera_arquitectura_hostil_benito_juarez_2023",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Jardinera_de_arquitectura_hostil_contra_el_comercio_ambulante%2C_Eje_6_y_Patriotismo.jpg/960px-Jardinera_de_arquitectura_hostil_contra_el_comercio_ambulante%2C_Eje_6_y_Patriotismo.jpg",
-            "category": "CDMX",
-            "borough": "",
-            "topic": "Jardinera de arquitectura hostil en Eje 6 y Patriotismo, Benito Juárez, CDMX (2023); imagen representativa, no es la banca citada.",
-            "keywords": [
-              "arquitectura hostil",
-              "jardinera",
-              "jardineras con púas",
-              "comercio ambulante",
-              "Eje 6",
-              "Patriotismo",
-              "Mixcoac",
-              "Benito Juárez"
-            ],
-            "author": "ProtoplasmaKid",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "source": "https://commons.wikimedia.org/wiki/File:Jardinera_de_arquitectura_hostil_contra_el_comercio_ambulante,_Eje_6_y_Patriotismo.jpg"
-          }
         }
       ]
     },
     {
       "name": "Coyoacán",
-      "count": 289,
+      "count": 290,
       "articles": [
+        {
+          "title": "Incendio en Vivienda Provoca Movilización de Emergencia en Coyoacán, CDMX",
+          "description": "De acuerdo con N+, el titular publicado es: «Incendio en Vivienda Provoca Movilización de Emergencia en Coyoacán, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaDVnc1lPRFZkS2I3eVBvNVF4TU5IVnZQZkNvY3ZuWTR0bUxOY21TTktxUW1EZ2o3ZW9IeERBa0hsNDlHei1jbDlXQzlJSmd0ekFUZllYT0FfbW5Tay1JSEx2VENCUEx2TUJwQTVXNEVjc2JTNUJkRUNZYXVMQnZqRzJuNVZLeVpCdS1qTjdfUmNtemo3ZXdlUGhhdGltd20xakFqVGRuTEdJa1F4bzltdkJaTTMyRDZ1Rk5yS1E3bEFham9SeURQOGNkQlFzYTdyM3hncFFVSTg?oc=5",
+          "source": "N+",
+          "date": "2026-12-21",
+          "published_at": "2026-12-21T21:39:59Z",
+          "category": "Seguridad",
+          "borough": "Coyoacán",
+          "location": "Coyoacán (mencionada en el titular)",
+          "local_url": "/noticias/?id=78211bd77664ff9f2680&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con N+, el titular publicado es: «Incendio en Vivienda Provoca Movilización de Emergencia en Coyoacán, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
+            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          }
+        },
         {
           "title": "Sujeto Roba Motocicleta en Cuestión de Segundos en Coyoacán, CDMX",
           "description": "De acuerdo con N+, el titular publicado es: «Sujeto Roba Motocicleta en Cuestión de Segundos en Coyoacán, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
@@ -4155,39 +4134,6 @@
           "local_url": "/noticias/?id=545754731a7b239a6a72&mes=2026-12",
           "brief": {
             "lead": "De acuerdo con 24-horas, el titular publicado es: «Morena acusa a Patricia Urriza de sabotear la Utopía Cherokees en Coyoacán». La información publicada por 24-horas aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "commons_106559902",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/4._Coyoac%C3%A1n_banca_Ciudad_de_M%C3%A9xico.jpg/960px-4._Coyoac%C3%A1n_banca_Ciudad_de_M%C3%A9xico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "category": "CDMX",
-            "borough": "",
-            "topic": "4. Coyoacán banca Ciudad de México",
-            "keywords": [
-              "CDMX"
-            ],
-            "author": "Machristen",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "source": "https://commons.wikimedia.org/wiki/File:4._Coyoac%C3%A1n_banca_Ciudad_de_M%C3%A9xico.jpg"
-          }
-        },
-        {
-          "title": "Vecinos de Coyoacán se Oponen a Construcción de Utopía, CDMX",
-          "description": "De acuerdo con N+, el titular publicado es: «Vecinos de Coyoacán se Oponen a Construcción de Utopía, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT1NLRzlSLXRwWTBBY1dsNGZ2Vm5FbjY1Q1RycUhqZWZ3MHNmeGZNdUFZdGE4anVPc1EzY3F0VS03UW9nZWJtZ2hyRlp4UW1ha2lnRjNFR0g3WEVZVDV1dHVpeGl1SUdkQTEtZEhIS2VETWtNb3R6N01MTURIQXVBcXlpV2g0RWo1YmNIN2h6eExwM010SmgyZVdaR1ZvbEhITzZzcDZtSk44NXB3RUw2LWlHSzJ0Q1E?oc=5",
-          "source": "N+",
-          "date": "2026-12-09",
-          "published_at": "2026-12-10T01:34:48Z",
-          "category": "CDMX",
-          "borough": "Coyoacán",
-          "location": "Coyoacán (mencionada en el titular)",
-          "local_url": "/noticias/?id=55b20a081f21d3231324&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con N+, el titular publicado es: «Vecinos de Coyoacán se Oponen a Construcción de Utopía, CDMX». La información publicada por N+ aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
             "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
             "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
             "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
@@ -7620,8 +7566,38 @@
     },
     {
       "name": "Iztapalapa",
-      "count": 406,
+      "count": 407,
       "articles": [
+        {
+          "title": "Recreación, comercio y ambiente familiar en Villa Navideña Iztapalapa",
+          "description": "De acuerdo con El Momento Nacional, el titular publicado es: «Recreación, comercio y ambiente familiar en Villa Navideña Iztapalapa». La información publicada por El Momento Nacional aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTVdqa3hvRVVxRWRfNHByY2x2Sk5oM1JXNUMybWd6LVRFTTBaZDJ5T2ZaZGFhWFJGSFlVQndpSHM5Nk82SVdWNzdwNzBxUkRET0dTcDFFQkdKWTNXNWhEMTRzbUZVbndQbU5QSFVYUjJhZHJoRndGcmN0RWRuM044Z2RUekhkeVpIMURmU3JxRUdxQ3Fj?oc=5",
+          "source": "El Momento Nacional",
+          "date": "2026-12-21",
+          "published_at": "2026-12-21T23:26:55Z",
+          "category": "CDMX",
+          "borough": "Iztapalapa",
+          "location": "Iztapalapa (mencionada en el titular)",
+          "local_url": "/noticias/?id=32713cc17b3589f40d81&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con El Momento Nacional, el titular publicado es: «Recreación, comercio y ambiente familiar en Villa Navideña Iztapalapa». La información publicada por El Momento Nacional aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "alcaldia_iztapalapa",
+            "kind": "representativa",
+            "url": "/assets/alcaldias/iztapalapa.jpg",
+            "category": "CDMX",
+            "borough": "Iztapalapa",
+            "topic": "Vista de Iztapalapa desde el Cerro de la Estrella",
+            "author": "Secretaría de Cultura Ciudad de México from México",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:MX_MM_MUSEO_CERRO_DE_LA_ESTRELLA_%2849522225751%29.jpg"
+          }
+        },
         {
           "title": "Clima en Iztapalapa: lunes 21 de diciembre con cielo muy nuboso y temperaturas templadas",
           "description": "De acuerdo con El Heraldo de México, el titular publicado es: «Clima en Iztapalapa: lunes 21 de diciembre con cielo muy nuboso y temperaturas templadas». El pronóstico recogido por El Heraldo de México se refiere a condiciones meteorológicas en Iztapalapa. Se trata de una previsión, no de una constatación de lluvia en cada calle. Las condiciones pueden variar según la hora y la colonia.",
@@ -8809,36 +8785,6 @@
             "license": "CC BY 4.0",
             "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
             "source": "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_entrega_patrullas_Iztapalapa_03.jpg"
-          }
-        },
-        {
-          "title": "¡Navidad gratis en Iztapalapa! Disfruta galletas, palomitas y un tobogán de hielo en esta villa navideña",
-          "description": "De acuerdo con PostaMx, el titular publicado es: «¡Navidad gratis en Iztapalapa! Disfruta galletas, palomitas y un tobogán de hielo en esta villa navideña». La información publicada por PostaMx aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWnB2UGJVR3dXTHVYYzBNQzBWUjZnZGR1OGd1SVdCWC1NTFc5cmdqb0VGUUt0RnJDdU96OW1jQ2Y5RDlaLUVIOXVRWHVYZVV4LXkzQm0zNy1ZWFZicEt0SWVRWWNWOVZMeGY4RkY5Q2tJczg5ci04SVh1RmVBc0JZZ3hXNkFPdl8tWk0xci1FZHctRU5jYmgwWXB4MGJLUnZjdUhEdE5tazF1RlZTNU1hOEdfY1JwX2ZZSXRkejBmWTdBNTVnc0pubS1EMEttRG9SOHZXeGdQbGTSAd4BQVVfeXFMT0tvVG1TT1hGU0tuTF9SSnRVMmdwNHd5QWRrN2ZmTVVweG55aDNndlRac0pHOVZBcWpmNGEycnZ2dmpZUHB4bTJYdHNLUlpsdzdhdTdXNGZURkR3Zlo2WjBTNEQ2LVZvZ2dDZWtaZ1FYaXBQNFExclNyWEplN1VJaXRDSURpZmltbkFZeFFYcTJuUHhCNUdVdFRmV2dOendSdEZaNkg2OVVwMTREaEdyRW4zX181bU9JeGk3UHlJb1lsY1V6NlE1WnVYdnJGazBjZVloX2wyNElncE5sVDBB?oc=5",
-          "source": "PostaMx",
-          "date": "2026-12-15",
-          "published_at": "2026-12-16T04:43:00Z",
-          "category": "CDMX",
-          "borough": "Iztapalapa",
-          "location": "Iztapalapa (mencionada en el titular)",
-          "local_url": "/noticias/?id=46d23076279f89d8e9e4&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con PostaMx, el titular publicado es: «¡Navidad gratis en Iztapalapa! Disfruta galletas, palomitas y un tobogán de hielo en esta villa navideña». La información publicada por PostaMx aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "alcaldia_iztapalapa",
-            "kind": "representativa",
-            "url": "/assets/alcaldias/iztapalapa.jpg",
-            "category": "CDMX",
-            "borough": "Iztapalapa",
-            "topic": "Vista de Iztapalapa desde el Cerro de la Estrella",
-            "author": "Secretaría de Cultura Ciudad de México from México",
-            "license": "CC BY 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-            "source": "https://commons.wikimedia.org/wiki/File:MX_MM_MUSEO_CERRO_DE_LA_ESTRELLA_%2849522225751%29.jpg"
           }
         }
       ]
@@ -10607,8 +10553,26 @@
     },
     {
       "name": "Tláhuac",
-      "count": 247,
+      "count": 248,
       "articles": [
+        {
+          "title": "Nuevas rutas de RTP: $4 de San Luis Tlaxialtemalco al Metro Tasqueña o Tláhuac, con servicio desde las 4:30 de la mañana",
+          "description": "De acuerdo con Ciudad de México Secreta, el titular publicado es: «Nuevas rutas de RTP: $4 de San Luis Tlaxialtemalco al Metro Tasqueña o Tláhuac, con servicio desde las 4:30 de la mañana». La información publicada por Ciudad de México Secreta aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nbVVaQjAyNWhjNFBhVFdCUkZYSFdVSkhETTdEMXM1MnkxV2hCWDJvS1ZjSTUwcEMzRU5aQWpVX3M1aTR6VUc1OG5GelJmLUEtS1o1dnIyV01PRW1ZQnJYVkQtaVVfMVZNcDlLa1Q4X09LQQ?oc=5",
+          "source": "Ciudad de México Secreta",
+          "date": "2026-12-21",
+          "published_at": "2026-12-21T22:40:33Z",
+          "category": "CDMX",
+          "borough": "Tláhuac",
+          "location": "Tláhuac (mencionada en el titular)",
+          "local_url": "/noticias/?id=195c2a93ea1edcb64750&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con Ciudad de México Secreta, el titular publicado es: «Nuevas rutas de RTP: $4 de San Luis Tlaxialtemalco al Metro Tasqueña o Tláhuac, con servicio desde las 4:30 de la mañana». La información publicada por Ciudad de México Secreta aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          }
+        },
         {
           "title": "Pronóstico del clima en Tláhuac para este domingo 20 de diciembre: frío y nubes dispersas",
           "description": "De acuerdo con El Heraldo de México, el titular publicado es: «Pronóstico del clima en Tláhuac para este domingo 20 de diciembre: frío y nubes dispersas». El pronóstico recogido por El Heraldo de México se refiere a condiciones meteorológicas en Tláhuac. Se trata de una previsión, no de una constatación de lluvia en cada calle. Las condiciones pueden variar según la hora y la colonia.",
@@ -11529,46 +11493,94 @@
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
             "source": "https://commons.wikimedia.org/wiki/File:Sala_de_Tesorer%C3%ADa_en_Palacio_Nacional_-_II.jpg"
           }
-        },
-        {
-          "title": "Alcaldesa de Tláhuac da banderazo de salida al operativo de seguridad decembrino",
-          "description": "De acuerdo con Revista Zócalo, el titular publicado es: «Alcaldesa de Tláhuac da banderazo de salida al operativo de seguridad decembrino». La información publicada por Revista Zócalo aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUW1nc0gyYzlESEU4OTI5QV9vd09UN2dlWENFRlBvbXItWGM3NUtQRF9SSlV3Y3BHYzMyei05czBMTjJJYWhvWEowUGZNdllyTmdiVTlKR05ERjBqZFdNSzY5cmhHNlpaMHdDYm01ckhvY0hTZEtyd0dxX2dIVkdIYWFlTGFrU1NqQXg1RDVlUU5NN1UyRDg3NzhWYmFhTFV3N1lMOTZVa1UyVGM?oc=5",
-          "source": "Revista Zócalo",
-          "date": "2026-12-11",
-          "published_at": "2026-12-11T21:52:32Z",
-          "category": "Seguridad",
-          "borough": "Tláhuac",
-          "location": "Tláhuac (mencionada en el titular)",
-          "local_url": "/noticias/?id=f714acc518d3a760b58a&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con Revista Zócalo, el titular publicado es: «Alcaldesa de Tláhuac da banderazo de salida al operativo de seguridad decembrino». La información publicada por Revista Zócalo aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
-            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "archivo_seguridad_003",
-            "kind": "representativa",
-            "url": "/assets/fotos/archivo_seguridad_003.jpg",
-            "category": "Seguridad",
-            "borough": "",
-            "topic": "Adquisición patrullas para la Policía 02",
-            "keywords": [
-              "Seguridad"
-            ],
-            "author": "Gobierno de la Ciudad de México",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Adquisici%C3%B3n_patrullas_para_la_Polic%C3%ADa_02.jpg"
-          }
         }
       ]
     },
     {
       "name": "Tlalpan",
-      "count": 367,
+      "count": 370,
       "articles": [
+        {
+          "title": "Clausuran Tacos Charly, taquería de Tlalpan incluida en la Guía Michelin",
+          "description": "De acuerdo con sdpnoticias, el titular publicado es: «Clausuran Tacos Charly, taquería de Tlalpan incluida en la Guía Michelin». La información publicada por sdpnoticias aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc3ZYZlhUUEZsdHI5aXBpNjNSQmtITXBZRXdVY2RoUjBZVzZJZHJNSjJqQllfNmtHRkV3OW1XcU1Ud0dqbEk0by1DcjlhXzVPSHZPUGRFR0dLYWM2S0lIeHl4emVQbnE4WHRWWHdUcVVmU0ZJOWN0bmFSX2ZHZGRCYXpvNWx1b1Q3cFVUZEt3cHZNUjZJMXRtd0Z3b2I2VGVRZzBjemkzYWtfak40UExHSEZnTQ?oc=5",
+          "source": "sdpnoticias",
+          "date": "2026-12-21",
+          "published_at": "2026-12-21T22:09:13Z",
+          "category": "CDMX",
+          "borough": "Tlalpan",
+          "location": "Tlalpan (mencionada en el titular)",
+          "local_url": "/noticias/?id=6ecec40152525bad9f1b&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con sdpnoticias, el titular publicado es: «Clausuran Tacos Charly, taquería de Tlalpan incluida en la Guía Michelin». La información publicada por sdpnoticias aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "alcaldia_tlalpan",
+            "kind": "representativa",
+            "url": "/assets/alcaldias/tlalpan.jpg",
+            "category": "CDMX",
+            "borough": "Tlalpan",
+            "topic": "Quiosco de la plaza principal de Tlalpan",
+            "author": "farid estrada",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Kiosko_plaza_de_la_constitucion%2C_tlapan.JPG"
+          }
+        },
+        {
+          "title": "Alertan por falsos policías que intentan detener a automovilistas en Tlalpan",
+          "description": "De acuerdo con UnoTV, el titular publicado es: «Alertan por falsos policías que intentan detener a automovilistas en Tlalpan». La información publicada por UnoTV aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLVVYV3padEZ0Ujduby1qUWdlY1hCSEJpUV96WDRCZUhKUUJEZHEzMk0zRjl2ellkNWM2WjBETTR0SU1fSWZMRng2X0xkUk1EQWlkNU9HVVZfdkEza0tYaDZMYWxRWDVGdGNpNGJ3d0FFcW14aVRxdDA5WDlmdXNpREZJQlFENHVOUXpxVWVldTV6SEJ3MjBNaHh6V0hnWlVMb2s4bjBFOGdPQVU5U005Yg?oc=5",
+          "source": "UnoTV",
+          "date": "2026-12-21",
+          "published_at": "2026-12-21T21:30:32Z",
+          "category": "CDMX",
+          "borough": "Tlalpan",
+          "location": "Tlalpan (mencionada en el titular)",
+          "local_url": "/noticias/?id=6abb83c9038dc96ef9ab&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con UnoTV, el titular publicado es: «Alertan por falsos policías que intentan detener a automovilistas en Tlalpan». La información publicada por UnoTV aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          }
+        },
+        {
+          "title": "La tortería de Tlalpan en CDMX que abre las 24 horas, famosa por su torta de pierna al horno hecha de forma artesanal",
+          "description": "De acuerdo con Radio Fórmula, el titular publicado es: «La tortería de Tlalpan en CDMX que abre las 24 horas, famosa por su torta de pierna al horno hecha de forma artesanal». La información publicada por Radio Fórmula aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcVR2ZDRRX0FvQmRBeldVX0lIUkpRNGZYcG1idF9KVG54VVhGNHNXb1ZidkVoR3dLbWJacHAzVE1oLXpRWmg0X1ZITTVOVmthVElpYlpwMWF0MkF3TzdRY3Mwd0o3bXQzbmRZa3ZteXBPbjVIMHdEQm9nc2d0aFRCSzg5ZklvSGJJQ2M3dFp0ZkpMMVRSX2swaHVBY0c1WWRMd1RfMHNqVnV6N1dGcDZPaWgydlk4bnNFN1VtTXJVTVE3NmdIZGMyWjVPU0JDa05zRU1aZjVGUlVDN1BGSktvcGRvV2NkQVdLWUlaZ1NMWVRFYnZTU0VBUEI5bzF3RGlKWW43N2luNDdZVnhoVW9fcFln?oc=5",
+          "source": "Radio Fórmula",
+          "date": "2026-12-21",
+          "published_at": "2026-12-21T19:33:00Z",
+          "category": "CDMX",
+          "borough": "Tlalpan",
+          "location": "Tlalpan (mencionada en el titular)",
+          "local_url": "/noticias/?id=559db9d6604829c01082&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con Radio Fórmula, el titular publicado es: «La tortería de Tlalpan en CDMX que abre las 24 horas, famosa por su torta de pierna al horno hecha de forma artesanal». La información publicada por Radio Fórmula aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_35624631",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Animales_Bosque_de_Tlalpan_05.JPG/960px-Animales_Bosque_de_Tlalpan_05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "Alcaldías",
+            "borough": "",
+            "topic": "Animales Bosque de Tlalpan 05",
+            "keywords": [
+              "Tlalpan Ciudad de México"
+            ],
+            "author": "Inakiherrasti",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Animales_Bosque_de_Tlalpan_05.JPG"
+          }
+        },
         {
           "title": "Clima en Tlalpan hoy lunes 21 de diciembre de 2026: nublado y templado",
           "description": "De acuerdo con El Heraldo de México, el titular publicado es: «Clima en Tlalpan hoy lunes 21 de diciembre de 2026: nublado y templado». El pronóstico recogido por El Heraldo de México se refiere a condiciones meteorológicas en Tlalpan. Se trata de una previsión, no de una constatación de lluvia en cada calle. Las condiciones pueden variar según la hora y la colonia.",
@@ -12252,105 +12264,6 @@
             "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
             "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
             "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          }
-        },
-        {
-          "title": "Detienen en Tlalpan a presunto implicado en el homicidio de un elemento de la Marina; le aseguran drogas",
-          "description": "De acuerdo con LatinUS, el titular publicado es: «Detienen en Tlalpan a presunto implicado en el homicidio de un elemento de la Marina; le aseguran drogas». Una nota de LatinUS comunica un caso relacionado con una detención o una presunta conducta delictiva en Tlalpan. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeGVhc3ZTNEh5ZkRDYXF6NDBjQXlDQkVlR3VCcUJINEs3MHBEYTd5TFdQbE02N1RMR3BKNmRVbkNjM3VZRVdZOFY1UDZUMmRENm92S3NnN05wZFJ1RUJUY05Mc29Xcy1KRkZKNnlReDV4d2VETTBfb3c5VFU5alNLeXNVV2lfVURPdDIzOUthb3ozX0xaU0swaHpCaFFXcEhyb0szX1l3NUJBUkFreDlMYTJhckFoNXNVeEVqWm0tdXFxZG9KeHZXLU14dnR4TWtNZzlBRVRnR3ROMFFzYWhaNlU4NVRRbk0?oc=5",
-          "source": "LatinUS",
-          "date": "2026-12-18",
-          "published_at": "2026-12-19T00:09:48Z",
-          "category": "Seguridad",
-          "borough": "Tlalpan",
-          "location": "Tlalpan (mencionada en el titular)",
-          "local_url": "/noticias/?id=6f6e0e1fc94d3738c0a9&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con LatinUS, el titular publicado es: «Detienen en Tlalpan a presunto implicado en el homicidio de un elemento de la Marina; le aseguran drogas». Una nota de LatinUS comunica un caso relacionado con una detención o una presunta conducta delictiva en Tlalpan. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
-            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
-            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "archivo_seguridad_005",
-            "kind": "representativa",
-            "url": "/assets/fotos/archivo_seguridad_005.jpg",
-            "category": "Seguridad",
-            "borough": "",
-            "topic": "Jeep policia cdmx",
-            "keywords": [
-              "Seguridad"
-            ],
-            "author": "Gobierno de la Ciudad de México",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Jeep_policia_cdmx.jpg"
-          }
-        },
-        {
-          "title": "Cae en Tlalpan Javier \"N\", ligado al asesinato de un teniente de la Marina en Hidalgo",
-          "description": "De acuerdo con El Heraldo de México, el titular publicado es: «Cae en Tlalpan Javier \"N\", ligado al asesinato de un teniente de la Marina en Hidalgo». La información publicada por El Heraldo de México aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOT3ZVRXo0QUhlbnRXZzBTZU03UXpRdVAtTXRpMVRyS1RITnVhT0RhS3VxNUwyNmk0UUgxRC1wS2dmaFRmZjF5c05fQmxBMzNTQVh2S0dKYVh0YVNSdmYyT0R1YXBBMF84ZGQ2QjA5emlnX1hmNnZQM2NNaE5EaEZya01MVC1HeDRpZjF1aVhNcC1RTDliU015Nlh2bTFZdFlTdnBycmI5Vm9zQ3JWMHpfLVFZUWZQbXROeVdVSW5RYzlJcEh4YV9hd05XS1FZNnlXczhraGkwX09XaU5aSDFVOUZOYzBXV1lJ?oc=5",
-          "source": "El Heraldo de México",
-          "date": "2026-12-18",
-          "published_at": "2026-12-18T21:37:02Z",
-          "category": "Seguridad",
-          "borough": "Tlalpan",
-          "location": "Tlalpan (mencionada en el titular)",
-          "local_url": "/noticias/?id=f91f9777e219f703c564&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con El Heraldo de México, el titular publicado es: «Cae en Tlalpan Javier \"N\", ligado al asesinato de un teniente de la Marina en Hidalgo». La información publicada por El Heraldo de México aborda un asunto que este portal clasifica como Seguridad. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
-            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "seguridad",
-            "kind": "representativa",
-            "url": "/assets/fotos/seguridad.jpg",
-            "category": "Seguridad",
-            "borough": "",
-            "topic": "Patrulla de Ciudad de México",
-            "keywords": [
-              "Seguridad"
-            ],
-            "author": "RainerRowe",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.es",
-            "source": "https://commons.wikimedia.org/wiki/File:Patrulla_cdmx.jpg"
-          }
-        },
-        {
-          "title": "Detienen en Tlalpan a presunto implicado en homicidio de mando de la Marina",
-          "description": "De acuerdo con Capital México, el titular publicado es: «Detienen en Tlalpan a presunto implicado en homicidio de mando de la Marina». Una nota de Capital México comunica un caso relacionado con una detención o una presunta conducta delictiva en Tlalpan. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVW42YmN3TldUOGxPNzJOMUpWN0JTQjRnNnhrTUVTYlFTYmZta1kwa1VhT2JLNFpLcmtIRTRucnhCWXFZYWRqMnVINWllVWs4TkZTa2NlbndTT2JqVkk4bmdCOTh3WFd0SGZlQmRTNE5PeVZ1Wi1rQ0ZydWdldjBmX0lzeVQxMlZrbk1WWWdrSjE1OWJjZW96bEluY2ZPLWxYVUZsVld5Vngyc0Myd0RSSFBRVDnSAbQBQVVfeXFMT1VuNmJjd05XVDhsTzcyTjFKVjdCU0I0ZzZ4a01FU2JRU2JmbWtZMGtVYU9iSzRaS3JrSEU0bnJ4QllxWWFkajJ1SDVpZVVrOE5GU2tjZW53U09ialZJOG5nQjk4d1hXdEhmZUJkUzROT3lWdVota0NGcnVnZXYwZl9Jc3lUMTJWa25NVllna0oxNTliY2VvemxJbmNmTy1sWFVGbFZXeVZ4MnNDMndEUkhQUVQ5?oc=5",
-          "source": "Capital México",
-          "date": "2026-12-18",
-          "published_at": "2026-12-18T21:30:14Z",
-          "category": "Seguridad",
-          "borough": "Tlalpan",
-          "location": "Tlalpan (mencionada en el titular)",
-          "local_url": "/noticias/?id=4888277043606ce91cb2&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con Capital México, el titular publicado es: «Detienen en Tlalpan a presunto implicado en homicidio de mando de la Marina». Una nota de Capital México comunica un caso relacionado con una detención o una presunta conducta delictiva en Tlalpan. Es indispensable respetar la presunción de inocencia y no añadir acusaciones ni datos personales que el titular no acredita.",
-            "context": "Una noticia sobre seguridad afecta a personas y comunidades; conviene informar sin especular ni convertir a nadie en culpable antes de una resolución.",
-            "pending": "Se necesita contrastar el informe de las autoridades, las circunstancias y el estado de cualquier investigación. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "archivo_seguridad_005",
-            "kind": "representativa",
-            "url": "/assets/fotos/archivo_seguridad_005.jpg",
-            "category": "Seguridad",
-            "borough": "",
-            "topic": "Jeep policia cdmx",
-            "keywords": [
-              "Seguridad"
-            ],
-            "author": "Gobierno de la Ciudad de México",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Jeep_policia_cdmx.jpg"
           }
         }
       ]
@@ -13100,8 +13013,41 @@
     },
     {
       "name": "Xochimilco",
-      "count": 293,
+      "count": 294,
       "articles": [
+        {
+          "title": "No habrá agua en Xochimilco en las próximas 56 horas: LISTA de colonias afectadas",
+          "description": "De acuerdo con El Heraldo de México, el titular publicado es: «No habrá agua en Xochimilco en las próximas 56 horas: LISTA de colonias afectadas». La información publicada por El Heraldo de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVlZrX3RDOHd0S2dqbGdLUGJOQUN1cFV3UXp2U0otRHhyNUdBeWRDSlhYZVcwMXBqZy1kbXZSbEtYbTAxX1FfRTVBSE96VU1tempTYy1GQTJaRjdZdm1MTFJmVVQ4RFkxeDVLajl1OXMtUUVwbVJ4VXU2NXBDVjU3VmtHUkRaUDRiY2xobjdveEZyVVp2d1UtRnVSdFdqVVQ2RkFRYlRKRVdDWHd1WUhOQjVNTjZoMDVxc0NYLVktV0NnZUVValBRYTgxN3o3MVVNSmdmWXNpUTNaSDFB?oc=5",
+          "source": "El Heraldo de México",
+          "date": "2026-12-21",
+          "published_at": "2026-12-21T23:35:23Z",
+          "category": "CDMX",
+          "borough": "Xochimilco",
+          "location": "Xochimilco (mencionada en el titular)",
+          "local_url": "/noticias/?id=aa0ca490658c7190b45e&mes=2026-12",
+          "brief": {
+            "lead": "De acuerdo con El Heraldo de México, el titular publicado es: «No habrá agua en Xochimilco en las próximas 56 horas: LISTA de colonias afectadas». La información publicada por El Heraldo de México aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
+            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
+            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "commons_99791802",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Paseo_en_trajinera_-_Xochimilco%2C_Ciudad_de_M%C3%A9xico.jpg/960px-Paseo_en_trajinera_-_Xochimilco%2C_Ciudad_de_M%C3%A9xico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "category": "CDMX",
+            "borough": "",
+            "topic": "Paseo en trajinera - Xochimilco, Ciudad de México",
+            "keywords": [
+              "CDMX"
+            ],
+            "author": "Juan Carlos Fonseca Mata",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Paseo_en_trajinera_-_Xochimilco,_Ciudad_de_M%C3%A9xico.jpg"
+          }
+        },
         {
           "title": "Clima y pronóstico en Xochimilco para este lunes 21 de diciembre: día nublado y templado",
           "description": "De acuerdo con El Heraldo de México, el titular publicado es: «Clima y pronóstico en Xochimilco para este lunes 21 de diciembre: día nublado y templado». El pronóstico recogido por El Heraldo de México se refiere a condiciones meteorológicas en Xochimilco. Se trata de una previsión, no de una constatación de lluvia en cada calle. Las condiciones pueden variar según la hora y la colonia.",
@@ -13837,39 +13783,6 @@
             "license": "CC BY-SA 4.0",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
             "source": "https://commons.wikimedia.org/wiki/File:Coro_de_la_Catedral_metropolitana_de_la_Ciudad_de_M%C3%A9xico_03.jpg"
-          }
-        },
-        {
-          "title": "La cifra récord de nochebuenas que cultivó Xochimilco este año y por qué la Sedema pide comprarlas directo al productor",
-          "description": "De acuerdo con www.adn40.mx, el titular publicado es: «La cifra récord de nochebuenas que cultivó Xochimilco este año y por qué la Sedema pide comprarlas directo al productor». La información publicada por www.adn40.mx aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSHhYajZWY2E5QnZvWFdrSnQwQ0RTUDJEQjB0Z3o3TUx2a090S19kSEFoeUhIUkVlQU1qX3V4UVF4MDhGM0doTEVHTGtXWWdmdHRNU3QxR3lzdW1vZ01iVjZROWhKd1NwT0xaVkJnX0Vlb20tVEZRSnhJVnQ3eHJyanNYRV92Rmhpa3VWalBHenNadXY4Q0lDUVRPbDZOU2JhV09CSmd1RlYzb0RYdDFEWndubkZpMGFjVnBNOXhGUDVIdUZnQmhhTlhYZWtCeHpSVFdIa0JlS2xBQ2l3TlYxLWdaOW5seHhWTDBjd0dfQ2dubUJZeU0zSQ?oc=5",
-          "source": "www.adn40.mx",
-          "date": "2026-12-16",
-          "published_at": "2026-12-17T01:00:00Z",
-          "category": "CDMX",
-          "borough": "Xochimilco",
-          "location": "Xochimilco (mencionada en el titular)",
-          "local_url": "/noticias/?id=3d0687f341930fc41945&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con www.adn40.mx, el titular publicado es: «La cifra récord de nochebuenas que cultivó Xochimilco este año y por qué la Sedema pide comprarlas directo al productor». La información publicada por www.adn40.mx aborda un asunto que este portal clasifica como CDMX. El encabezado contiene la referencia específica; sin acceso al cuerpo de la nota no corresponde agregar circunstancias que podrían ser falsas.",
-            "context": "Conocer qué se publica sobre la ciudad ayuda a seguir temas que afectan a vecinas, vecinos y visitantes.",
-            "pending": "Los detalles, la ubicación y las posibles actualizaciones requieren corroboración en la publicación completa o ante la instancia correspondiente. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "commons_80038563",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Mariachis_-_Xochimilco%2C_Ciudad_de_M%C3%A9xico_II.jpg/960px-Mariachis_-_Xochimilco%2C_Ciudad_de_M%C3%A9xico_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "category": "CDMX",
-            "borough": "",
-            "topic": "Mariachis - Xochimilco, Ciudad de México II",
-            "keywords": [
-              "CDMX"
-            ],
-            "author": "Juan Carlos Fonseca Mata",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Mariachis_-_Xochimilco,_Ciudad_de_M%C3%A9xico_II.jpg"
           }
         }
       ]
