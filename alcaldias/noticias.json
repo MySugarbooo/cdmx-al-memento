@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 07:25 UTC",
+  "updated": "2026-12-21 17:09 UTC",
   "boroughs": [
     {
       "name": "La Magdalena Contreras",
@@ -5826,32 +5826,6 @@
           "borough": "Gustavo A. Madero",
           "location": "Gustavo A. Madero (mencionada en el titular)",
           "local_url": "/noticias/?id=59ffa3b9e80e72331350&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con N+, el titular publicado es: «Tres Vehículos Chocan sobre Avenida 608 en Gustavo A. Madero, CDMX». De acuerdo con N+, se informa de un hecho vial relacionado con personas o vehículos involucrados en Gustavo A. Madero. El encabezado no permite determinar por sí solo si hubo personas lesionadas o fallecidas. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
-            "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
-            "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "contexto_autopista_sol_mexico_acapulco",
-            "kind": "representativa",
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg/960px-Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg",
-            "category": "Movilidad",
-            "borough": "",
-            "topic": "Paisaje de la Autopista del Sol en Guerrero (archivo 2008); no muestra el tráfico ni los puntos afectados.",
-            "keywords": [
-              "Autopista del Sol",
-              "México-Acapulco",
-              "carretera",
-              "Guerrero",
-              "Río Mezcala",
-              "tráfico"
-            ],
-            "author": "jc_castaneda",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "source": "https://commons.wikimedia.org/wiki/File:Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg"
-          },
           "alternate_versions": [
             {
               "title": "Tres Vehículos Chocan sobre Avenida 608 en Gustavo A. Madero, CDMX",
@@ -5891,7 +5865,33 @@
                 "source": "https://commons.wikimedia.org/wiki/File:Eje_Central_CDMX.jpg"
               }
             }
-          ]
+          ],
+          "brief": {
+            "lead": "De acuerdo con N+, el titular publicado es: «Tres Vehículos Chocan sobre Avenida 608 en Gustavo A. Madero, CDMX». De acuerdo con N+, se informa de un hecho vial relacionado con personas o vehículos involucrados en Gustavo A. Madero. El encabezado no permite determinar por sí solo si hubo personas lesionadas o fallecidas. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
+            "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
+            "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "contexto_autopista_sol_mexico_acapulco",
+            "kind": "representativa",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg/960px-Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg",
+            "category": "Movilidad",
+            "borough": "",
+            "topic": "Paisaje de la Autopista del Sol en Guerrero (archivo 2008); no muestra el tráfico ni los puntos afectados.",
+            "keywords": [
+              "Autopista del Sol",
+              "México-Acapulco",
+              "carretera",
+              "Guerrero",
+              "Río Mezcala",
+              "tráfico"
+            ],
+            "author": "jc_castaneda",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg"
+          }
         },
         {
           "title": "Motociclista atropella a seis personas y muere en Gustavo A. Madero, CDMX",
@@ -6751,32 +6751,6 @@
           "borough": "Iztacalco",
           "location": "Iztacalco (mencionada en el titular)",
           "local_url": "/noticias/?id=3f19d9dd7f746953189b&mes=2026-12",
-          "brief": {
-            "lead": "De acuerdo con TV Azteca, el titular publicado es: «Dos accidentes viales durante la madrugada en Iztacalco dejan un hombre herido y afectaciones en Viaducto Río de la Piedad, CDMX| Mientras Dormía». De acuerdo con TV Azteca, se informa de un hecho vial relacionado con personas o vehículos involucrados en Iztacalco. El propio titular menciona personas lesionadas, sin datos médicos adicionales verificados. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
-            "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
-            "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
-            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
-          },
-          "photo": {
-            "id": "contexto_autopista_mexico_queretaro_2008",
-            "kind": "representativa",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Carretera5701.jpg?utm_campaign=index&utm_content=thumbnail_unscaled&utm_source=commons.wikimedia.org",
-            "category": "Movilidad",
-            "borough": "",
-            "topic": "Autopista México–Querétaro en San Juan del Río (2008); archivo, no del km 55 ni del accidente del 14/11/2026.",
-            "keywords": [
-              "autopista México-Querétaro",
-              "carretera 57",
-              "tránsito carretero",
-              "vialidad",
-              "San Juan del Río",
-              "Querétaro"
-            ],
-            "author": "Sir hooky71",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "source": "https://commons.wikimedia.org/wiki/File:Carretera5701.jpg"
-          },
           "alternate_versions": [
             {
               "title": "Dos accidentes viales durante la madrugada en Iztacalco dejan un hombre herido y afectaciones en Viaducto Río de la Piedad, CDMX| Mientras Dormía",
@@ -6816,7 +6790,33 @@
                 "source": "https://commons.wikimedia.org/wiki/File:Paisaje_de_la_Autopista_del_Sol_Mexico_-_Acapulco_-_panoramio.jpg"
               }
             }
-          ]
+          ],
+          "brief": {
+            "lead": "De acuerdo con TV Azteca, el titular publicado es: «Dos accidentes viales durante la madrugada en Iztacalco dejan un hombre herido y afectaciones en Viaducto Río de la Piedad, CDMX| Mientras Dormía». De acuerdo con TV Azteca, se informa de un hecho vial relacionado con personas o vehículos involucrados en Iztacalco. El propio titular menciona personas lesionadas, sin datos médicos adicionales verificados. Se requiere consultar la nota original para conocer el punto exacto, las circunstancias y los reportes oficiales, sin atribuir responsabilidades sin pruebas.",
+            "context": "Esta información puede resultar útil para organizar recorridos, entregas, trabajo, clases y citas.",
+            "pending": "Antes de modificar un itinerario hay que contrastar el lugar, el horario y los avisos recientes de las autoridades de movilidad. El índice RSS no reproduce el reportaje íntegro, por lo que no añadimos nombres, cantidades ni circunstancias que aquí no podamos comprobar.",
+            "method": "Síntesis editorial propia elaborada a partir del titular y sus metadatos; no equivale a lectura del artículo íntegro."
+          },
+          "photo": {
+            "id": "contexto_autopista_mexico_queretaro_2008",
+            "kind": "representativa",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Carretera5701.jpg?utm_campaign=index&utm_content=thumbnail_unscaled&utm_source=commons.wikimedia.org",
+            "category": "Movilidad",
+            "borough": "",
+            "topic": "Autopista México–Querétaro en San Juan del Río (2008); archivo, no del km 55 ni del accidente del 14/11/2026.",
+            "keywords": [
+              "autopista México-Querétaro",
+              "carretera 57",
+              "tránsito carretero",
+              "vialidad",
+              "San Juan del Río",
+              "Querétaro"
+            ],
+            "author": "Sir hooky71",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Carretera5701.jpg"
+          }
         },
         {
           "title": "3256: Oficiales de la SSC detuvieron a seis personas mediante el dispositivo de seguridad durante el evento “Maná Vivir Sin Aire Tour” en el estadio GNP, en la alcaldía Iztacalco",
